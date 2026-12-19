@@ -1,0 +1,2151 @@
+<?xml version="1.0"?>
+<LabelStore>
+    <AssetLabels>
+        <AssetLabel id="os" name="Operating System">
+            <STIG>General_Purpose_Operating_System</STIG>
+            <!--AssetLabel id="GDIT_PitBull_8" name="GDIT PitBull 8">
+                <STIG>GDIT_PitBull_8_STIG</STIG>
+            </AssetLabel-->
+            <AssetLabel id="Nutanix_AOS_5-20-x_OS" name="Nutanix_AOS_5-20-x_OS_STIG" status="sunset">
+                <STIG>Nutanix_AOS_5-20-x_OS_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="TOSS_4" name="Tri-Lab Operating System Stack (TOSS) 4">
+                <STIG>TOSS_4_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="TOSS_5" name="Tri-Lab Operating System Stack (TOSS) 5">
+                <STIG>TOSS_5_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="windows" name="Microsoft Windows">
+                <AssetLabel id="win7" name="Microsoft Windows 7" status="sunset">
+                    <STIG>Windows_7_STIG</STIG>
+                </AssetLabel>
+                <AssetLabel id="win8" name="Microsoft Windows 8/8.1" status="sunset">
+                    <STIG>Windows_8_STIG</STIG>
+                </AssetLabel>
+                <AssetLabel id="win10" name="Microsoft Windows 10" status="sunset">
+                    <STIG>MS_Windows_10_STIG</STIG>
+                </AssetLabel>
+                <AssetLabel id="win11" name="Microsoft Windows 11">
+                    <STIG>Microsoft_Windows_11_STIG</STIG>
+                </AssetLabel>
+                <AssetLabel id="win2016" name="Microsoft Windows Server 2016">
+                    <STIG>Windows_Server_2016_STIG</STIG>
+                </AssetLabel>
+                <AssetLabel id="win2019" name="Microsoft Windows Server 2019">
+                    <STIG>Windows_Server_2019_STIG</STIG>
+                </AssetLabel>
+                <AssetLabel id="win2022" name="Microsoft Windows Server 2022">
+                    <STIG>MS_Windows_Server_2022_STIG</STIG>
+                </AssetLabel>
+                <AssetLabel id="win2025" name="Microsoft Windows Server 2025">
+                    <STIG>MS_Windows_Server_2025_STIG</STIG>
+                </AssetLabel>
+                <AssetLabel id="win2008" name="Microsoft Windows Server 2008">
+                    <AssetLabel id="win2008dc" name="Microsoft Windows Server 2008 Domain Controller" status="sunset">
+                        <STIG>Windows_2008_DC_STIG</STIG>
+                    </AssetLabel>
+                    <AssetLabel id="win2008ms" name="Microsoft Windows Server 2008 Member Server" status="sunset">
+                        <STIG>Windows_2008_MS_STIG</STIG>
+                    </AssetLabel>
+                </AssetLabel>
+                <AssetLabel id="win2008r2" name="Microsoft Windows Server 2008 R2">
+                    <AssetLabel id="win2008r2dc" name="Microsoft Windows Server 2008 R2 Domain Controller" status="sunset">
+                        <STIG>Windows_2008_R2_DC_STIG</STIG>
+                    </AssetLabel>
+                    <AssetLabel id="win2008r2ms" name="Microsoft Windows Server 2008 R2 Member Server" status="sunset">
+                        <STIG>Windows_2008_R2_MS_STIG</STIG>
+                    </AssetLabel>
+                </AssetLabel>
+                <AssetLabel id="win2012" name="Microsoft Windows Server 2012 and 2012R2">
+                    <AssetLabel id="win2012_dc" name="Microsoft Windows Server 2012 and 2012R2 Domain Controller">
+                        <STIG>Windows_2012_DC_STIG</STIG>
+                    </AssetLabel>
+                    <AssetLabel id="win2012_ms" name="Microsoft Windows Server 2012 and 2012R2 Member Server">
+                        <STIG>Windows_2012_MS_STIG</STIG>
+                    </AssetLabel>
+                </AssetLabel>
+            </AssetLabel>
+            <AssetLabel id="linux" name="Linux">
+				<AssetLabel id="Amazon_Linux" name="Amazon Linux">
+					<AssetLabel id="Amazon_Linux_2023" name="Amazon Linux 2023">
+						<STIG>Amazon_Linux_2023_STIG</STIG>
+					</AssetLabel>
+				</AssetLabel>
+                <AssetLabel id="oracle_linux" name="Oracle Linux">
+                    <AssetLabel id="ol5" name="Oracle Linux 5" status="sunset">
+                        <STIG>Oracle_Linux_5_STIG</STIG>
+                    </AssetLabel>
+                    <AssetLabel id="ol6" name="Oracle Linux 6" status="sunset">
+                        <STIG>Oracle_Linux_6_STIG</STIG>
+                    </AssetLabel>
+                    <AssetLabel id="ol7" name="Oracle Linux 7" status="sunset">
+                        <STIG>Oracle_Linux_7_STIG</STIG>
+                    </AssetLabel>
+                    <AssetLabel id="ol8" name="Oracle Linux 8">
+                        <STIG>Oracle_Linux_8_STIG</STIG>
+                    </AssetLabel>
+                    <AssetLabel id="ol9" name="Oracle Linux 9">
+                        <STIG>Oracle_Linux_9_STIG</STIG>
+                    </AssetLabel>
+                </AssetLabel>
+                <AssetLabel id="CloudLinux_AlmaLinux_OS_9" name="CloudLinux AlmaLinux OS 9">
+                        <STIG>CloudLinux_AlmaLinux_OS_9_STIG</STIG>
+                </AssetLabel>
+                <AssetLabel id="rhel" name="Red Hat Enterprise Linux">
+                    <AssetLabel id="rhel_6" name="Red Hat Enterprise Linux 6" status="sunset">
+                        <STIG>RHEL_6_STIG</STIG>
+                    </AssetLabel>
+                    <AssetLabel id="rhel_7" name="Red Hat Enterprise Linux 7" status="sunset">
+                        <STIG>RHEL_7_STIG</STIG>
+                    </AssetLabel>
+                    <AssetLabel id="rhel_8" name="Red Hat Enterprise Linux 8" status="sunset">
+                        <STIG>RHEL_8_STIG</STIG>
+                    </AssetLabel>
+                    <AssetLabel id="rhel_9" name="Red Hat Enterprise Linux 9">
+                        <STIG>RHEL_9_STIG</STIG>
+                    </AssetLabel>
+                    <AssetLabel id="rhel_10" name="Red Hat Enterprise Linux 10">
+                        <STIG>RHEL_10_STIG</STIG>
+                    </AssetLabel>
+                </AssetLabel>
+                <AssetLabel id="ubuntu" name="Canonical Ubuntu">
+                    <AssetLabel id="Canonical_Ubuntu_16.04_LTS" name="Canonical Ubuntu 16.04 LTS" status="sunset">
+                        <STIG>Canonical_Ubuntu_STIG</STIG>
+                    </AssetLabel>
+                    <AssetLabel id="Canonical_Ubuntu_18.04_LTS" name="Canonical Ubuntu 18.04 LTS" status="sunset">
+                        <STIG>U_CAN_Ubuntu_18-04_STIG</STIG>
+                    </AssetLabel>
+                    <AssetLabel id="Canonical_Ubuntu_20-04_LTS" name="Canonical Ubuntu 20.04 LTS" status="sunset">
+                        <STIG>Canonical_Ubuntu_20-04_LTS_STIG</STIG>
+                    </AssetLabel>
+                    <AssetLabel id="Canonical_Ubuntu_22-04_LTS" name="Canonical Ubuntu 22.04 LTS">
+                        <STIG>Canonical_Ubuntu_22-04_LTS_STIG</STIG>
+                    </AssetLabel>
+                    <AssetLabel id="Canonical_Ubuntu_24-04" name="Canonical Ubuntu 24.04 LTS">
+                        <STIG>Canonical_Ubuntu_24-04_STIG</STIG>
+                    </AssetLabel>
+                </AssetLabel>
+                <AssetLabel id="suse_linux_enterprise_micro" name="SUSE Linux Enterprise Micro (SLEM)">
+                    <AssetLabel id="SLEM_5_STIG" name="SUSE Linux Enterprise Micro (SLEM) 5">
+                        <STIG>SLEM_5_STIG</STIG>
+                    </AssetLabel>
+                </AssetLabel>
+                <AssetLabel id="suse_linux_enterprise_server" name="SUSE Linux Enterprise Server (SLES)">
+                    <AssetLabel id="SLES_12_STIG" name="SUSE Linux Enterprise Server (SLES) 12">
+                        <STIG>SLES_12_STIG</STIG>
+                    </AssetLabel>
+                    <AssetLabel id="SLES_15_STIG" name="SUSE Linux Enterprise Server (SLES) 15">
+                        <STIG>SLES_15_STIG</STIG>
+                    </AssetLabel>
+                </AssetLabel>
+            </AssetLabel>
+            <AssetLabel id="solaris" name="Solaris">
+                <AssetLabel id="solaris_10_sparc" name="Solaris 10 SPARC" status="sunset">
+                    <STIG>Solaris_10_SPARC_STIG</STIG>
+                </AssetLabel>
+                <AssetLabel id="solaris_10_x86" name="Solaris 10 X86" status="sunset">
+                    <STIG>Solaris_10_X86_STIG</STIG>
+                </AssetLabel>
+                <AssetLabel id="solaris_11_sparc" name="Solaris 11 SPARC">
+                    <STIG>Solaris_11_SPARC_STIG</STIG>
+                </AssetLabel>
+                <AssetLabel id="solaris_11_x86" name="Solaris 11 X86">
+                    <STIG>Solaris_11_X86_STIG</STIG>
+                </AssetLabel>
+            </AssetLabel>
+            <AssetLabel id="mac_os" name="Apple Macintosh OS">
+                <AssetLabel id="osx_10.6" name="Apple OSX 10.6" status="sunset">
+                    <STIG>MACOSX_10.6</STIG>
+                </AssetLabel>
+                <AssetLabel id="osx_10.8" name="Apple OSX 10.8 (Mountain Lion)" status="removed">
+                    <STIG>Apple_OSX_10.8_STIG</STIG>
+                </AssetLabel>
+                <AssetLabel id="osx_10.9" name="Apple OSX 10.9 (Mavericks)" status="removed">
+                    <STIG>Apple_OS_X_10.9_Workstation_STIG</STIG>
+                </AssetLabel>
+                <AssetLabel id="osx_10.10" name="Apple OSX 10.10 (Yosemite)" status="removed">
+                    <STIG>Apple_OS_X_10-10_Workstation_STIG</STIG>
+                </AssetLabel>
+                <AssetLabel id="osx_10.11" name="Apple OSX 10.11 (El Capitan)" status="removed">
+                    <STIG>Apple_OS_X_10-11_STIG</STIG>
+                </AssetLabel>
+                <AssetLabel id="osx_10.12" name="Apple OSX 10.12 (Sierra)" status="sunset">
+                    <STIG>Apple_OS_X_10-12_STIG</STIG>
+                </AssetLabel>
+                <AssetLabel id="osx_10.13" name="Apple OSX 10.13 (High Sierra)" status="sunset">
+                    <STIG>Apple_OS_X_10-13_STIG</STIG>
+                </AssetLabel>
+                <AssetLabel id="osx_10.14" name="Apple OSX 10.14 (Mojave)" status="sunset">
+                    <STIG>Apple_OS_X_10-14_STIG</STIG>
+                </AssetLabel>
+                <AssetLabel id="osx_10.15" name="Apple OS X 10.15 (Catalina)" status="sunset">
+                    <STIG>Apple_OS_X_10-15_STIG</STIG>
+                </AssetLabel>
+                <AssetLabel id="macos_11" name="Apple macOS 11 (Big Sur)" status="sunset">
+                    <STIG>Apple_macOS_11_STIG</STIG>
+                </AssetLabel>
+                <AssetLabel id="macos_12" name="Apple macOS 12 (Monterey)" status="sunset">
+                    <STIG>Apple_macOS_12_STIG</STIG>
+                </AssetLabel>
+                <AssetLabel id="macos_13" name="Apple macOS 13" status="sunset">
+                    <STIG>Apple_macOS_13_STIG</STIG>
+                </AssetLabel>
+                <AssetLabel id="macos_14" name="Apple macOS 14" status="sunset">
+                    <STIG>Apple_macOS_14_STIG</STIG>
+                </AssetLabel>
+                <AssetLabel id="macos_15" name="Apple macOS 15">
+                    <STIG>Apple_macOS_15_STIG</STIG>
+                </AssetLabel>
+                <AssetLabel id="macos_26" name="Apple macOS 26">
+                    <STIG>Apple_macOS_26_STIG</STIG>
+                </AssetLabel>
+            </AssetLabel>
+            <AssetLabel id="hpux" name="HP-UX">
+                <AssetLabel id="hpux1131" name="HP-UX 11.31 (11iv3)" status="sunset">
+                    <STIG>HPUX_11.31_STIG</STIG>
+                </AssetLabel>
+            </AssetLabel>
+            <AssetLabel id="aix" name="IBM AIX">
+                <AssetLabel id="aix6.1" name="IBM AIX 6.1" status="sunset">
+                    <STIG>AIX_6.1_STIG</STIG>
+                </AssetLabel>
+                <AssetLabel id="aix7.x" name="IBM AIX 7.x">
+                    <STIG>IBM_AIX_7-x_STIG</STIG>
+                </AssetLabel>
+            </AssetLabel>
+            <AssetLabel id="Anduril_NixOS" name="Anduril NixOS">
+                <STIG>Anduril_NixOS_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="HPE_3PAR_StoreServ_3.2.x" name="HPE 3PAR StoreServ 3.2.x">
+                <STIG>HPE_3PAR_StoreServ_3.2.x_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="HPE_3PAR_StoreServ_OS" name="HPE 3PAR StoreServ OS">
+                <STIG>HPE_3PAR_StoreServ_OS_STIG</STIG>
+            </AssetLabel>
+        </AssetLabel>
+        <AssetLabel id="mainframe_os" name="Mainframe Operating System">
+            <STIG>General_Purpose_Operating_System</STIG>
+            <AssetLabel id="zOS_RACF" name="z/OS RACF">
+                <STIG>zOS_RACF_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="zOS_ACF2" name="z/OS ACF2">
+                <STIG>zOS_ACF2_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="zOS_TSS" name="z/OS TSS">
+                <STIG>zOS_TSS_STIG</STIG>
+            </AssetLabel>
+        </AssetLabel>
+        <AssetLabel id="mainframe_hypervisor" name="Mainframe Hypervisor">
+            <AssetLabel id="zVM" name="zVM"/>
+        </AssetLabel>
+        <AssetLabel id="mainframe_linux" name="Mainframe Linux">
+            <STIG>General_Purpose_Operating_System</STIG>
+            <AssetLabel id="SuSe_zLinux" name="SUSE Linux Enterprise Server v11 for System z">
+                <STIG>SuSe_zLinux</STIG>
+            </AssetLabel>
+        </AssetLabel>
+        <AssetLabel id="hypervisor" name="Hypervisor">
+            <STIG>EP_SV_V1.0</STIG>
+            <STIG>EP_SV_V1.0_DOD_ANNEX</STIG>
+            <AssetLabel id="esxi5" name="VMWare ESXi 5.0" status="sunset">
+                <STIG>VMWare_ESXi_5.0_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="esxi6" name="VMWare vSphere 6.0" status="sunset">
+                <STIG>VMware_vSphere_ESXi_6.0_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="esxi6-5" name="VMWare vSphere 6.5" status="sunset">
+                <STIG>VMware_vSphere_6-5_ESXi_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="esxi6-7" name="VMWare vSphere 6.7" status="sunset">
+                <STIG>VMW_vSphere_6-7_ESXi_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="esxi7-0" name="VMWare vSphere 7.0">
+                <STIG>VMW_vSphere_7-0_ESXi_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="esxi8-0" name="VMWare vSphere 8.0">
+                <STIG>VMW_vSphere_8-0_ESXi_STIG</STIG>
+            </AssetLabel>
+        </AssetLabel>
+        <AssetLabel id="vm" name="Virtual Machine">
+            <AssetLabel id="esx5_vm" name="VMWare ESXi 5.0 Virtual Machine" status="sunset">
+                <STIG>VMWare_ESXi_5.0_VM_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="esx6_vm" name="VMWare vSphere 6.0 Virtual Machine" status="sunset">
+                <STIG>VMware_vSphere_Virtual_Machine_6.0_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="esx6-5_vm" name="VMWare vSphere 6.5 Virtual Machine" status="sunset">
+                <STIG>VMware_vSphere_6-5_Virtual_Machine_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="esx6-7_vm" name="VMWare vSphere 6.7 Virtual Machine" status="sunset">
+                <STIG>VMW_vSphere_6-7_Virtual_Machine_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="esx7-0_vm" name="VMWare vSphere 7.0 Virtual Machine">
+                <STIG>VMW_vSphere_7-0_Virtual_Machine_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="esx8-0_vm" name="VMWare vSphere 8.0 Virtual Machine">
+                <STIG>VMW_vSphere_8-0_Virtual_Machine_STIG</STIG>
+            </AssetLabel>
+        </AssetLabel>
+        <AssetLabel id="mobile_os" name="Mobile Operating System">
+            <STIG>PP_MD_V4.0</STIG>
+            <STIG>PP_MD_V4.0_DOD_ANNEX</STIG>
+                <AssetLabel id="Apple_visionOS_2" name="Apple visionOS 2">
+                    <STIG>Apple_visionOS_2_STIG</STIG>
+                </AssetLabel>
+                <AssetLabel id="Apple_visionOS_26" name="Apple visionOS 26">
+                    <STIG>Apple_visionOS_26_STIG</STIG>
+                </AssetLabel>
+                <AssetLabel id="Google_Android_16_COBO" name="Google Android 16 COBO">
+                    <STIG>Google_Android_16_COBO_STIG</STIG>
+                </AssetLabel>
+                <AssetLabel id="Google_Android_16_COPE" name="Google Android 16 COPE">
+                    <STIG>Google_Android_16_COPE_STIG</STIG>
+                </AssetLabel>
+                <AssetLabel id="Google_Android_17_COBO" name="Google Android 17 COBO">
+                    <STIG>Google_Android_17_COBO_STIG</STIG>
+                </AssetLabel>
+                <AssetLabel id="Google_Android_17_COPE" name="Google Android 17 COPE">
+                    <STIG>Google_Android_17_COPE_STIG</STIG>
+                </AssetLabel>
+                <AssetLabel id="Samsung_Android_16_COBO" name="Samsung Android 16 COBO">
+                    <STIG>SS_Android_16_COBO_STIG</STIG>
+                </AssetLabel>
+                <AssetLabel id="Samsung_Android_16_COPE" name="Samsung Android 16 COPE">
+                    <STIG>SS_Android_16_COPE_STIG</STIG>
+                </AssetLabel>
+                <AssetLabel id="Samsung_Android_14_MDFPP_3-3_BYOAD" name="Samsung Android 14 MDFPP 3.3 BYOAD" status="sunset">
+                    <STIG>SS_Android_14_MDFPP_3-3_BYOAD_STIG</STIG>
+                </AssetLabel>
+                <AssetLabel id="Samsung_Android_15_MDFPP_3-3_BYOAD" name="Samsung Android 15 MDFPP 3.3 BYOAD" status="sunset">
+                    <STIG>SS_Android_15_MDFPP_BYOAD</STIG>
+                </AssetLabel>
+            <AssetLabel id="android" name="Android">
+                <AssetLabel id="LG_Android_6-x" name="LG Android 6.x" status="removed">
+                    <STIG>LG_Android_6-x_STIG</STIG>
+                </AssetLabel>
+                <AssetLabel id="Samsung_Android_OS_5_with_Knox_2.x" name="Samsung Android OS 5 with Knox 2.0" status="removed">
+                    <STIG>Samsung_Android_OS_5_with_Knox_2.x_STIG</STIG>
+                </AssetLabel>
+                <AssetLabel id="Samsung_Android_OS_6_with_KNOX_2-x" name="Samsung Android OS 6 with Knox 2.x" status="removed">
+                    <STIG>Samsung_Android_OS_6_with_KNOX_2-x_STIG</STIG>
+                </AssetLabel>
+                <AssetLabel id="Samsung_Android_OS_7_with_Knox_2-x" name="Samsung Android OS 7 with Knox 2.x" status="sunset">
+                    <STIG>Samsung_Android_OS_7_with_Knox_2-x_STIG</STIG>
+                </AssetLabel>
+                <AssetLabel id="Samsung_Android_OS_8_with_Knox_3-x_COBO_Use_Case" name="Samsung Android OS 8 with Knox 3.x COBO Use Case" status="sunset">
+                    <STIG>Samsung_Android_OS_8_with_Knox_3-x_COBO_Use_Case_STIG</STIG>
+                </AssetLabel>
+                <AssetLabel id="Samsung_Android_OS_8_with_Knox_3-x_COPE_Use_Case" name="Samsung Android OS 8 with Knox 3.x COPE Use Case" status="sunset">
+                    <STIG>Samsung_Android_OS_8_with_Knox_3-x_COPE_Use_Case_STIG</STIG>
+                </AssetLabel>
+                <AssetLabel id="Samsung_OS_9_with_Knox_3-x_COBO_Use_Case_KPE_AE" name="Samsung OS 9 with Knox 3.x COBO Use Case KPE(AE)" status="sunset">
+                    <STIG>Samsung_OS_9_Knox_3-x_COBO_KPE_AE_STIG</STIG>
+                </AssetLabel>
+                <AssetLabel id="Samsung_Android_OS_9_with_Knox_3-x_COBO_Use_Case_KPE_Legacy" name="Samsung Android OS 9 with Knox 3.x COBO Use Case KPE(Legacy)" status="sunset">
+                    <STIG>Samsung_Android_OS_9_Knox_3-x_COBO_KPE_Legacy_STIG</STIG>
+                </AssetLabel>
+                <AssetLabel id="Samsung_Android_OS_9_with_Knox_3-x_COPE_Use_Case_KPE_AE" name="Samsung Android OS 9 with Knox 3.x COPE Use Case KPE(AE)" status="sunset">
+                    <STIG>Samsung_OS_9_Knox_3-x_COPE_KPE_AE_STIG</STIG>
+                </AssetLabel>
+                <AssetLabel id="Samsung_Android_OS_9_with_Knox_3-x_COPE_Use_Case_KPE_Legacy" name="Samsung Android OS 9 with Knox 3.x COPE Use Case KPE(Legacy)" status="sunset">
+                    <STIG>Samsung_Android_OS_9_Knox_3-x_COPE_KPE_Legacy_STIG</STIG>
+                </AssetLabel>
+                <AssetLabel id="Samsung_Android_10_Knox_3-x" name="Samsung Android 10 Knox 3.x" status="sunset">
+                    <STIG>Samsung_Android_10_Knox_3-x</STIG>
+                </AssetLabel>
+                <AssetLabel id="Samsung_Android_11_Knox_3-x" name="Samsung Android 11 Knox 3.x" status="sunset">
+                    <STIG>SS_Android_11_Knox_3-x_AE_STIG</STIG>
+                </AssetLabel>
+                <AssetLabel id="Samsung_Android_11_Knox_3-x_Legacy" name="Samsung Android 11 Knox 3.x Legacy" status="sunset">
+                    <STIG>SS_Android_11_Knox_3-x_Legacy_STIG</STIG>
+                </AssetLabel>
+                <AssetLabel id="Samsung_Android_12_KPE_3-x_COBO" name="Samsung Android 12 KPE 3.x COBO" status="sunset">
+                    <STIG>SS_Android_12_KPE_3-x_COBO_STIG</STIG>
+                </AssetLabel>
+                <AssetLabel id="Samsung_Android_12_KPE_3-x_COPE" name="Samsung Android 12 KPE 3.x COPE" status="sunset">
+                    <STIG>SS_Android_12_KPE_3-x_COPE_STIG</STIG>
+                </AssetLabel>
+                <AssetLabel id="Samsung_Android_13_KPE_3-x_COBO" name="Samsung Android 13 KPE 3.x COBO" status="sunset">
+                    <STIG>SS_Android_13_KPE_3-x_COBO_STIG</STIG>
+                </AssetLabel>
+                <AssetLabel id="Samsung_Android_13_KPE_3-x_COPE" name="Samsung Android 13 KPE 3.x COPE" status="sunset">
+                    <STIG>SS_Android_13_KPE_3-x_COPE_STIG</STIG>
+                </AssetLabel>
+                <AssetLabel id="Samsung_Android_OS_14_KPE_3-x_COBO" name="Samsung Android OS 14 KPE 3.x COBO" status="sunset">
+                    <STIG>SS_Android_OS_14_KPE_3-x_COBO_STIG</STIG>
+                </AssetLabel>
+                <AssetLabel id="Samsung_Android_OS_14_KPE_3-x_COPE" name="Samsung Android OS 14 KPE 3.x COPE" status="sunset">
+                    <STIG>SS_Android_OS_14_KPE_3-x_COPE_STIG</STIG>
+                </AssetLabel>
+                <AssetLabel id="Samsung_Android_15_COBO" name="Samsung Android 15 COBO" status="sunset">
+                    <STIG>SS_Android_15_COBO_STIG</STIG>
+                </AssetLabel>
+                <AssetLabel id="Samsung_Android_15_COPE" name="Samsung Android 15 COPE" status="sunset">
+                    <STIG>SS_Android_15_COPE_STIG</STIG>
+                </AssetLabel>
+                <AssetLabel id="Samsung_Android_15_BYOAD" name="Samsung Android 15 BYOAD" status="sunset">
+                    <STIG>SS_Android_15_BYOAD_STIG</STIG>
+                </AssetLabel>
+                <AssetLabel id="Samsung_Android_OS_17_KPE_3-x_COBO" name="Samsung Android OS 17 KPE 3.x COBO">
+                    <STIG>SS_Android_OS_17_KPE_3-x_COBO_STIG</STIG>
+                </AssetLabel>
+                <AssetLabel id="Samsung_Android_OS_17_KPE_3-x_COPE" name="Samsung Android OS 17 KPE 3.x COPE">
+                    <STIG>SS_Android_OS_17_KPE_3-x_COPE_STIG</STIG>
+                </AssetLabel>
+                <AssetLabel id="Google_Android_9-x" name="Google Android 9.x" status="sunset">
+                    <STIG>Google_Android_9-x_STIG</STIG>
+                </AssetLabel>
+                <AssetLabel id="Google_Android_10-x" name="Google Android 10.x" status="sunset">
+                    <STIG>Google_Android_10-x_STIG</STIG>
+                </AssetLabel>
+                <AssetLabel id="Google_Android_11_COBO" name="Google Android 11 COBO" status="sunset">
+                    <STIG>Google_Android_11_COBO_STIG</STIG>
+                </AssetLabel>
+                <AssetLabel id="Google_Android_11_COPE" name="Google Android 11 COPE" status="sunset">
+                    <STIG>Google_Android_11_COPE_STIG</STIG>
+                </AssetLabel>
+                <AssetLabel id="Google_Android_12_COBO" name="Google Android 12 COBO" status="sunset">
+                    <STIG>Google_Android_12_COBO_STIG</STIG>
+                </AssetLabel>
+                <AssetLabel id="Google_Android_12_COPE" name="Google Android 12 COPE" status="sunset">
+                    <STIG>Google_Android_12_COPE_STIG</STIG>
+                </AssetLabel>
+                <AssetLabel id="Google_Android_13_COBO" name="Google Android 13 COBO" status="sunset">
+                    <STIG>Google_Android_13_COBO_STIG</STIG>
+                </AssetLabel>
+                <AssetLabel id="Google_Android_13_COPE" name="Google Android 13 COPE" status="sunset">
+                    <STIG>Google_Android_13_COPE_STIG</STIG>
+                </AssetLabel>
+                <AssetLabel id="Google_Android_13_BYOAD" name="Google Android 13 BYOAD" status="sunset">
+                    <STIG>Google_Android_13_BYOAD_STIG</STIG>
+                </AssetLabel>
+                <AssetLabel id="Google_Android_14_COBO" name="Google Android 14 COBO">
+                    <STIG>Google_Android_14_COBO_STIG</STIG>
+                </AssetLabel>
+                <AssetLabel id="Google_Android_14_COPE" name="Google Android 14 COPE">
+                    <STIG>Google_Android_14_COPE_STIG</STIG>
+                </AssetLabel>
+                <AssetLabel id="Google_Android_15_COBO" name="Google Android 15 COBO">
+                    <STIG>Google_Android_15_COBO_STIG</STIG>
+                </AssetLabel>
+                <AssetLabel id="Google_Android_15_COPE" name="Google Android 15 COPE">
+                    <STIG>Google_Android_15_COPE_STIG</STIG>
+                </AssetLabel>
+                <AssetLabel id="MS_Android_11_COBO" name="Microsoft Android 11 COBO" status="sunset">
+                    <STIG>MS_Android_11_COBO_STIG</STIG>
+                </AssetLabel>
+                <AssetLabel id="MS_Android_11_COPE" name="Microsoft Android 11 COPE" status="sunset">
+                    <STIG>MS_Android_11_COPE_STIG</STIG>
+                </AssetLabel>
+                <AssetLabel id="Motorola_Android_9.x_COBO" name="Motorola Android 9.x COBO" status="sunset">
+                    <STIG>MOT_Android_9-x_COBO_STIG</STIG>
+                </AssetLabel>
+                <AssetLabel id="Motorola_Android_9.x_COPE" name="Motorola Android 9.x COPE" status="sunset">
+                    <STIG>MOT_Android_9-x_COPE_STIG</STIG>
+                </AssetLabel>
+                <AssetLabel id="Motorola_Solutions_Android_11_COBO" name="Motorola Android 11 COBO" status="sunset">
+                    <STIG>MOT_Solutions_Android_11_COBO_STIG</STIG>
+                </AssetLabel>
+                <AssetLabel id="Motorola_Solutions_Android_11_COPE" name="Motorola Android 11 COPE">
+                    <STIG>MOT_Solutions_Android_11_COPE_STIG</STIG>
+                </AssetLabel>
+                <AssetLabel id="Motorola_Solutions_Android_13_COBO" name="Motorola Android 13 COBO">
+                    <STIG>MOT_Solutions_Android_13_COBO_STIG</STIG>
+                </AssetLabel>
+                <AssetLabel id="Motorola_Solutions_Android_13_COPE" name="Motorola Android 13 COPE">
+                    <STIG>MOT_Solutions_Android_13_COPE_STIG</STIG>
+                </AssetLabel>
+                <AssetLabel id="Honeywell_Android_9.x_COBO" name="Honeywell Android 9.x COBO">
+                    <STIG>HW_Android_9-x_COBO_STIG</STIG>
+                </AssetLabel>
+                <AssetLabel id="Honeywell_Android_9.x_COPE" name="Honeywell Android 9.x COPE">
+                    <STIG>HW_Android_9-x_COPE_STIG</STIG>
+                </AssetLabel>
+                <AssetLabel id="Honeywell_Android_13_COBO" name="Honeywell Android 13 COBO">
+                    <STIG>HW_Android_13_COBO_STIG</STIG>
+                </AssetLabel>
+                <AssetLabel id="Honeywell_Android_13_COPE" name="Honeywell Android 13 COPE">
+                    <STIG>HW_Android_13_COPE_STIG</STIG>
+                </AssetLabel>
+                <AssetLabel id="Zebra_Android_10_COBO" name="Zebra Android 10 COBO" status="sunset">
+                    <STIG>Zebra_Android_10_COBO_STIG</STIG>
+                </AssetLabel>
+                <AssetLabel id="Zebra_Android_10_COPE" name="Zebra Android 10 COPE" status="sunset">
+                    <STIG>Zebra_Android_10_COPE_STIG</STIG>
+                </AssetLabel>
+                <AssetLabel id="Zebra_Android_11_COBO" name="Zebra Android 11 COBO" status="sunset">
+                    <STIG>Zebra_Android_11_COBO_STIG</STIG>
+                </AssetLabel>
+                <AssetLabel id="Zebra_Android_13_COBO" name="Zebra Android 13 COBO" status="sunset">
+                    <STIG>Zebra_Android_13_COBO_STIG</STIG>
+                </AssetLabel>
+                <AssetLabel id="Zebra_Android_13_COPE" name="Zebra Android 13 COPE" status="sunset">
+                    <STIG>Zebra_Android_13_COPE_STIG</STIG>
+                </AssetLabel>
+                <AssetLabel id="Zebra_Android_14_COBO" name="Zebra Android 14 COBO">
+                    <STIG>Zebra_Android_14_COBO_STIG</STIG>
+                </AssetLabel>
+                <AssetLabel id="Zebra_Android_14_COPE" name="Zebra Android 14 COPE">
+                    <STIG>Zebra_Android_14_COPE_STIG</STIG>
+                </AssetLabel>
+            </AssetLabel>
+            <AssetLabel id="apple_ios" name="Apple iOS">
+                <AssetLabel id="Apple_iOS_10" name="Apple iOS 10" status="removed">
+                    <STIG>Apple_iOS_10_STIG</STIG>
+                </AssetLabel>
+                <AssetLabel id="Apple_iOS_11" name="Apple iOS 11" status="sunset">
+                    <STIG>Apple_iOS_11_STIG</STIG>
+                </AssetLabel>
+                <AssetLabel id="Apple_iOS_12" name="Apple iOS 12" status="sunset">
+                    <STIG>Apple_iOS_12_STIG</STIG>
+                </AssetLabel>
+                <AssetLabel id="Apple_iOS_iPadOS_13" name="Apple iOS iPadOS 13" status="sunset">
+                    <STIG>Apple_iOS_iPadOS_13_STIG</STIG>
+                </AssetLabel>
+                <AssetLabel id="Apple_iOS_iPadOS_14" name="Apple iOS iPadOS 14" status="sunset">
+                    <STIG>Apple_iOS_iPadOS_14_STIG</STIG>
+                </AssetLabel>
+                <AssetLabel id="Apple_iOS-iPadOS_15" name="Apple iOS-iPadOS 15" status="sunset">
+                    <STIG>Apple_iOS-iPadOS_15_STIG</STIG>
+                </AssetLabel>
+                <AssetLabel id="Apple_iOS-iPadOS_16" name="Apple iOS-iPadOS 16" status="sunset">
+                    <STIG>Apple_iOS-iPadOS_16_STIG</STIG>
+                </AssetLabel>
+                <AssetLabel id="Apple_iOS-iPadOS_17" name="Apple iOS-iPadOS 17" status="sunset">
+                    <STIG>Apple_iOS-iPadOS_17_STIG</STIG>
+                </AssetLabel>
+                <AssetLabel id="Apple_iOS-iPadOS_18" name="Apple iOS-iPadOS 18" status="sunset">
+                    <STIG>Apple_iOS-iPadOS_18_STIG</STIG>
+                </AssetLabel>
+                <AssetLabel id="Apple_iOS-iPadOS_26" name="Apple iOS-iPadOS 26">
+                    <STIG>Apple_iOS-iPadOS_26_STIG</STIG>
+                </AssetLabel>
+                <!--AssetLabel id="Apple_iOS-iPadOS_16_MDFPP_3-3_BYOAD" name="Apple iOS/iPadOS 16 MDFPP 3.3 BYOAD" status="sunset">
+					<STIG>Apple_iOS-iPadOS_16_MDFPP_3-3_BYOAD_STIG</STIG>
+				</AssetLabel> -->
+                <AssetLabel id="Apple_iOS-iPadOS_16_BYOAD" name="Apple iOS-iPadOS 16 BYOAD" status="sunset">
+                    <STIG>Apple_iOS-iPadOS_16_BYOAD_STIG</STIG>
+                </AssetLabel>
+            </AssetLabel>
+            <AssetLabel id="BlackBerry_OS_10-3-x" name="BlackBerry OS 10.3.x" status="sunset">
+                <STIG>BlackBerry_OS_10-3-x_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="Microsoft_Windows_10_Mobile" name="Microsoft Windows 10 Mobile" status="sunset">
+                <STIG>Microsoft_Windows_10_Mobile_STIG</STIG>
+            </AssetLabel>
+        </AssetLabel>
+        <AssetLabel id="mobile_application" name="Mobile Application">
+            <STIG>PP_APP_V1.2</STIG>
+            <STIG>PP_APP_V1.2_DOD_ANNEX</STIG>
+            <AssetLabel id="mobile_device_management_agent" name="Mobile Device Management Agent">
+                <STIG>MOD_MDM_AGENT_V1.0</STIG>
+                <STIG>MOD_MDM_AGENT_V1.0_DOD_ANNEX</STIG>
+            </AssetLabel>
+        </AssetLabel>
+        <AssetLabel id="application" name="Application">
+            <STIG>Application_Security_Development_STIG</STIG>
+            <AssetLabel id="AvePoint_Compliance_Guardian" name="AvePoint Compliance Guardian">
+                <STIG>AvePoint_Compliance_Guardian_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="AvePoint_Fly_Server" name="AvePoint Fly Server">
+                <STIG>AvePoint_Fly_Server_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="SPEC_Innovations_Innoslate_4-x" name="SPEC Innovations Innoslate 4.x">
+                <STIG>SPEC_Innovations_Innoslate_4-x_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="AW_CylanceON-PREM" name="Arctic Wolf CylanceON-PREM">
+                <STIG>AW_CylanceON-PREM_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="AFS_Ax-OS" name="Axonius Federal Systems Ax-OS">
+                <STIG>AFS_Ax-OS_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="Dragos_Platform_2-x" name="Dragos Platform 2.x">
+                <STIG>Dragos_Platform_2-x_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="F5_NGINX" name="F5 NGINX">
+                <STIG>F5_NGINX_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="MS_Entra_ID" name="Microsoft Entra ID">
+                <STIG>MS_Entra_ID_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="SSS_TCMax_9-x" name="Soaring Software Solutions TCMax 9.x">
+                <STIG>SSS_TCMax_9-x</STIG>
+            </AssetLabel>
+            <AssetLabel id="Windows_Defender_Endpoint" name="Windows Defender Endpoint">
+                <STIG>Windows_Defender_Endpoint</STIG>
+            </AssetLabel>
+            <AssetLabel id="Okta_IDaaS" name="Okta IDaaS">
+                <STIG>Okta_IDaaS_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="antivirus" name="AntiVirus">
+                <AssetLabel id="Windows_Defender_Antivirus" name="Windows Defender Antivirus">
+                    <STIG>Windows_Defender_Antivirus</STIG>
+                </AssetLabel>
+                <AssetLabel id="McAfee_VirusScan88_Local_Client" name="McAfee VirusScan 8.8 Local Client" status="sunset">
+                    <STIG>McAfee_VirusScan88_Local_Client</STIG>
+                </AssetLabel>
+                <AssetLabel id="McAfee_VirusScan_Managed_Client" name="McAfee VirusScan 8.8 Managed Client" status="sunset">
+                    <STIG>McAfee_VirusScan88_Managed_Client</STIG>
+                </AssetLabel>
+                <AssetLabel id="McAfee_VSEL_1-9_2-0_Managed_Client" name="McAfee VSEL 1.9/2.0 Managed Client" status="sunset">
+                    <STIG>McAfee_VSEL_1-9_2-0_Managed_Client_STIG</STIG>
+                </AssetLabel>
+                <AssetLabel id="McAfee_VSEL_1-9_2-0_Local_Client" name="McAfee VSEL 1.9/2.0 Local Client" status="sunset">
+                    <STIG>McAfee_VSEL_1-9_2-0_Local_Client_STIG</STIG>
+                </AssetLabel>
+            </AssetLabel>
+            <AssetLabel id="ms_windows_firewall" name="Microsoft Windows Firewall with Advanced Security">
+                <STIG>Windows_Firewall</STIG>
+            </AssetLabel>
+            <AssetLabel id="McAfee_Application_Control_7-x" name="McAfee Application Control 7.x" status="sunset">
+                <STIG>McAfee_Application_Control_7-x_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="desktop_application" name="Desktop Application">
+                <AssetLabel id="adobe_acrobat" name="Adobe Acrobat">
+                    <AssetLabel id="Adobe_Acrobat_Reader_DC_Continuous_Track" name="Adobe Acrobat Reader DC Continuous Track">
+                        <STIG>Adobe_Acrobat_Reader_DC_Continuous_Track_STIG</STIG>
+                    </AssetLabel>
+                    <AssetLabel id="Adobe_Acrobat_Reader_DC_Classic_Track" name="Adobe Acrobat Reader DC Classic Track" status="sunset">
+                        <STIG>Adobe_Acrobat_Reader_DC_Classic_Track_STIG</STIG>
+                    </AssetLabel>
+                    <AssetLabel id="Adobe_Acrobat_Pro_DC_Continuous" name="Adobe Acrobat Pro DC Continuous">
+                        <STIG>Adobe_Acrobat_Pro_DC_Continuous_STIG</STIG>
+                    </AssetLabel>
+                    <AssetLabel id="Adobe_Acrobat_Pro_DC_Classic" name="Adobe Acrobat Pro DC Classic" status="sunset">
+                        <STIG>Adobe_Acrobat_Pro_DC_Classic_STIG</STIG>
+                    </AssetLabel>
+                </AssetLabel>
+                <AssetLabel id="office_automation" name="Office Automation">
+                    <AssetLabel id="ms_office_2010" name="Microsoft Office 2010">
+                        <AssetLabel id="ms_access_2010" name="Microsoft Access 2010" status="sunset">
+                            <STIG>Microsoft_Access_2010</STIG>
+                        </AssetLabel>
+                        <AssetLabel id="ms_excel_2010" name="Microsoft Excel 2010" status="sunset">
+                            <STIG>Microsoft_Excel_2010</STIG>
+                        </AssetLabel>
+                        <AssetLabel id="ms_infopath_2010" name="Microsoft InfoPath 2010" status="sunset">
+                            <STIG>Microsoft_InfoPath_2010</STIG>
+                        </AssetLabel>
+                        <AssetLabel id="ms_onenote_2010" name="Microsoft OneNote 2010" status="sunset">
+                            <STIG>Microsoft_OneNote_2010</STIG>
+                        </AssetLabel>
+                        <AssetLabel id="ms_outlook_2010" name="Microsoft Outlook 2010" status="sunset">
+                            <STIG>Microsoft_Outlook_2010</STIG>
+                        </AssetLabel>
+                        <AssetLabel id="ms_powerpoint_2010" name="Microsoft PowerPoint 2010" status="sunset">
+                            <STIG>Microsoft_PowerPoint_2010</STIG>
+                        </AssetLabel>
+                        <AssetLabel id="ms_project_2010" name="Microsoft Project 2010" status="sunset">
+                            <STIG>Microsoft_Project_2010</STIG>
+                        </AssetLabel>
+                        <AssetLabel id="ms_publisher_2010" name="Microsoft Publisher 2010" status="sunset">
+                            <STIG>Microsoft_Publisher_2010</STIG>
+                        </AssetLabel>
+                        <AssetLabel id="ms_office_system_2010" name="Microsoft Office System 2010" status="sunset">
+                            <STIG>Microsoft_Office_System_2010</STIG>
+                        </AssetLabel>
+                        <AssetLabel id="ms_word_2010" name="Microsoft Word 2010" status="sunset">
+                            <STIG>Microsoft_Word_2010</STIG>
+                        </AssetLabel>
+                    </AssetLabel>
+                    <AssetLabel id="ms_office_2013" name="Microsoft Office 2013">
+                        <AssetLabel id="ms_access_2013" name="Microsoft Access 2013" status="sunset">
+                            <STIG>Microsoft_Access_2013</STIG>
+                        </AssetLabel>
+                        <AssetLabel id="ms_excel_2013" name="Microsoft Excel 2013" status="sunset">
+                            <STIG>Microsoft_Excel_2013</STIG>
+                        </AssetLabel>
+                        <AssetLabel id="ms_infopath_2013" name="Microsoft InfoPath 2013" status="sunset">
+                            <STIG>Microsoft_InfoPath_2013</STIG>
+                        </AssetLabel>
+                        <AssetLabel id="ms_office_system_2013" name="Microsoft Office System 2013" status="sunset">
+                            <STIG>Microsoft_Office_System_2013</STIG>
+                        </AssetLabel>
+                        <AssetLabel id="ms_onenote_2013" name="Microsoft OneNote 2013" status="sunset">
+                            <STIG>Microsoft_OneNote_2013</STIG>
+                        </AssetLabel>
+                        <AssetLabel id="ms_outlook_2013" name="Microsoft Outlook 2013" status="sunset">
+                            <STIG>Microsoft_Outlook_2013</STIG>
+                        </AssetLabel>
+                        <AssetLabel id="ms_powerpoint_2013" name="Microsoft PowerPoint 2013" status="sunset">
+                            <STIG>Microsoft_PowerPoint_2013</STIG>
+                        </AssetLabel>
+                        <AssetLabel id="ms_project_2013" name="Microsoft Project 2013" status="sunset">
+                            <STIG>Microsoft_Project_2013</STIG>
+                        </AssetLabel>
+                        <AssetLabel id="ms_publisher_2013" name="Microsoft Publisher 2013" status="sunset">
+                            <STIG>Microsoft_Publisher_2013</STIG>
+                        </AssetLabel>
+                        <AssetLabel id="ms_visio_2013" name="Microsoft Visio 2013" status="sunset">
+                            <STIG>Microsoft_Visio_2013</STIG>
+                        </AssetLabel>
+                        <AssetLabel id="ms_word_2013" name="Microsoft Word 2013" status="sunset">
+                            <STIG>Microsoft_Word_2013</STIG>
+                        </AssetLabel>
+                        <AssetLabel id="ms_lync_2013" name="Microsoft Lync 2013" status="sunset">
+                            <STIG>Microsoft_Lync_2013</STIG>
+                        </AssetLabel>
+                        <AssetLabel id="ms_groove_2013" name="Microsoft Groove 2013" status="sunset">
+                            <STIG>Microsoft_Groove_2013</STIG>
+                        </AssetLabel>
+                        <AssetLabel id="ms_sharepoint_designer_2013" name="Microsoft SharePoint Designer 2013">
+                            <STIG>Microsoft_SharePoint_Designer_2013</STIG>
+                        </AssetLabel>
+                    </AssetLabel>
+                    <AssetLabel id="ms_office_2016" name="Microsoft Office 2016" status="sunset">
+                        <AssetLabel id="ms_access_2016" name="Microsoft Access 2016" status="sunset">
+                            <STIG>Microsoft_Access_2016</STIG>
+                        </AssetLabel>
+                        <AssetLabel id="ms_excel_2016" name="Microsoft Excel 2016" status="sunset">
+                            <STIG>Microsoft_Excel_2016</STIG>
+                        </AssetLabel>
+                        <AssetLabel id="ms_office_system_2016" name="Microsoft Office System 2016" status="sunset">
+                            <STIG>Microsoft_Office_System_2016</STIG>
+                        </AssetLabel>
+                        <AssetLabel id="ms_onenote_2016" name="Microsoft OneNote 2016" status="sunset">
+                            <STIG>Microsoft_OneNote_2016</STIG>
+                        </AssetLabel>
+                        <AssetLabel id="ms_onedrive_for_business_2016" name="Microsoft OneDrive for Business 2016" status="sunset">
+                            <STIG>Microsoft_OneDrive_for_Business_2016</STIG>
+                        </AssetLabel>
+                        <AssetLabel id="ms_outlook_2016" name="Microsoft Outlook 2016" status="sunset">
+                            <STIG>Microsoft_Outlook_2016</STIG>
+                        </AssetLabel>
+                        <AssetLabel id="ms_skype_for_business_2016" name="Microsoft Skype for Business 2016" status="sunset">
+                            <STIG>Microsoft_Skype_for_Business_2016</STIG>
+                        </AssetLabel>
+                        <AssetLabel id="ms_powerpoint_2016" name="Microsoft PowerPoint 2016" status="sunset">
+                            <STIG>Microsoft_PowerPoint_2016</STIG>
+                        </AssetLabel>
+                        <AssetLabel id="ms_project_2016" name="Microsoft Project 2016" status="sunset">
+                            <STIG>Microsoft_Project_2016</STIG>
+                        </AssetLabel>
+                        <AssetLabel id="ms_publisher_2016" name="Microsoft Publisher 2016" status="sunset">
+                            <STIG>Microsoft_Publisher_2016</STIG>
+                        </AssetLabel>
+                        <AssetLabel id="ms_visio_2016" name="Microsoft Visio 2016" status="sunset">
+                            <STIG>Microsoft_Visio_2016</STIG>
+                        </AssetLabel>
+                        <AssetLabel id="ms_word_2016" name="Microsoft Word 2016" status="sunset">
+                            <STIG>Microsoft_Word_2016</STIG>
+                        </AssetLabel>
+                    </AssetLabel>
+                    <AssetLabel id="ms_office_365" name="Microsoft Office 365">
+                        <AssetLabel id="Microsoft_Office_365_ProPlus" name="Microsoft Office 365 ProPlus">
+                            <STIG>MS_Office_365_ProPlus_STIG</STIG>
+                        </AssetLabel>
+                    </AssetLabel>
+                </AssetLabel>
+                <AssetLabel id="web_browser" name="Web Browser">
+                    <STIG>PP_APP_WEBBROWSER_EP_v2.0</STIG>
+                    <STIG>PP_APP_WEBBROWSER_EP_v2.0_DOD_ANNEX</STIG>
+                    <AssetLabel id="ie" name="Microsoft Internet Explorer">
+                        <AssetLabel id="ie10" name="Microsoft Internet Explorer 10" status="sunset">
+                            <STIG>IE_10_STIG</STIG>
+                        </AssetLabel>
+                        <AssetLabel id="ie11" name="Microsoft Internet Explorer 11" status="sunset">
+                            <STIG>IE_11_STIG</STIG>
+                        </AssetLabel>
+                    </AssetLabel>
+                    <AssetLabel id="chrome" name="Google Chrome for Windows">
+                        <STIG>Google_Chrome_Current_Windows</STIG>
+                    </AssetLabel>
+                    <AssetLabel id="firefox" name="Mozilla Firefox">
+                        <STIG>Mozilla Firefox STIG</STIG>
+                    </AssetLabel>
+                    <AssetLabel id="ms_edge" name="Microsoft Edge">
+                        <STIG>MS_Edge_STIG</STIG>
+                    </AssetLabel>
+                </AssetLabel>
+            </AssetLabel>
+            <AssetLabel id="hbss" name="Host-based Security System (HBSS)">
+                <AssetLabel id="HBSS_Distributed_Repository" name="HBSS Distributed Repository" status="sunset">
+                    <STIG>HBSS_Distributed_Repository</STIG>
+                </AssetLabel>
+                <AssetLabel id="ESS_McAfee_Agent" name="ESS Trellix Agent">
+                    <STIG>ESS_McAfee_Agent_STIG</STIG>
+                </AssetLabel>
+                <AssetLabel id="HBSS_Rogue_Sensor" name="ESS Rogue Sensor">
+                    <STIG>HBSS_Rogue_Sensor</STIG>
+                </AssetLabel>
+                <AssetLabel id="HBSS_-_Remote_Console" name="ESS Remote Console">
+                    <STIG>HBSS_-_Remote_Console</STIG>
+                </AssetLabel>
+                <AssetLabel id="HBSS_PolicyAuditor" name="ESS Policy Auditor">
+                    <STIG>HBSS_PolicyAuditor</STIG>
+                </AssetLabel>
+                <AssetLabel id="HBSS_Staging_Server" name="ESS Staging Server">
+                    <STIG>HBSS_Staging_Server</STIG>
+                </AssetLabel>
+                <AssetLabel id="HBSS_Agent_Handler" name="ESS Agent Handler">
+                    <STIG>HBSS_Agent_Handler</STIG>
+                </AssetLabel>
+                <AssetLabel id="ESS_ePO_5.x" name="ESS ePO 5.x">
+                    <STIG>ESS_ePO_5-3_5-9_STIG</STIG>
+                </AssetLabel>
+                <AssetLabel id="HBSS_AssetModule" name="HBSS Asset Baseline Monitor">
+                    <STIG>HBSS_AssetModule</STIG>
+                </AssetLabel>
+                <AssetLabel id="HBSS_HIP_8_Firewall" name="HBSS HIP 8 Firewall" status="sunset">
+                    <STIG>HBSS_HIP_8_Firewall</STIG>
+                </AssetLabel>
+                <AssetLabel id="HBSS_HIP_8" name="HBSS HIP 8" status="sunset">
+                    <STIG>HBSS_HIP_8</STIG>
+                </AssetLabel>
+                <AssetLabel id="McAfee_ENS_10-x_Local_Client" name="Trellix ENS 10.x Local Client">
+                    <STIG>McAfee_ENS_10-x_Local_Client_STIG</STIG>
+                </AssetLabel>
+                <AssetLabel id="McAfee_ENS_10-x" name="Trellix ENS 10.x">
+                    <STIG>McAfee_ENS_10-x_STIG</STIG>
+                </AssetLabel>
+                <AssetLabel id="McAfee_TIE-DXL" name="Trellix TIE-DXL">
+                    <STIG>McAfee_TIE-DXL_STIG</STIG>
+                </AssetLabel>
+                <AssetLabel id="McAfee_Application_Control_8-x" name="Trellix Application Control 8.x">
+                    <STIG>McAfee_Application_Control_8-x_STIG</STIG>
+                </AssetLabel>
+            </AssetLabel>
+            <AssetLabel id="security_suites" name="Security Suites">
+                <AssetLabel id="Tanium_6.5" name="Tanium 6.5" status="sunset">
+                    <STIG>Tanium_6-5_STIG</STIG>
+                </AssetLabel>
+                <AssetLabel id="Tanium_7.0" name="Tanium 7.0" status="sunset">
+                    <STIG>Tanium_7.0_STIG</STIG>
+                </AssetLabel>
+                <AssetLabel id="Tanium_7.3" name="Tanium 7.3" status="sunset">
+                    <STIG>Tanium_7.3_STIG</STIG>
+                </AssetLabel>
+                <AssetLabel id="Tanium_7.x" name="Tanium 7.x">
+                    <STIG>Tanium_7-x_STIG</STIG>
+                </AssetLabel>
+                <AssetLabel id="Tanium_7-x_TanOS" name="Tanium 7.x on TanOS">
+                    <STIG>Tanium_7-x_TanOS_STIG</STIG>
+                </AssetLabel>
+                <AssetLabel id="Bromium_Secure_Platform_4-x" name="Bromium Secure Platform 4.x" status="sunset">
+                    <STIG>Bromium_Secure_Platform_4-x_STIG</STIG>
+                </AssetLabel>
+                <AssetLabel id="Trend_Micro_Deep_Security_9-x" name="Trend Micro Deep Security 9.x" status="sunset">
+                    <STIG>Trend_Micro_Deep_Security_9-x_STIG</STIG>
+                </AssetLabel>
+                <AssetLabel id="Xylok_Security_Suite_20-x" name="Xylok Security Suite 20.x">
+                    <STIG>Xylok_Security_Suite_20-x_STIG</STIG>
+                </AssetLabel>
+                <AssetLabel id="Palo_Alto_Networks_Prisma_Cloud_Compute" name="Palo Alto Networks Prisma Cloud Compute">
+                    <STIG>PAN_Prisma_Cloud_Compute_STIG</STIG>
+                </AssetLabel>
+            </AssetLabel>
+            <AssetLabel id="remote_desktop" name="Remote Desktop">
+                <AssetLabel id="citrix_xendesktop_7.x" name="Citrix XenDesktop 7.x">
+                    <AssetLabel id="Citrix_XenDesktop_Delivery_Controller" name="Citrix XenDesktop 7.x Delivery Controller" status="sunset">
+                        <STIG>Citrix_XenDesktop_Delivery_Controller_STIG</STIG>
+                    </AssetLabel>
+                    <AssetLabel id="Citrix_XenDesktop_License_Server" name="Citrix XenDesktop 7.x License Server" status="sunset">
+                        <STIG>Citrix_XenDesktop_License_Server_STIG</STIG>
+                    </AssetLabel>
+                    <AssetLabel id="Citrix_XenDesktop_7-x_Receiver" name="Citrix XenDesktop 7.x Receiver" status="sunset">
+                        <STIG>Citrix_XenDesktop_7-x_Receiver_STIG</STIG>
+                    </AssetLabel>
+                    <AssetLabel id="Citrix_XenDesktop_StoreFront" name="Citrix XenDesktop 7.x StoreFront" status="sunset">
+                        <STIG>Citrix_XenDesktop_StoreFront_STIG</STIG>
+                    </AssetLabel>
+                    <AssetLabel id="Citrix_XenDesktop_7-x_Windows_VDA" name="Citrix XenDesktop 7.x Windows Virtual Delivery Agent" status="sunset">
+                        <STIG>Citrix_XenDesktop_7-x_Windows_VDA_STIG</STIG>
+                    </AssetLabel>
+                    <AssetLabel id="Citrix_VAD_7-x_Delivery_Controller" name="Citrix Virtual Apps and Desktop 7.x Delivery Controller" status="sunset">
+                        <STIG>Citrix_VAD_7-x_Delivery_Controller_STIG</STIG>
+                    </AssetLabel>
+                    <AssetLabel id="Citrix_VAD_7-x_License_Server" name="Citrix Virtual Apps and Desktop 7.x License Server" status="sunset">
+                        <STIG>Citrix_VAD_7-x_License_Server_STIG</STIG>
+                    </AssetLabel>
+                    <AssetLabel id="Citrix_VAD_7-x_Linux_VDA" name="Citrix Virtual Apps and Desktop 7.x Linux Virtual Delivery Agent" status="sunset">
+                        <STIG>Citrix_VAD_7-x_Linux_VDA_STIG</STIG>
+                    </AssetLabel>
+                    <AssetLabel id="Citrix_VAD_7-x_StoreFront" name="Citrix Virtual Apps and Desktop 7.x StoreFront" status="sunset">
+                        <STIG>Citrix_VAD_7-x_StoreFront_STIG</STIG>
+                    </AssetLabel>
+                    <AssetLabel id="Citrix_VAD_7x_Windows_VDA" name="Citrix Virtual Apps and Desktop 7.x Windows Virtual Delivery Agent" status="sunset">
+                        <STIG>Citrix_VAD_7x_Windows_VDA_STIG</STIG>
+                    </AssetLabel>
+                    <AssetLabel id="Citrix_VAD_7-x_Workspace_App" name="Citrix Virtual Apps and Desktop 7.x Workspace App" status="sunset">
+                        <STIG>Citrix_VAD_7-x_Workspace_App_STIG</STIG>
+                    </AssetLabel>
+                </AssetLabel>
+                <AssetLabel id="vmware_horizon_7.x" name="VMware Horizon 7.x">
+                    <AssetLabel id="VMware_Horizon_7.x_Agent" name="VMware Horizon 7.x Agent">
+                        <STIG>VMware_Horizon_7-13_Agent_STIG</STIG>
+                    </AssetLabel>
+                    <AssetLabel id="VMware_Horizon_7.x_Client" name="VMware Horizon 7.x Client">
+                        <STIG>VMware_Horizon_7-13_Client_STIG</STIG>
+                    </AssetLabel>
+                    <AssetLabel id="VMware_Horizon_7.x_Connection_Server" name="VMware Horizon 7.x Connection Server" status="sunset">
+                        <STIG>VMware_Horizon_7-13_Connection_Server_STIG</STIG>
+                    </AssetLabel>
+                </AssetLabel>
+            </AssetLabel>
+            <AssetLabel id="application_framework" name="Application Framework">
+                <AssetLabel id="MS_Dot_Net_Framework" name="MS_Dot_Net_Framework">
+                    <STIG>MS_Dot_Net_Framework</STIG>
+                </AssetLabel>
+            </AssetLabel>
+            <AssetLabel id="java" name="Java">
+                <AssetLabel id="JRE_8_and_UNIX" name="Java Runtime Environment (JRE) 8 for UNIX" status="sunset">
+                    <STIG>JRE_8_and_UNIX_STIG</STIG>
+                </AssetLabel>
+                <AssetLabel id="JRE_8_and_Windows" name="Java Runtime Environment (JRE) 8 for Windows" status="sunset">
+                    <STIG>JRE_8_and_Windows_STIG</STIG>
+                </AssetLabel>
+            </AssetLabel>
+            <AssetLabel id="server_application" name="Server Application">
+                <AssetLabel id="RH_Ansible_Automation_Controller" name="Red Hat Ansible Automation Controller">
+                    <STIG>RH_Ansible_Automation_Controller_Web_Server_STIG</STIG>
+                    <STIG>RH_Ansible_Automation_Controller_App_Server_STIG</STIG>
+                </AssetLabel>
+                <AssetLabel id="ArcGIS_Server_10.3" name="ArcGIS for Server 10.3" status="sunset">
+                    <STIG>ArcGIS_Server_10.3_STIG</STIG>
+                </AssetLabel>
+                <AssetLabel id="IBM_MQ_Application_9.0" name="IBM MQ Appliance v9.0" status="sunset">
+                    <STIG>IBM_MQ_Appliance_V9-0_AS_STIG</STIG>
+                    <STIG>IBM_MQ_Appliance_v9-0_NDM_STIG</STIG>
+                </AssetLabel>
+                <AssetLabel id="uem_server" name="Unified Endpoint Management Server">
+                    <STIG>UEM_Server_SRG</STIG>
+                    <STIG>UEM_Agent_SRG</STIG>
+                    <AssetLabel id="Omnissa_WS1_UEM_Server" name="Omnissa WS1 UEM Server">
+                        <STIG>Omnissa_WS1_UEM_Server_STIG</STIG>
+                    </AssetLabel>
+                    <AssetLabel id="MS_Intune_MDM_Service_Desktop_Mobile" name="Microsoft Intune MDM Service Desktop and Mobile">
+                        <STIG>MS_Intune_MDM_Service_Desktop_Mobile_STIG</STIG>
+                    </AssetLabel>
+                    <AssetLabel id="Omnissa_WS1_UEM_Agent" name="Omnissa WS1 UEM Agent">
+                        <STIG>Omnissa_WS1_UEM_Agent_STIG</STIG>
+                    </AssetLabel>
+                    <!--<AssetLabel id="MS_Intune" name="Microsoft Intune">
+						<STIG>MS_Intune_STIG</STIG>
+					</AssetLabel>-->
+                </AssetLabel>
+                <AssetLabel id="mdm" name="Mobile Device Manager">
+                    <STIG>PP_MDM_V4.2</STIG>
+                    <STIG>PP_MDM_V4.2_DOD_ANNEX</STIG>
+                    <AssetLabel id="IBM_MaaS360_v2-3-x_MDM" name="IBM MaaS360 v2.3.x MDM" status="sunset">
+                        <STIG>IBM_MaaS360_v2-3-x_MDM_STIG</STIG>
+                    </AssetLabel>
+                    <AssetLabel id="IBM_MaaS360_with_Watson_v10.x_MDM" name="IBM MaaS360 with Watson v10.x MDM">
+                        <STIG>IBM_MaaS360_with_Watson_v10.x_MDM_STIG</STIG>
+                    </AssetLabel>
+                    <AssetLabel id="MobileIron_Core_v9-x_MDM" name="MobileIron Core v9.x MDM" status="removed">
+                        <STIG>MobileIron_Core_v9-x_MDM_STIG</STIG>
+                    </AssetLabel>
+                    <AssetLabel id="MobileIron_Core_v10-x_MDM" name="MobileIron Core v10.x MDM">
+                        <STIG>MobileIron_Core_v10-x_MDM_STIG</STIG>
+                    </AssetLabel>
+                    <AssetLabel id="Ivanti_MI_Core_MDM_Server" name="Ivanti MobileIron Core MDM Server">
+                        <STIG>Ivanti_MI_Core_MDM_Server_STIG</STIG>
+                    </AssetLabel>
+                    <AssetLabel id="BlackBerry_BES_12-5-x" name="BlackBerry BES 12.5.x MDM" status="removed">
+                        <STIG>BlackBerry_BES_12-5-x_STIG</STIG>
+                    </AssetLabel>
+                    <AssetLabel id="BB_UEM_12-7" name="BlackBerry UEM 12.7" status="removed">
+                        <STIG>BB_UEM_12-7_STIG</STIG>
+                    </AssetLabel>
+                    <AssetLabel id="BB_UEM_12-8" name="BlackBerry UEM 12.8" status="sunset">
+                        <STIG>BB_UEM_12-8_STIG</STIG>
+                    </AssetLabel>
+                    <AssetLabel id="BB_UEM_12-11" name="BlackBerry UEM 12.11" status="sunset">
+                        <STIG>BB_UEM_12-11_STIG</STIG>
+                    </AssetLabel>
+                    <AssetLabel id="BB_UEM_MDM_STIG" name="BlackBerry UEM">
+                        <STIG>BB_UEM_MDM_STIG</STIG>
+                    </AssetLabel>
+                    <AssetLabel id="BB_CylancePROTECT_Mobile_for_UEM" name="BlackBerry CylancePROTECT Mobile for UEM">
+                        <STIG>BB_CylancePROTECT_Mobile_for_UEM_STIG</STIG>
+                    </AssetLabel>
+                    <AssetLabel id="BEMS_2-x" name="BlackBerry Enterprise Mobility Server 2.x">
+                        <STIG>BEMS_2-x_STIG</STIG>
+                    </AssetLabel>
+                    <AssetLabel id="BEMS_3-x" name="BlackBerry Enterprise Mobility Server 3.x">
+                        <STIG>BEMS_3-x_STIG</STIG>
+                    </AssetLabel>
+                    <AssetLabel id="Samsung_SDS_EMM_v1.5.x" name="Samsung SDS EMM v1.5.x" status="removed">
+                        <STIG>Samsung_SDS_EMM_v1-5-x_STIG</STIG>
+                    </AssetLabel>
+                    <AssetLabel id="Samsung_SDS_EMM" name="Samsung SDS EMM">
+                        <STIG>Samsung_SDS_EMM_STIG</STIG>
+                    </AssetLabel>
+                    <AssetLabel id="VMware_Workspace_ONE_UEM" name="VMware Workspace ONE UEM" status="sunset">
+                        <STIG>VMware_Workspace_ONE_UEM_STIG</STIG>
+                    </AssetLabel>
+                    <AssetLabel id="VMW_AW_v9-x_MDM" name="VMware AirWatch v9.x MDM" status="sunset">
+                        <STIG>VMW_AW_v9-x_MDM_STIG</STIG>
+                    </AssetLabel>
+                </AssetLabel>
+                <AssetLabel id="mes" name="Mobile Enterprise Service">
+                    <AssetLabel id="ISEC_EMM_Suite_v6-x_STIG" name="ISEC EMM Suite v6.x">
+                        <STIG>ISEC_EMM_Suite_v6-x_STIG</STIG>
+                    </AssetLabel>
+                    <AssetLabel id="ISEC7_Sphere" name="ISEC7 Sphere">
+                        <STIG>ISEC7_Sphere</STIG>
+                    </AssetLabel>
+                    <AssetLabel id="Jamf_Pro_v10-x_EMM" name="Jamf Pro v10.x EMM">
+                        <STIG>Jamf_Pro_v10-x_EMM_STIG</STIG>
+                    </AssetLabel>
+                </AssetLabel>
+                <AssetLabel id="vcenter_server" name="VMware vCenter Server">
+                    <AssetLabel id="vcenter_server_5" name="VMware vCenter Server 5" status="sunset">
+                        <STIG>VMWare_vCenter_Server_5.0_STIG</STIG>
+                    </AssetLabel>
+                    <AssetLabel id="vcenter_server_6" name="VMware vCenter Server 6" status="sunset">
+                        <STIG>VMware_vSphere_vCenter_Server_6.0_STIG</STIG>
+                    </AssetLabel>
+                    <AssetLabel id="vcenter_server_6-5" name="VMware vCenter Server 6.5" status="sunset">
+                        <STIG>VMware_vSphere_6-5_vCenter_Server_for_Windows_STIG</STIG>
+                    </AssetLabel>
+                    <AssetLabel id="vcenter_server_6-7" name="VMware vSphere 6.7 vCenter" status="sunset">
+                        <STIG>VMW_vSphere_6-7_vCenter_STIG</STIG>
+                    </AssetLabel>
+                    <AssetLabel id="vcenter_server_7-0" name="VMware vSphere 7.0 vCenter">
+                        <STIG>VMW_vSphere_7-0_vCenter_STIG</STIG>
+                    </AssetLabel>
+                    <AssetLabel id="vcenter_server_8-0" name="VMware vSphere 8.0 vCenter">
+                        <STIG>VMW_vSphere_8-0_vCenter_STIG</STIG>
+                    </AssetLabel>
+                </AssetLabel>
+                <AssetLabel id="email_server" name="E-Mail Server">
+                    <AssetLabel id="Exchange_2010_Client_Access_Server" name="Microsoft Exchange 2010 Client Access Server">
+                        <STIG>Exchange_2010_Client_Access_STIG</STIG>
+                    </AssetLabel>
+                    <AssetLabel id="Exchange_2010_Edge_Transport_Server" name="Microsoft Exchange 2010 Edge Transport Server">
+                        <STIG>Exchange_2010_Edge_Transport_Server_STIG</STIG>
+                    </AssetLabel>
+                    <AssetLabel id="Exchange_2010_Hub_Transport_Server" name="Microsoft Exchange 2010 Hub Transport Server">
+                        <STIG>Exchange_2010_Hub_Transport_Server_STIG</STIG>
+                    </AssetLabel>
+                    <AssetLabel id="Exchange_2010_Mailbox_Server" name="Microsoft Exchange 2010 Mailbox Server">
+                        <STIG>Exchange_2010_Mailbox_Server_STIG</STIG>
+                    </AssetLabel>
+                    <AssetLabel id="MS_Exchange_2013_CAS" name="Microsoft Exchange 2013 Client Access Server" status="sunset">
+                        <STIG>MS_Exchange_2013_CAS_STIG</STIG>
+                    </AssetLabel>
+                    <AssetLabel id="MS_Exchange_2013_Edge" name="Microsoft Exchange 2013 Edge Transport Server" status="sunset">
+                        <STIG>MS_Exchange_2013_Edge_STIG</STIG>
+                    </AssetLabel>
+                    <AssetLabel id="MS_Exchange_2013_Mailbox" name="Microsoft Exchange 2013 Mailbox Server" status="sunset">
+                        <STIG>MS_Exchange_2013_Mailbox_STIG</STIG>
+                    </AssetLabel>
+                    <AssetLabel id="MS_Exchange_2016_Edge_Transport_Server" name="Microsoft Exchange 2016 Edge Transport Server">
+                        <STIG>MS_Exchange_2016_Edge_Transport_Server_STIG</STIG>
+                    </AssetLabel>
+                    <AssetLabel id="MS_Exchange_2016_Mailbox_Server" name="Microsoft Exchange 2016 Mailbox Server">
+                        <STIG>MS_Exchange_2016_Mailbox_Server_STIG</STIG>
+                    </AssetLabel>
+                    <AssetLabel id="MS_Exchange_2019_Edge_Server" name="Microsoft Exchange 2019 Edge Server">
+                        <STIG>MS_Exchange_2019_Edge_Server_STIG</STIG>
+                    </AssetLabel>
+                    <AssetLabel id="MS_Exchange_2019_Mailbox_Server" name="Microsoft Exchange 2019 Mailbox Server">
+                        <STIG>MS_Exchange_2019_Mailbox_Server_STIG</STIG>
+                    </AssetLabel>
+                </AssetLabel>
+                <AssetLabel id="database_server" name="Database Server">
+                    <Description>Covers database management systems (DBMSs) and databases.</Description>
+                    <STIG>Database_Generic_SRG</STIG>
+                    <AssetLabel id="Oracle_Database_11g_Instance" name="Oracle Database 11g Instance" status="sunset">
+                        <STIG>Oracle_Database_11g_Instance_STIG</STIG>
+                    </AssetLabel>
+                    <AssetLabel id="Oracle_Database_11g_Installation" name="Oracle Database 11g Installation" status="sunset">
+                        <STIG>Oracle_Database_11g_Installation_STIG</STIG>
+                    </AssetLabel>
+                    <AssetLabel id="Oracle_Database_11.2g" name="Oracle Database 11.2g" status="sunset">
+                        <STIG>Oracle_Database_11.2g_STIG</STIG>
+                    </AssetLabel>
+                    <AssetLabel id="Oracle_Database_12c" name="Oracle Database 12c" status="sunset">
+                        <STIG>Oracle_Database_12c_STIG</STIG>
+                    </AssetLabel>
+                    <AssetLabel id="Oracle_Database_19c" name="Oracle Database 19c">
+                        <STIG>Oracle_Database_19c_STIG</STIG>
+                    </AssetLabel>
+                    <AssetLabel id="Oracle_MySQL_8.0" name="Oracle MySQL 8.0">
+                        <STIG>Oracle_MySQL_8.0_STIG</STIG>
+                    </AssetLabel>
+                    <AssetLabel id="Microsoft_SQL_Server_2012_Database" name="Microsoft SQL Server Management Studio 2012" status="sunset">
+                        <STIG>Microsoft_SQL_Server_2012_Database__Security_Technical_Implementation_Guide_NewBenchmark</STIG>
+                    </AssetLabel>
+                    <AssetLabel id="Microsoft_SQL_Server_2012_Database_Instance" name="Microsoft SQL Server 2012 Database Instance" status="sunset">
+                        <STIG>Microsoft_SQL_Server_2012_Database_Instance_Security_Technical_Implementation_Guide</STIG>
+                    </AssetLabel>
+                    <AssetLabel id="MS_SQL_Server_2014_Database" name="Microsoft SQL Server Management Studio 2014" status="sunset">
+                        <STIG>MS_SQL_Server_2014_Database_STIG</STIG>
+                    </AssetLabel>
+                    <AssetLabel id="MS_SQL_Server_2014_Instance" name="Microsoft SQL Server 2014 Database Instance" status="sunset">
+                        <STIG>MS_SQL_Server_2014_Instance_STIG</STIG>
+                    </AssetLabel>
+                    <AssetLabel id="MS_SQL_Server_2016_Database" name="Microsoft SQL Server Management Studio 2016">
+                        <STIG>MS_SQL_Server_2016_Database_STIG</STIG>
+                    </AssetLabel>
+                    <AssetLabel id="MS_SQL_Server_2016_Instance" name="Microsoft SQL Server 2016 Database Instance">
+                        <STIG>MS_SQL_Server_2016_Instance_STIG</STIG>
+                    </AssetLabel>
+                    <!--AssetLabel id="MS_SQL_Server_2022_Database" name="Microsoft SQL Server 2022 Database">
+                        <STIG>MS_SQL_Server_2022_Database_STIG</STIG>
+                    </AssetLabel>
+                    <AssetLabel id="MS_SQL_Server_2022_Instance" name="Microsoft SQL Server 2022 Instance">
+                        <STIG>MS_SQL_Server_2022_Instance_STIG</STIG>
+                    </AssetLabel-->
+                    <AssetLabel id="EPAS" name="EnterpriseDB Postgres Advanced Server (EPAS)">
+                        <STIG>EPAS_STIG</STIG>
+                    </AssetLabel>
+                    <AssetLabel id="EDB_Postgres_Advanced_Server_v9-6" name="EDB Postgres Advanced Server v9.6" status="sunset">
+                        <STIG>EDB_Postgres_Advanced_Server_STIG</STIG>
+                    </AssetLabel>
+                    <AssetLabel id="EDB_Postgres_Advanced_Server_v11_on_Windows" name="EDB Postgres Advanced Server v11 on Windows" status="sunset">
+                        <STIG>EDB_Postgres_Advanced_Server_v11_on_Windows_STIG</STIG>
+                    </AssetLabel>
+                    <AssetLabel id="PostgreSQL_9.x" name="PostgreSQL 9.x" status="sunset">
+                        <STIG>PostgreSQL_9-x_STIG</STIG>
+                    </AssetLabel>
+                    <AssetLabel id="CA_IDMS" name="CA IDMS">
+                        <STIG>CA_IDMS_STIG</STIG>
+                    </AssetLabel>
+                    <AssetLabel id="Crunchy_Data_PostgreSQL" name="Crunchy Data PostgreSQL">
+                        <STIG>Crunchy_Data_PostgreSQL_STIG</STIG>
+                    </AssetLabel>
+                    <AssetLabel id="CD_Postgres_16" name="Crunchy Data Postgres 16">
+                        <STIG>CD_Postgres_16_STIG</STIG>
+                    </AssetLabel>
+                    <AssetLabel id="IBM_DB2_V10.5_LUW" name="IBM DB2 V10.5 LUW">
+                        <STIG>IBM_DB2_V10-5_LUW_STIG</STIG>
+                    </AssetLabel>
+                    <AssetLabel id="MongoDB_Enterprise_Advanced_3-x" name="MongoDB Enterprise Advanced 3.x" status="sunset">
+                        <STIG>MongoDB_3-x_STIG</STIG>
+                    </AssetLabel>
+                    <AssetLabel id="MongoDB_Enterprise_Advanced_4-x" name="MongoDB Enterprise Advanced 4.x" status="sunset">
+                        <STIG>MongoDB_Enterprise_Advanced_4-x_STIG</STIG>
+                    </AssetLabel>
+                    <AssetLabel id="MongoDB_Enterprise_Advanced_7-x" name="MongoDB Enterprise Advanced 7.x">
+                        <STIG>MongoDB_Enterprise_Advanced_7-x_STIG</STIG>
+                    </AssetLabel>
+                    <AssetLabel id="MongoDB_Enterprise_Advanced_8-x" name="MongoDB Enterprise Advanced 8.x">
+                        <STIG>MongoDB_Enterprise_Advanced_8-x_STIG</STIG>
+                    </AssetLabel>
+                    <AssetLabel id="MarkLogic_Server_v9" name="MarkLogic Server v9">
+                        <STIG>MarkLogic_Server_v9_STIG</STIG>
+                    </AssetLabel>
+                    <AssetLabel id="MariaDB_Enterprise_10-x" name="MariaDB Enterprise 10-x">
+                        <STIG>MariaDB_Enterprise_10-x_STIG</STIG>
+                    </AssetLabel>
+                    <AssetLabel id="Redis_Enterprise_6-x" name="Redis Enterprise 6.x">
+                        <STIG>Redis_Enterprise_6-x_STIG</STIG>
+                    </AssetLabel>
+                </AssetLabel>
+                <AssetLabel id="dns_server" name="DNS Server">
+                    <Description>Covers DOD name servers, including authoritative and recursive servers.</Description>
+                    <STIG>DNS_SRG</STIG>
+                    <AssetLabel id="bind_9.x" name="BIND 9.x Server">
+                        <STIG>BIND_9-x_STIG</STIG>
+                    </AssetLabel>
+                    <AssetLabel id="infoblox_7.x_dns" name="Infoblox 7.x DNS" status="sunset">
+                        <STIG>Infoblox_7-x_DNS_STIG</STIG>
+                    </AssetLabel>
+                    <AssetLabel id="infoblox_8_dns" name="Infoblox 8 DNS">
+                        <STIG>Infoblox_8_DNS_STIG</STIG>
+                    </AssetLabel>
+                    <AssetLabel id="Infoblox_NIOS_9" name="Infoblox NIOS 9">
+                        <STIG>Infoblox_NIOS_9_STIG</STIG>
+                    </AssetLabel>
+                    <AssetLabel id="Microsoft_Windows_Server_2022_Domain_Name_System" name="Microsoft Windows Server 2022 DNS">
+                        <STIG>MS_Windows_Server_2022_DNS_STIG</STIG>
+                    </AssetLabel>
+                    <AssetLabel id="Microsoft_Windows_2012_Server_Domain_Name_System" name="Microsoft Windows Server 2012 DNS" status="sunset">
+                        <STIG>Microsoft_Windows_2012_Server_Domain_Name_System_STIG</STIG>
+                    </AssetLabel>
+                    <AssetLabel id="Microsoft_Windows_2008_Server_Domain_Name_System" name="Microsoft Windows Server 2008 DNS" status="removed">
+                        <STIG>Microsoft_Windows_2008_Server_Domain_Name_System_STIG</STIG>
+                    </AssetLabel>
+                </AssetLabel>
+				<AssetLabel id="API" name="Application Programming Interface">
+                    <Description>Provides the technical security policies and requirements for applying security concepts to systems.</Description>
+                    <STIG>API_SRG</STIG>
+                </AssetLabel>
+                    <AssetLabel id="Omnissa_WS1_UEM_API" name="Omnissa WS1 UEM API">
+                        <STIG>Omnissa_WS1_UEM_API_STIG</STIG>
+                    </AssetLabel>
+                <AssetLabel id="web_server" name="Web Server">
+                    <Description>Covers servers used to deliver web content to a client. Delivery of web content to a client includes session control, encryption of data during transmission, cookies, and communication protocols.</Description>
+                    <STIG>Web_Server_SRG</STIG>
+                    <AssetLabel id="generic_web_server" name="Generic Web Server">
+                        <STIG>Web_Server_SRG</STIG>
+                    </AssetLabel>
+                    <AssetLabel id="apache_server_2.2_unix" name="Apache Server 2.2 for Unix" status="sunset">
+                        <STIG>APACHE_SERVER_2.2_UNIX</STIG>
+                    </AssetLabel>
+                    <AssetLabel id="apache_server_2.2_windows" name="Apache Server 2.2 for Windows" status="sunset">
+                        <STIG>APACHE_SERVER_2.2_WINDOWS</STIG>
+                    </AssetLabel>
+                    <AssetLabel id="apache_site_2.2_unix" name="Apache Site 2.2 for Unix" status="sunset">
+                        <STIG>APACHE_SITE_2.2_UNIX</STIG>
+                    </AssetLabel>
+                    <AssetLabel id="apache_site_2.2_windows" name="Apache Site 2.2 for Windows" status="sunset">
+                        <STIG>APACHE_SITE_2.2_WINDOWS</STIG>
+                    </AssetLabel>
+                    <AssetLabel id="apache_server_2-4_unix" name="Apache Server 2.4 for Unix">
+                        <STIG>Apache_Server_2-4_UNIX_Server_STIG</STIG>
+                    </AssetLabel>
+                    <AssetLabel id="apache_server_2-4_windows" name="Apache Server 2.4 for Windows">
+                        <STIG>Apache_Server_2-4_Windows_Server_STIG</STIG>
+                    </AssetLabel>
+                    <AssetLabel id="apache_site_2-4_unix" name="Apache Site 2.4 for Unix">
+                        <STIG>Apache_Server_2-4_UNIX_Site_STIG</STIG>
+                    </AssetLabel>
+                    <AssetLabel id="apache_site_2-4_windows" name="Apache Site 2.4 for Windows">
+                        <STIG>Apache_Server_2-4_Windows_Site_STIG</STIG>
+                    </AssetLabel>
+                    <AssetLabel id="apache_tomcat_app_server_9" name="Apache Tomcat Application Server 9">
+                        <STIG>Tomcat_Application_Server_9_STIG</STIG>
+                    </AssetLabel>
+                    <AssetLabel id="iis_7.0_web_server" name="Microsoft IIS 7.0 Web Server" status="sunset">
+                        <STIG>IIS_7.0_WEB_SERVER_BENCHMARK</STIG>
+                    </AssetLabel>
+                    <AssetLabel id="iis_7.0_web_site" name="Microsoft IIS 7.0 Web Site" status="sunset">
+                        <STIG>IIS_7.0_WEB_SITE_BENCHMARK</STIG>
+                    </AssetLabel>
+                    <AssetLabel id="IIS_8-5_Site" name="Microsoft IIS 8.5 Web Site" status="sunset">
+                        <STIG>IIS_8-5_Site_STIG</STIG>
+                    </AssetLabel>
+                    <AssetLabel id="IIS_8-5_Server" name="Microsoft IIS 8.5 Web Server" status="sunset">
+                        <STIG>IIS_8-5_Server_STIG</STIG>
+                    </AssetLabel>
+                    <AssetLabel id="IIS_10-0_Site" name="Microsoft IIS 10.0 Web Site">
+                        <STIG>IIS_10-0_Site_STIG</STIG>
+                    </AssetLabel>
+                    <AssetLabel id="IIS_10-0_Server" name="Microsoft IIS 10.0 Web Server">
+                        <STIG>IIS_10-0_Server_STIG</STIG>
+                    </AssetLabel>
+                    <AssetLabel id="Oracle_HTTP_Server_12-1-3" name="Oracle HTTP Server 12.1.3" status="sunset">
+                        <STIG>Oracle_HTTP_Server_12-1-3_STIG</STIG>
+                    </AssetLabel>
+                </AssetLabel>
+                <AssetLabel id="collaboration_server" name="Collaboration Server">
+                    <AssetLabel id="sharepoint_2010" name="Microsoft SharePoint 2010" status="removed">
+                        <STIG>Sharepoint_2010_SRG</STIG>
+                    </AssetLabel>
+                    <AssetLabel id="sharepoint_2013" name="Microsoft SharePoint 2013">
+                        <STIG>Sharepoint_2013_STIG</STIG>
+                    </AssetLabel>
+                    <AssetLabel id="AvePoint_DocAve_6" name="AvePoint DocAve 6">
+                        <STIG>AvePoint_DocAve_6_STIG</STIG>
+                    </AssetLabel>
+                </AssetLabel>
+                <AssetLabel id="application_server" name="Application Server">
+                    <Description>Covers the software framework used to create an application-server implementation, without regard to what the application functions are. The framework consists of services such as data connection services, security, transaction support, load balancing, management, and APIs to extend the application server.</Description>
+                    <STIG>Application_Server_SRG</STIG>
+                    <AssetLabel id="Oracle_WebLogic_Server_12c" name="Oracle WebLogic Server 12c" status="sunset">
+                        <STIG>Oracle_WebLogic_Server_12c_STIG</STIG>
+                    </AssetLabel>
+                    <AssetLabel id="adobe_coldfusion" name="Adobe ColdFusion">
+                        <STIG>Adobe_ColdFusion_STIG</STIG>
+                    </AssetLabel>
+                    <AssetLabel id="adobe_coldfusion_11" name="Adobe ColdFusion 11" status="sunset">
+                        <STIG>Adobe_ColdFusion_11_STIG</STIG>
+                    </AssetLabel>
+                    <AssetLabel id="Nutanix_AOS_5-20-x_Application" name="Nutanix AOS 5.20.x Application" status="sunset">
+                        <STIG>Nutanix_AOS_5-20-x_Application_STIG</STIG>
+                    </AssetLabel>
+                    <AssetLabel id="jboss_eap_6.3" name="JBoss EAP 6.3">
+                        <STIG>JBoss_EAP_6-3_STIG</STIG>
+                    </AssetLabel>
+                    <AssetLabel id="IBM_WebSphere_Traditional_V9-x" name="IBM WebSphere Traditional V9.x">
+                        <STIG>IBM_WebSphere_Traditional_V9-x_STIG</STIG>
+                    </AssetLabel>
+                    <AssetLabel id="IBM_WebSphere_Liberty_Server_STIG" name="IBM WebSphere Liberty Server">
+                        <STIG>IBM_WebSphere_Liberty_Server_STIG</STIG>
+                    </AssetLabel>
+                    <AssetLabel id="Microsoft_SCOM" name="Microsoft System Center Operations Manager" status="sunset">
+                        <STIG>MS_SCOM_STIG</STIG>
+                    </AssetLabel>
+                    <AssetLabel id="HYCU_for_Nutanix" name="Hybrid Cloud Up Time for Nutanix">
+                        <STIG>HYCU_for_Nutanix_STIG</STIG>
+                    </AssetLabel>
+                    <AssetLabel id="HYCU_Protege" name="HYCU Protege">
+                        <STIG>HYCU_Protege_STIG</STIG>
+                    </AssetLabel>
+                </AssetLabel>
+                <AssetLabel id="central_log_server" name="Central Log Server">
+                    <Description>Central Log Server covers Security Information and Event Management servers (SIEMs), syslog servers, Network Management Systems (NMSs), and other event-based aggregation and monitoring applications that are part of the events logging, notification, monitoring, and analysis functions in the enterprise. The scope includes applications that leverage aggregated audit logs collected from firewalls, routers, servers, applications, and databases to visualize, monitor, notify, and alert based on identified thresholds.</Description>
+                    <STIG>Central_Log_Server_SRG</STIG>
+                </AssetLabel>
+                <AssetLabel id="aaa_server" name="Authentication, Authorization, and Accounting Service (AAA)">
+                    <Description>Covers Authentication, Authorization, and Accounting (AAA) Services, and protocols used for AAA Services interaction, including RADIUS, TACACS+, Kerberos, and other supporting protocols (e.g., LDAPS).</Description>
+                    <STIG>AAA_Service_SRG</STIG>
+                </AssetLabel>
+                <AssetLabel id="Splunk_Enterprise_7.x_for_Windows" name="Splunk Enterprise 7.x for Windows" status="sunset">
+                    <STIG>Splunk_Enterprise_7.x_for_Windows_STIG</STIG>
+                </AssetLabel>
+                <AssetLabel id="Splunk_Enterprise_8.x_for_Linux" name="Splunk Enterprise 8.x for Linux" status="sunset">
+                    <STIG>Splunk_Enterprise_8.x_for_Linux_STIG</STIG>
+                </AssetLabel>
+            </AssetLabel>
+            <AssetLabel id="container_management_system" name="Container Management System">
+                <AssetLabel id="Docker_Enterprise_2.x_Linux-UNIX" name="Docker Enterprise 2.x Linux/UNIX" status="sunset">
+                    <STIG>Docker_Enterprise_2-x_Linux-UNIX_STIG</STIG>
+                </AssetLabel>
+                <AssetLabel id="kubernetes" name="Kubernetes">
+                    <STIG>Kubernetes_STIG</STIG>
+                </AssetLabel>
+                <AssetLabel id="Mirantis_Kubernetes_Engine" name="Mirantis Kubernetes Engine">
+                    <STIG>Mirantis_Kubernetes_Engine_STIG</STIG>
+                </AssetLabel>
+                <AssetLabel id="Rancher_MCM" name="Rancher Government Solutions Multi-Cluster Manager">
+                    <STIG>Rancher_MCM_STIG</STIG>
+                </AssetLabel>
+                <AssetLabel id="Rancher_RKE2" name="Rancher Government Solutions RKE2">
+                    <STIG>Rancher_RKE2_STIG</STIG>
+                </AssetLabel>
+                <AssetLabel id="RH_OpenShift_Container_Platform_4-12" name="Red Hat OpenShift Container Platform 4.12">
+                    <STIG>RH_OpenShift_Container_Platform_4-12_STIG</STIG>
+                </AssetLabel>
+            </AssetLabel>
+        </AssetLabel>
+        <AssetLabel id="mainframe_app" name="Mainframe Application">
+            <Description>Covers application systems that run on mainframes hosting Multiple Virtual Storage (MVS) operating systems.</Description>
+            <STIG>Mainframe_Product_SRG</STIG>
+            <AssetLabel id="zOS_Catalog_Solutions_for_ACF2" name="z/OS Catalog Solutions for ACF2">
+                <STIG>zOS_Catalog_Solutions_for_ACF2_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="zOS_Catalog_Solutions_for_RACF" name="z/OS Catalog Solutions for RACF">
+                <STIG>zOS_Catalog_Solutions_for_RACF_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="zOS_Catalog_Solutions_for_TSS" name="z/OS Catalog Solutions for TSS">
+                <STIG>zOS_Catalog_Solutions_for_TSS_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="zOS_SRRAUDIT_for_ACF2" name="z/OS SRRAUDIT for ACF2">
+                <STIG>zOS_SRRAUDIT_for_ACF2_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="zOS_SRRAUDIT_for_RACF" name="z/OS SRRAUDIT for RACF">
+                <STIG>zOS_SRRAUDIT_for_RACF_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="zOS_SRRAUDIT_for_TSS" name="z/OS SRRAUDIT for TSS">
+                <STIG>zOS_SRRAUDIT_for_TSS_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="zOS_ROSCOE_for_ACF2" name="z/OS ROSCOE for ACF2">
+                <STIG>zOS_ROSCOE_for_ACF2_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="zOS_ROSCOE_for_RACF" name="z/OS ROSCOE for RACF">
+                <STIG>zOS_ROSCOE_for_RACF_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="zOS_ROSCOE_for_TSS" name="z/OS ROSCOE for TSS">
+                <STIG>zOS_ROSCOE_for_TSS_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="zOS_VSS_for_RACF" name="z/OS VSS for RACF">
+                <STIG>zOS_VSS_for_RACF_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="zOS_TDMF_for_ACF2" name="z/OS TDMF for ACF2">
+                <STIG>zOS_TDMF_for_ACF2_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="zOS_TDMF_for_RACF" name="z/OS TDMF for RACF">
+                <STIG>zOS_TDMF_for_RACF_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="zOS_TDMF_for_TSS" name="z/OS TDMF for TSS">
+                <STIG>zOS_TDMF_for_TSS_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="zOS_CLSuperSession_for_ACF2" name="z/OS CLSuperSession for ACF2">
+                <STIG>zOS_CLSuperSession_for_ACF2_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="zOS_CLSuperSession_for_RACF" name="z/OS CLSuperSession for RACF">
+                <STIG>zOS_CLSuperSession_for_RACF_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="zOS_CLSuperSession_for_TSS" name="z/OS CLSuperSession for TSS">
+                <STIG>zOS_CLSuperSession_for_TSS_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="zOS_TADz_for_ACF2" name="z/OS TADz for ACF2">
+                <STIG>zOS_TADz_for_ACF2_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="zOS_TADz_for_RACF" name="z/OS TADz for RACF">
+                <STIG>zOS_TADz_for_RACF_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="zOS_TADz_for_TSS" name="z/OS TADz for TSS">
+                <STIG>zOS_TADz_for_TSS_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="zOS_NetView_for_TSS" name="z/OS NetView for TSS">
+                <STIG>zOS_NetView_for_TSS_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="zOS_NetView_for_ACF2" name="z/OS NetView for ACF2">
+                <STIG>zOS_NetView_for_ACF2_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="zOS_NetView_for_RACF" name="z/OS NetView for RACF">
+                <STIG>zOS_NetView_for_RACF_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="zOS_FDR_for_ACF2" name="z/OS FDR for ACF2">
+                <STIG>zOS_FDR_for_ACF2_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="zOS_FDR_for_RACF" name="z/OS FDR for RACF">
+                <STIG>zOS_FDR_for_RACF_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="zOS_FDR_for_TSS" name="z/OS FDR for TSS">
+                <STIG>zOS_FDR_for_TSS_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="zOS_HCD_for_ACF2" name="z/OS HCD for ACF2">
+                <STIG>zOS_HCD_for_ACF2_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="zOS_HCD_for_RACF" name="z/OS HCD for RACF">
+                <STIG>zOS_HCD_for_RACF_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="zOS_HCD_for_TSS" name="z/OS HCD for TSS">
+                <STIG>zOS_HCD_for_TSS_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="zOS_ICSF_for_ACF2" name="z/OS ICSF for ACF2">
+                <STIG>zOS_ICSF_for_ACF2_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="zOS_ICSF_for_RACF" name="z/OS ICSF for RACF">
+                <STIG>zOS_ICSF_for_RACF_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="zOS_ICSF_for_TSS" name="z/OS ICSF for TSS">
+                <STIG>zOS_ICSF_for_TSS_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="zOS_BMC_CONTROL-D_for_ACF2" name="z/OS BMC CONTROL-D for ACF2">
+                <STIG>zOS_BMC_CONTROL-D_for_ACF2_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="zOS_BMC_CONTROL-D_for_RACF" name="z/OS BMC CONTROL-D for RACF">
+                <STIG>zOS_BMC_CONTROL-D_for_RACF_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="zOS_BMC_CONTROL-D_for_TSS" name="z/OS BMC CONTROL-D for TSS">
+                <STIG>zOS_BMC_CONTROL-D_for_TSS_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="zOS_BMC_CONTROL-M_for_TSS" name="z/OS BMC CONTROL-M for TSS">
+                <STIG>zOS_BMC_CONTROL-M_for_TSS_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="zOS_BMC_CONTROL-M_for_ACF2" name="z/OS BMC CONTROL-M for ACF2">
+                <STIG>zOS_BMC_CONTROL-M_for_ACF2_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="zOS_BMC_CONTROL-M_for_RACF" name="z/OS BMC CONTROL-M for RACF">
+                <STIG>zOS_BMC_CONTROL-M_for_RACF_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="zOS_BMC_CONTROL-M_Restart_for_ACF2" name="z/OS BMC CONTROL-M Restart for ACF2">
+                <STIG>zOS_BMC_CONTROL-M_Restart_for_ACF2_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="zOS_BMC_CONTROL-M_Restart_for_RACF" name="z/OS BMC CONTROL-M Restart for RACF">
+                <STIG>zOS_BMC_CONTROL-M_Restart_for_RACF_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="zOS_BMC_CONTROL-M_Restart_for_TSS" name="z/OS BMC CONTROL-M Restart for TSS">
+                <STIG>zOS_BMC_CONTROL-M_Restart_for_TSS_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="zOS_BMC_CONTROL-O_for_ACF2" name="z/OS BMC CONTROL-O for ACF2">
+                <STIG>zOS_BMC_CONTROL-O_for_ACF2_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="zOS_BMC_CONTROL-O_for_RACF" name="z/OS BMC CONTROL-O for RACF">
+                <STIG>zOS_BMC_CONTROL-O_for_RACF_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="zOS_BMC_CONTROL-O_for_TSS" name="z/OS BMC CONTROL-O for TSS">
+                <STIG>zOS_BMC_CONTROL-O_for_TSS_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="zOS_BMC_IOA_for_ACF2" name="z/OS BMC IOA for ACF2">
+                <STIG>zOS_BMC_IOA_for_ACF2_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="zOS_BMC_IOA_for_RACF" name="z/OS BMC IOA for RACF">
+                <STIG>zOS_BMC_IOA_for_RACF_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="zOS_BMC_IOA_for_TSS" name="z/OS BMC IOA for TSS">
+                <STIG>zOS_BMC_IOA_for_TSS_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="zOS_IBM_Health_Checker_for_ACF2" name="z/OS IBM Health Checker for ACF2">
+                <STIG>zOS_IBM_Health_Checker_for_ACF2</STIG>
+            </AssetLabel>
+            <AssetLabel id="zOS_IBM_Health_Checker_for_RACF" name="z/OS IBM Health Checker for RACF">
+                <STIG>zOS_IBM_Health_Checker_for_RACF</STIG>
+            </AssetLabel>
+            <AssetLabel id="zOS_IBM_Health_Checker_for_TSS" name="z/OS IBM Health Checker for TSS">
+                <STIG>zOS_IBM_Health_Checker_for_TSS</STIG>
+            </AssetLabel>
+            <AssetLabel id="zOS_CA_Auditor_for_ACF2" name="z/OS CA Auditor for ACF2">
+                <STIG>zOS_CA_Auditor_for_ACF2_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="zOS_CA_Auditor_for_RACF" name="z/OS CA Auditor for RACF">
+                <STIG>zOS_CA_Auditor_for_RACF_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="zOS_CA_Auditor_for_TSS" name="z/OS CA Auditor for TSS">
+                <STIG>zOS_CA_Auditor_for_TSS_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="zOS_CA_Common_Services_for_ACF2" name="z/OS CA Common Services for ACF2">
+                <STIG>zOS_CA_Common_Services_for_ACF2_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="zOS_CA_Common_Services_for_RACF" name="z/OS CA Common Services for RACF">
+                <STIG>zOS_CA_Common_Services_for_RACF_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="zOS_CA_Common_Services_for_TSS" name="z/OS CA Common Services for TSS">
+                <STIG>zOS_CA_Common_Services_for_TSS_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="zOS_IBM_CICS_Transaction_Server_for_ACF2" name="z/OS IBM CICS Transaction Server for ACF2">
+                <STIG>zOS_IBM_CICS_Transaction_Server_for_ACF2</STIG>
+            </AssetLabel>
+            <AssetLabel id="zOS_IBM_CICS_Transaction_Server_for_RACF" name="z/OS IBM CICS Transaction Server for RACF">
+                <STIG>zOS_IBM_CICS_Transaction_Server_for_RACF</STIG>
+            </AssetLabel>
+            <AssetLabel id="zOS_IBM_CICS_Transaction_Server_for_TSS" name="z/OS IBM CICS Transaction Server for TSS">
+                <STIG>zOS_IBM_CICS_Transaction_Server_for_TSS</STIG>
+            </AssetLabel>
+            <AssetLabel id="zOS_CSSMTP_for_ACF2" name="z/OS CSSMTP for ACF2">
+                <STIG>zOS_CSSMTP_for_ACF2_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="zOS_CSSMTP_for_RACF" name="z/OS CSSMTP for RACF">
+                <STIG>zOS_CSSMTP_for_RACF_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="zOS_CSSMTP_for_TSS" name="z/OS CSSMTP for TSS">
+                <STIG>zOS_CSSMTP_for_TSS_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="zOS_CA_VTAPE_for_ACF2" name="z/OS CA VTAPE for ACF2">
+                <STIG>zOS_CA_VTAPE_for_ACF2_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="zOS_CA_VTAPE_for_RACF" name="z/OS CA VTAPE for RACF">
+                <STIG>zOS_CA_VTAPE_for_RACF_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="zOS_CA_VTAPE_for_TSS" name="z/OS CA VTAPE for TSS">
+                <STIG>zOS_CA_VTAPE_for_TSS_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="zOS_BMC_MAINVIEW_for_zOS_for_ACF2" name="z/OS BMC MAINVIEW for z/OS for ACF2">
+                <STIG>zOS_BMC_MAINVIEW_for_zOS_for_ACF2_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="zOS_BMC_MAINVIEW_for_zOS_for_RACF" name="z/OS BMC MAINVIEW for z/OS for RACF">
+                <STIG>zOS_BMC_MAINVIEW_for_zOS_for_RACF_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="zOS_BMC_MAINVIEW_for_zOS_for_TSS" name="z/OS BMC MAINVIEW for z/OS for TSS">
+                <STIG>zOS_BMC_MAINVIEW_for_zOS_for_TSS_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="zOS_CA_1_Tape_Management_for_ACF2" name="z/OS CA 1 Tape Management for ACF2">
+                <STIG>zOS_CA_1_Tape_Management_for_ACF2_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="zOS_CA_1_Tape_Management_for_RACF" name="z/OS CA 1 Tape Management for RACF">
+                <STIG>zOS_CA_1_Tape_Management_for_RACF_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="zOS_CA_1_Tape_Management_for_TSS" name="z/OS CA 1 Tape Management for TSS">
+                <STIG>zOS_CA_1_Tape_Management_for_TSS_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="zOS_IBM_System_Display_and_Search_Facility_for_ACF2" name="z/OS IBM System Display and Search Facility for ACF2">
+                <STIG>zOS_IBM_System_Display_and_Search_Facility_for_ACF2_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="zOS_IBM_System_Display_and_Search_Facility_for_RACF" name="z/OS IBM System Display and Search Facility for RACF">
+                <STIG>zOS_IBM_System_Display_and_Search_Facility_for_RACF_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="zOS_IBM_System_Display_and_Search_Facility_for_TSS" name="z/OS IBM System Display and Search Facility for TSS">
+                <STIG>zOS_IBM_System_Display_and_Search_Facility_for_TSS_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="zOS_Quest_NC-Pass_for_ACF2" name="z/OS Quest NC-Pass for ACF2">
+                <STIG>zOS_Quest_NC-Pass_for_ACF2_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="zOS_Quest_NC-Pass_for_RACF" name="z/OS Quest NC-Pass for RACF">
+                <STIG>zOS_Quest_NC-Pass_for_RACF_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="zOS_Quest_NC-Pass_for_TSS" name="z/OS Quest NC-Pass for TSS">
+                <STIG>zOS_Quest_NC-Pass_for_TSS_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="zOS_Compuware_Abend-AID_for_ACF2" name="z/OS Compuware Abend-AID for ACF2">
+                <STIG>zOS_Compuware_Abend-AID_for_ACF2</STIG>
+            </AssetLabel>
+            <AssetLabel id="zOS_Compuware_Abend-AID_for_RACF" name="z/OS Compuware Abend-AID for RACF">
+                <STIG>zOS_Compuware_Abend-AID_for_RACF</STIG>
+            </AssetLabel>
+            <AssetLabel id="zOS_Compuware_Abend-AID_for_TSS" name="z/OS Compuware Abend-AID for TSS">
+                <STIG>zOS_Compuware_Abend-AID_for_TSS</STIG>
+            </AssetLabel>
+            <AssetLabel id="zOS_CA_MIM_for_ACF2" name="z/OS CA MIM for ACF2">
+                <STIG>zOS_CA_MIM_for_ACF2_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="zOS_CA_MIM_for_RACF" name="z/OS CA MIM for RACF">
+                <STIG>zOS_CA_MIM_for_RACF_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="zOS_CA_MIM_for_TSS" name="z/OS CA MIM for TSS">
+                <STIG>zOS_CA_MIM_for_TSS_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="zOS_CA_MICS_for_ACF2" name="z/OS CA MICS for ACF2">
+                <STIG>zOS_CA_MICS_for_ACF2_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="zOS_CA_MICS_for_RACF" name="z/OS CA MICS for RACF">
+                <STIG>zOS_CA_MICS_for_RACF_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="zOS_CA_MICS_for_TSS" name="z/OS CA MICS for TSS">
+                <STIG>zOS_CA_MICS_for_TSS_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="zOS_FEP_for_ACF2" name="z/OS FEP for ACF2">
+                <STIG>zOS_FEP_for_ACF2_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="zOS_FEP_for_RACF" name="z/OS FEP for RACF">
+                <STIG>zOS_FEP_for_RACF_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="zOS_FEP_for_TSS" name="z/OS FEP for TSS">
+                <STIG>zOS_FEP_for_TSS</STIG>
+            </AssetLabel>
+            <AssetLabel id="zOS_Websphere_Application_Server_for_ACF2" name="z/OS Websphere Application Server for ACF2">
+                <STIG>zOS_Websphere_Application_Server_for_ACF2_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="zOS_Websphere_Application_Server_for_RACF" name="z/OS Websphere Application Server for RACF">
+                <STIG>zOS_Websphere_Application_Server_for_RACF_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="zOS_Websphere_Application_Server_for_TSS" name="z/OS Websphere Application Server for TSS">
+                <STIG>zOS_Websphere_Application_Server_for_TSS_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="zOS_WebsphereMQ_for_ACF2" name="z/OS WebsphereMQ for ACF2">
+                <STIG>zOS_Websphere_Application_Server_for_ACF2_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="zOS_WebsphereMQ_for_RACF" name="z/OS WebsphereMQ for RACF">
+                <STIG>zOS_Websphere_Application_Server_for_RACF_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="zOS_WebsphereMQ_for_TSS" name="z/OS WebsphereMQ for TSS">
+                <STIG>zOS_Websphere_Application_Server_for_TSS_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="IBM_zVM_CA_VMSecure" name="IBM zVM CA VMSecure">
+                <STIG>IBM_zVM_CA_VMSecure_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="IBM_zSecure_Suite" name="IBM zSecure Suite">
+                <STIG>IBM_zSecure_Suite_STIG</STIG>
+            </AssetLabel>
+        </AssetLabel>
+        <AssetLabel id="network_element" name="Specific Network Element">
+            <!--AssetLabel id="aviat_networks_wtm" name="Aviat Networks WTM">
+                <STIG>Aviat_Networks_WTM_L2_STIG</STIG>
+                <STIG>Aviat_Networks_WTM_NDM_STIG</STIG>
+            </AssetLabel-->
+            <AssetLabel id="Broadcom_CAS" name="Broadcom CAS">
+                <STIG>Broadcom_CAS_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="cisco_ios_aci_device" name="Cisco ACI Device">
+                <STIG>Cisco_ACI_L2S_STIG</STIG>
+                <STIG>Cisco_ACI_NDM_STIG</STIG>
+                <STIG>Cisco_ACI_RTR_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="cisco_ios_asa_device" name="Cisco ASA Device">
+                <STIG>Cisco_ASA_FW_STIG</STIG>
+                <STIG>Cisco_ASA_IPS_STIG</STIG>
+                <STIG>Cisco_ASA_NDM_STIG</STIG>
+                <STIG>Cisco_ASA_VPN_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="cisco_ios_xe_rel3_device" name="Cisco IOS XE Release 3 Device" status="sunset">
+                <STIG>Cisco_IOS_XE_Release_3_NDM_STIG</STIG>
+                <STIG>Cisco_IOS_XE_Release_3_RTR_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="cisco_ios_xe_device" name="Cisco IOS XE Device">
+                <STIG>Cisco_IOS-XE_Router_NDM_STIG</STIG>
+                <STIG>Cisco_IOS-XE_Router_RTR_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="cisco_ios_xr_device" name="Cisco IOS XR Device">
+                <STIG>Cisco_IOS-XR_Router_NDM_STIG</STIG>
+                <STIG>Cisco_IOS-XR_Router_RTR_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="cisco_sna" name="Cisco Secure Network Analytics">
+                <STIG>Cisco_SNA_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="cisco_ios_device" name="Cisco IOS Device">
+                <STIG>Cisco_IOS_Router_NDM_STIG</STIG>
+                <STIG>Cisco_IOS_Router_RTR_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="HPE_Alletra_Storage_ArcusOS" name="HPE Alletra Storage ArcusOS Device">
+                <STIG>HPE_Alletra_Storage_ArcusOS_NDM_STIG</STIG>
+                <STIG>HPE_Alletra_Storage_ArcusOS_WS_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="Ivanti_PS" name="Ivanti Policy Secure Device">
+                <STIG>Ivanti_PS_AAA_STIG</STIG>
+                <STIG>Ivanti_PS_NAC_STIG</STIG>
+                <STIG>Ivanti_PS_NDM_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="juniper_router" name="Juniper Router">
+                <STIG>Juniper_Router_RTR_STIG</STIG>
+                <STIG>Juniper_Router_NDM_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="Nokia_Service_Router_SR_OS_25.x" name="Nokia Service Router (SR) OS 25.x">
+                <STIG>Nokia_SR_OS_25-x_L2S_STIG</STIG>
+                <STIG>Nokia_SR_OS_25-x_NDM_STIG</STIG>
+                <STIG>Nokia_SR_OS_25-x_RTR_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="nutanix_hci" name="Nutanix hyper-converged infrastructure">
+                <STIG>NTNX_Acropolis_AS_STIG</STIG>
+                <STIG>NTNX_Acropolis_GPOS_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="palo_alto_networks_device" name="Palo Alto Networks Device">
+                <STIG>Palo_Alto_Networks_ALG_STIG</STIG>
+                <STIG>Palo_Alto_Networks_NDM_STIG</STIG>
+                <STIG>Palo_Alto_Networks_IDPS_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="arista_dcs7000_series" name="Arista DCS-7000 Series Device" status="sunset">
+                <STIG>Arista_DCS-7000_Series_L2S_STIG</STIG>
+                <STIG>Arista_DCS-7000_Series_RTR_STIG</STIG>
+                <STIG>Arista_DCS-7000_Series_NDM_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="f5_bigip" name="F5 BIG-IP 11.x Device" status="sunset">
+                <STIG>F5_BIG-IP_Access_Policy_Manager_11.x_STIG</STIG>
+                <STIG>F5_BIG-IP_Advanced_Firewall_Manager_11.x_STIG</STIG>
+                <STIG>F5_BIG-IP_Application_Security_Manager_11.x_STIG</STIG>
+                <STIG>F5_BIG-IP_Local_Traffic_Manager_11.x_STIG</STIG>
+                <STIG>F5_BIG-IP_Device_Management_11.x_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="F5_BIG-IP_TMOS" name="F5 BIG-IP TMOS">
+                <STIG>F5_BIG-IP_TMOS_ALG_STIG</STIG>
+                <STIG>F5_BIG-IP_TMOS_DNS_STIG</STIG>
+                <STIG>F5_BIG-IP_TMOS_FW_STIG</STIG>
+                <STIG>F5_BIG-IP_TMOS_NDM_STIG</STIG>
+                <STIG>F5_BIG-IP_TMOS_VPN_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="juniper_srx_sg" name="Juniper SRX Services Gateway (SG)">
+                <STIG>Juniper_SRX_SG_ALG_STIG</STIG>
+                <STIG>Juniper_SRX_SG_IDPS_STIG</STIG>
+                <STIG>Juniper_SRX_SG_NDM_STIG</STIG>
+                <STIG>Juniper_SRX_SG_VPN_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="juniper_EX_switches" name="Juniper EX Switches">
+                <STIG>Juniper_EX_L2S_STIG</STIG>
+                <STIG>Juniper_EX_NDM_STIG</STIG>
+                <STIG>Juniper_EX_RTR_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="RUCKUS_ICK" name="RUCKUS ICX Device">
+                <STIG>RUCKUS_ICX_L2S_STIG</STIG>
+                <STIG>RUCKUS_ICX_NDM_STIG</STIG>
+                <STIG>RUCKUS_ICX_RTR_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="symantec_edge" name="Symantec Edge SWG">
+                <STIG>SYM_Edge_SWG_ALG_STIG</STIG>
+                <STIG>SYM_Edge_SWG_NDM_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="symantec_proxysg" name="Symantec ProxySG">
+                <STIG>Symantec_ProxySG_ALG_STIG</STIG>
+                <STIG>Symantec_ProxySG_NDM_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="a10_networks_adc" name="A10 Networks ADC" status="sunset">
+                <STIG>A10_Networks_ADC_ALG_STIG</STIG>
+                <STIG>A10_Networks_ADC_NDM_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="riverbed_steelhead_cx_v8" name="Riverbed SteelHead CX v8 Device" status="sunset">
+                <STIG>Riverbed_Steelhead_CX_v8_ALG_STIG</STIG>
+                <STIG>Riverbed_SteelHead_CX_V8_NDM_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="db_networks_dbn_6300" name="DB Networks DBN-6300" status="sunset">
+                <STIG>DB_Networks_DBN_6300_NDM_STIG</STIG>
+                <STIG>DB_Networks_DBN_6300_IDPS_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="ibm_datapower" name="IBM DataPower">
+                <STIG>IBM_DataPower_NDM_STIG</STIG>
+                <STIG>IBM_DataPower_ALG_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="forescout_counteract" name="ForeScout CounterACT" status="sunset">
+                <STIG>ForeScout_CounterACT_NDM_STIG</STIG>
+                <STIG>ForeScout_CounterACT_ALG_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="forescout" name="ForeScout">
+                <STIG>FS_NAC_STIG</STIG>
+                <STIG>Forescout_NDM_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="vmware_nsx_manager" name="VMware NSX Manager">
+                <STIG>VMware_NSX_Manager_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="vmware_nsx_dlr" name="VMware NSX Distributed Logical Router">
+                <STIG>VMware_NSX_Distributed_Logical_Router_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="vmware_nsx_dfw" name="VMware NSX Distributed Firewall" status="removed">
+                <STIG>VMware_NSX_Distributed_Firewall_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="VMW_NSX-T_Manager_NDM" name="VMware NSX-T Manager NDM">
+                <STIG>VMW_NSX-T_Manager_NDM_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="VMware_NSX-T_SDN_Controller" name="VMware NSX-T SDN Controller">
+                <STIG>VMware_NSX-T_SDN_Controller_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="VMware_NSX-T_Distributed_FW" name="VMware NSX-T Distributed Firewall">
+                <STIG>VMware_NSX-T_Distributed_FW_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="VMW_NSX-T_T-0_RTR" name="VMware NSX-T Tier-0 Gateway RTR">
+                <STIG>VMW_NSX-T_T-0_RTR_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="VMW_NSX-T_T-0_Gateway_FW" name="VMware NSX-T Tier-0 Gateway Firewall">
+                <STIG>VMW_NSX-T_T-0_Gateway_FW_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="VMW_NSX-T_T1_Gateway_RTR" name="VMware NSX-T Tier 1 Gateway RTR">
+                <STIG>VMW_NSX-T_T1_Gateway_RTR_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="VMW_NSX-T_T1_Gateway_FW" name="VMware NSX-T Tier 1 Gateway Firewall">
+                <STIG>VMW_NSX-T_T1_Gateway_FW_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="VMware_NSX_4-x_Distributed_FW" name="VMware NSX 4.x Distributed Firewall">
+                <STIG>VMW_NSX_4-x_Distributed_FW_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="VMware_NSX_4-x_Manager_NDM" name="VMware NSX 4.x Manager NDM">
+                <STIG>VMW_NSX_4-x_Manager_NDM_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="VMW_NSX_4-x_Tier0_GW_FW" name="VMware NSX 4.x Tier-0 Gateway Firewall">
+                <STIG>VMW_NSX_4-x_Tier0_GW_FW_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="VMW_NSX_4-x_Tier1_GW_FW" name="VMware NSX 4.x Tier 1 Gateway Firewall">
+                <STIG>VMW_NSX_4-x_Tier1_GW_FW_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="VMW_NSX_4-x_Tier0_GW_RTR" name="VMware NSX 4.x Tier-0 Gateway Router">
+                <STIG>VMW_NSX_4-x_Tier0_GW_RTR_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="VMW_NSX_4-x_Tier1_GW_RTR" name="VMware NSX 4.x Tier 1 Gateway Router">
+                <STIG>VMW_NSX_4-x_Tier1_GW_RTR_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="CA_API_Gateway" name="CA API Gateway" status="sunset">
+                <STIG>CA_API_Gateway_ALG_STIG</STIG>
+                <STIG>CA_API_Gateway_NDM_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="IBM_Aspera_Platform_4-2" name="IBM Aspera Platform 4.2" status="sunset">
+                <STIG>IBM_Aspera_Platform_4-2_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="Akamai_KSD_Service_IL2" name="Akamai KSD Service Impact Level 2" status="sunset">
+                <STIG>Akamai_KSD_Service_IL2_ALG_STIG</STIG>
+                <STIG>Akamai_KSD_Service_IL2_NDM_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="HP_FlexFabric_Switch" name="HP FlexFabric Switch">
+                <STIG>HP_FlexFabric_Switch_L2S_STIG</STIG>
+                <STIG>HP_FlexFabric_Switch_NDM_STIG</STIG>
+                <STIG>HP_FlexFabric_Switch_RTR_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="Ivanti_MI_Sentry_9-x" name="Ivanti MobileIron Sentry 9.x">
+                <STIG>Ivanti_MI_Sentry_9-x_ALG_STIG</STIG>
+                <STIG>Ivanti_MI_Sentry_9-x_NDM_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="Ivanti_Connect_Secure" name="Ivanti Connect Secure">
+                <STIG>Ivanti_Connect_Secure_VPN_STIG</STIG>
+                <STIG>Ivanti_Connect_Secure_NDM_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="SEL-2740S_Switch" name="SEL-2740S Switch">
+                <STIG>SEL-2740S_L2S_STIG</STIG>
+                <STIG>SEL-2740S_NDM_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="Cisco_IOS_Switch" name="Cisco IOS Switch">
+                <STIG>Cisco_IOS_Switch_L2S_STIG</STIG>
+                <STIG>Cisco_IOS_Switch_NDM_STIG</STIG>
+                <STIG>Cisco_IOS_Switch_RTR_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="Cisco_IOS_XE_Switch" name="Cisco IOS XE Switch">
+                <STIG>Cisco_IOS_XE_Switch_L2S_STIG</STIG>
+                <STIG>Cisco_IOS_XE_Switch_NDM_STIG</STIG>
+                <STIG>Cisco_IOS_XE_Switch_RTR_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="Cisco_NX-OS_Switch" name="Cisco NX-OS Switch">
+                <STIG>Cisco_NX-OS_Switch_L2S_STIG</STIG>
+                <STIG>Cisco_NX-OS_Switch_NDM_STIG</STIG>
+                <STIG>Cisco_NX-OS_Switch_RTR_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="Cisco_ISE" name="Cisco ISE Device">
+                <STIG>Cisco_ISE_NAC_STIG</STIG>
+                <STIG>Cisco_ISE_NDM_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="TM_TippingPoint" name="Trend Micro TippingPoint">
+                <STIG>TM_TippingPoint_NDM_STIG</STIG>
+                <STIG>TM_TippingPoint_IDPS_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="netapp_ontap_dsc_9-x" name="NetApp ONTAP DSC 9">
+                <STIG>NetApp_ONTAP_DSC_9-x_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="fn_fortigate_firewall_ndm" name="Fortinet FortiGate Firewall">
+                <STIG>FN_FortiGate_Firewall_STIG</STIG>
+                <STIG>FN_FortiGate_Firewall_NDM_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="Dell_OS10_Switch" name="Dell OS10 Switch">
+                <STIG>Dell_OS10_Switch_L2S_STIG</STIG>
+                <STIG>Dell_OS10_Switch_NDM_STIG</STIG>
+                <STIG>Dell_OS10_Switch_Router_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="HPE_Nimble_Storage_Array" name="HPE Nimble Storage Array">
+                <STIG>HPE_Nimble_Storage_Array_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="HPE_Aruba_Networking_AOS" name="HPE Aruba Networking AOS">
+                <STIG>HPE_Aruba_Networking_AOS_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="RB_NetProfiler" name="Riverbed NetProfiler">
+                <STIG>RB_NetProfiler_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="RB_NetIM" name="Riverbed NetIM">
+                <STIG>RB_NetIM_NDM_STIG</STIG>
+                <STIG>RB_NetIM_OS_STIG</STIG>
+            </AssetLabel>
+        </AssetLabel>
+        <AssetLabel id="network_capability" name="Network Capability">
+            <AssetLabel id="ndm" name="Network Device Management">
+                <Description>Covers Network Device Management (NDM) security practices and procedures applicable to the management of all DOD network devices (e.g., routers, firewalls, application layer gateways, and intrusion detection/prevention systems).</Description>
+                <STIG>Network_Device_Management_SRG</STIG>
+            </AssetLabel>
+            <AssetLabel id="router" name="Router">
+                <Description>Covers routers that have been deployed to provide network connectivity, network security, and network services. The scope includes routers deployed in enterprise networks (e.g., enclave, data center, JIE-ICAN, etc.) as well as backbone networks (e.g., DISN Core, JIE-WAN, etc.) where each router may assume multiple roles and is responsible for provisioning various network services.</Description>
+                <STIG>Router_SRG</STIG>
+            </AssetLabel>
+            <AssetLabel id="l2s" name="Layer 2 Switch">
+                <Description>Covers Layer 2 Ethernet switches deployed in enclave, data center, enterprise, and campus area networks to provide high-speed connectivity between end stations.</Description>
+                <STIG>Layer_2_Switch_SRG</STIG>
+            </AssetLabel>
+            <AssetLabel id="idps" name="Intrusion Detection and Protection System">
+                <Description>Covers network devices that perform traffic inspections up to and including Layer 7 of the Open Systems Interconnect (OSI) reference model. This is applicable to the network-based IDPS (including Wireless IDPS) that serves the core functions of an IDS or IPS, regardless of the layer of OSI model used to perform these functions. Host-based IDPSs (HIDS) are not covered in this capability. This capability is applicable to the distributed IDPS implementation as a whole, which may include multiple or separate sensors, management consoles, analysis tools, and database used to scan and monitor network traffic.</Description>
+                <STIG>IDPS_SRG</STIG>
+            </AssetLabel>
+            <AssetLabel id="vpn" name="VPN">
+                <STIG>VPN_SRG</STIG>
+            </AssetLabel>
+            <AssetLabel id="alg" name="Application Layer Gateway">
+                <Description>Covers Application Layer Gateways (ALGs) and application-aware firewalls. These devices employ application proxies to provide intermediary services and/or to provide traffic filtering as traffic crosses key internal boundaries or as communications travel between different security domains. This does not cover devices or proxies that solely provide nonsecurity network services, such as caching or load balancing, although these functions are often provided as part of ALGs and application-aware firewalls.</Description>
+                <STIG>Application_Layer_Gateway_SRG</STIG>
+            </AssetLabel>
+            <AssetLabel id="firewall" name="Firewall">
+                <Description>Covers network-level firewalls that provide packet and stateful filtering of network traffic up to and including Layer 4 of the OSI model. Layer 7 firewalls (such as Application Layer, Web, and Database) and host-based firewalls are not covered.</Description>
+                <STIG>Firewall_SRG</STIG>
+                <AssetLabel id="Cisco_" name="BIND 9.x Server">
+                    <STIG>BIND_9-x_STIG</STIG>
+                </AssetLabel>
+            </AssetLabel>
+            <AssetLabel id="wap_nipr" name="WLAN Access Point (Enclave/NIPRNet Connected)">
+                <Description>Covers WLAN access points connected to an Enclave network or the NIPRNet in the DOD environment.</Description>
+                <STIG>WLAN_Access_Point_-_Enclave-NIPRNet_Connected_Role</STIG>
+            </AssetLabel>
+            <AssetLabel id="wap_internet" name="WLAN Access Point (Internet Gateway Only Connection)">
+                <Description>Covers WLAN access points connected only to an internet gateway in the DOD environment.</Description>
+                <STIG>WLAN_Access_Point_-_Internet_Gateway_Only_Connection_Role</STIG>
+            </AssetLabel>
+            <AssetLabel id="kvm" name="Keyboard Video and Mouse (KVM) Switch" status="removed">
+                <Description>Covers Keyboard, Video, and Mouse (KVM) and A/B switching devices.</Description>
+                <STIG>KVM</STIG>
+            </AssetLabel>
+            <AssetLabel id="mfd" name="Multi-Function Device or Network Printer" status="sunset">
+                <Description>Covers Multifunctional Devices (MFDs), network-attached printers, and digital sender technologies. Although MFDs often include fax services, network fax servers are not covered.</Description>
+                <STIG>MULTI-FUNCTION_DEVICE</STIG>
+            </AssetLabel>
+            <AssetLabel id="wlan_bridge" name="WLAN Bridge">
+                <Description>Covers WLAN bridges in the DOD environment.</Description>
+                <STIG>WLAN_Bridge</STIG>
+            </AssetLabel>
+            <AssetLabel id="wlan_controller" name="WLAN Controller">
+                <Description>Covers WLAN Controller in the DOD environment.</Description>
+                <STIG>WLAN_Controller</STIG>
+            </AssetLabel>
+            <AssetLabel id="voice_video_session_management" name="Voice Video Session Management" status="sunset">
+                <Description>The protocol suites used for voice and video session management products are Session Initiation Protocol (SIP), H.323, and proprietary protocols such as Skinny Client Control Protocol (SCCP) and Unified Networks IP Stimulus (UNIStim). Within DOD, SIP, SCCP, and UNIStim are associated with Voice over IP (VoIP), Video-Enhanced VoIP (VVoIP), and Unified Capabilities (UC), while H.323 associates with Videoconferencing (VC). Only products providing session management functions (registration, session initiation, session records, etc.), such as enterprise session controllers, local session controllers, soft-switches, and gatekeepers, are covered. Session border controllers, proxies, media, and signaling gateways, Multipoint Control Units, and endpoints are not covered.</Description>
+                <STIG>Voice_Video_Session_Management_SRG</STIG>
+            </AssetLabel>
+            <AssetLabel id="voice_video_endpoint" name="Voice Video Endpoint" status="sunset">
+                <Description>Voice video endpoints communicate with voice video session managers over DOD networks using Session Initiation Protocol (SIP), H.323, and proprietary protocols such as Skinny Client Control Protocol (SCCP) and Unified Networks IP Stimulus (UNIStim) to register endpoint devices, initiate sessions, and share status information. Voice video endpoints communicate directly as peers using Real-time Transport Protocol (RTP), RTP Control Protocol (RTCP), Secure RTP (SRTP), Secure RTP Control Protocol (SRTCP), Session Description Protocol (SDP), and proprietary protocols. Products providing endpoint functionality for Voice over IP (VoIP), Video-Enhanced VoIP (VVoIP), Unified Capabilities (UC), and Videoconferencing (VC) are covered. Session managers, border elements, and supporting infrastructure are not covered, to include enterprise session controllers, local session controllers, gatekeepers, media, and signaling gateways, session border controllers, and proxies.</Description>
+                <STIG>Voice_Video_Endpoint_SRG</STIG>
+            </AssetLabel>
+            <AssetLabel id="ipsec_vpn_gateway" name="IPsec VPN Gateway" status="removed">
+                <Description>Covers all network IPsec VPN termination points while focusing on the requirements associated with IPsec VPN Gateways at the enclave perimeter.</Description>
+                <STIG>Network_-_IPSec_VPN</STIG>
+            </AssetLabel>
+            <AssetLabel id="voice_video_other" name="Voice Video Other" status="sunset">
+                <Description>Covers Voice and Video technologies other than voice and video session managers and endpoints.</Description>
+                <STIG>VVOIP_Technical</STIG>
+            </AssetLabel>
+            <AssetLabel id="remote_access_server" name="Remote Access Server" status="removed">
+                <Description>Covers Remote Access Servers that provide dial-in capability for remote access users.</Description>
+                <STIG>SRC_-_Remote_Access_Server</STIG>
+            </AssetLabel>
+            <AssetLabel id="remote_access_vpn" name="Remote Access VPN" status="removed">
+                <Description>Covers VPN Concentrators used as a VPN gateway to allow remote access to the network for teleworking or mobile users.</Description>
+                <STIG>SRC_-_Remote_Access_VPN</STIG>
+            </AssetLabel>
+            <AssetLabel id="sdn_controller" name="SDN Controller" status="sunset">
+                <Description>Software Defined Networking (SDN) is an approach to networking that separates the control plane from the forwarding plane. SDN is also a new paradigm for network virtualization. Most SDN architectures have three layers: An upper layer that includes applications and services that contain security policy, network management automation, orchestration platforms, and business drivers; a lower layer of physical and virtual SDN-aware network devices that forward all traffic within the SDN infrastructure; and in the middle, SDN controller(s) that communicate with the upper layer via northbound application program interfaces (APIs) and with the lower layer via southbound APIs. The latter is the control plane framework that enables the controller to provide forwarding tables to the network devices.</Description>
+                <STIG>SDN_Controller_SRG</STIG>
+            </AssetLabel>
+        </AssetLabel>
+        <AssetLabel id="san" name="Storage Area Network" status="sunset">
+            <STIG>SAN</STIG>
+        </AssetLabel>
+        <AssetLabel id="" name="Empty Label">
+		</AssetLabel>
+        <AssetLabel id="mainframe" name="Mainframe">
+            <AssetLabel id="ibm_hmc" name="IBM Hardware Management Console (HMC)" status="sunset">
+                <Description>Covers the IBM HMC Licensed Internal Code application used to manage System z resources.</Description>
+                <STIG>IBM_HMC_STIG</STIG>
+                <STIG>IBM_Hardware_Management_Console_Policies</STIG>
+            </AssetLabel>
+        </AssetLabel>
+        <AssetLabel id="enclave" name="Enclave">
+            <AssetLabel id="td_zone_a" name="Test and Development Zone A" status="sunset">
+                <Description>Covers Test and Development Zone A, which allows for full DOD network connectivity. Refer to the Enclave Test and Development Overview for additional detail.</Description>
+                <STIG>Enclave_-_Zone_A</STIG>
+            </AssetLabel>
+            <AssetLabel id="td_zone_b" name="Test and Development Zone B" status="sunset">
+                <Description>Covers Test and Development Zone B, which allows for limited external network connectivity. Refer to the Enclave Test and Development Overview for additional detail.</Description>
+                <STIG>Enclave_-_Zone_B</STIG>
+            </AssetLabel>
+            <AssetLabel id="td_zone_c" name="Test and Development Zone C" status="sunset">
+                <Description>Covers Test and Development Zone C, which is a closed network test environment. Refer to the Enclave Test and Development Overview for additional detail.</Description>
+                <STIG>Enclave_-_Zone_C</STIG>
+            </AssetLabel>
+            <AssetLabel id="td_zone_d" name="Test and Development Zone D" status="sunset">
+                <Description>Covers Test and Development Zone D, which is a stand-alone test environment. Refer to the Enclave Test and Development Overview for additional detail.</Description>
+                <STIG>Enclave_-_Zone_D</STIG>
+            </AssetLabel>
+            <AssetLabel id="dod_dmz" name="DOD Internet-NIPRNet DMZ">
+                <Description>Covers enclaves that are part of the DOD DMZ architecture or those hosting internet-facing DOD services and applications.</Description>
+                <STIG>NIPRNet_DoD_DMZ</STIG>
+            </AssetLabel>
+            <AssetLabel id="rel_dmz_embedded" name="Releasable (REL) Local Area Network (LAN) - Embedded">
+                <Description>Covers Embedded REL LAN enclaves. Embedded users are physically located within a USA Combatant Command, Service, or Agency (CC/S/A) enclave (physical location owned and operated by the USA) and connect to the REL DMZ from the locally managed USA CC/S/A.</Description>
+                <STIG>REL_Embedded_LAN_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="rel_dmz_incountry" name="Releasable (REL) Local Area Network (LAN) - In Country">
+                <Description>Covers In-Country REL LAN enclaves. In-Country users are located in a partner country enclave (a physical location owned and operated by the partner country) connected directly to the REL DMZ through their locally managed REL enclave.</Description>
+                <STIG>REL_In-Country_LAN_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="JIE_Core_Data_Center" name="JIE Core Data Center">
+                <Description>Covers the Core Data Centers (CDCs) in the Joint Information Environment (JIE) framework. Consult the JIE STIG Overview for additional detail.</Description>
+                <STIG>JIE_Core_Data_Center_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="JIE_EOC_JMN" name="JIE Enterprise Operations Center / JIE Management Network (EOC/JMN)">
+                <Description>Covers the JIE Enterprise Operations Center/JIE Management Network (EOC/JMN) in the Joint Information Environment (JIE) framework. Consult the JIE STIG Overview for additional detail.</Description>
+                <STIG>JIE_EOC_JMN_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="JIE_Installation_Campus_Area_Network" name="JIE Installation Campus Area Network (ICAN)">
+                <Description>Covers Installation Campus Area Networks (ICANs) in the Joint Information Environment (JIE) framework. Consult the JIE STIG Overview for additional detail.</Description>
+                <STIG>JIE_Installation_Campus_Area_Network_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="JIE_IPN_STIG" name="JIE Installation Processing Node (IPN)">
+                <Description>Covers Installation Processing Nodes (IPNs) in the Joint Information Environment (JIE) framework. Consult the JIE STIG Overview for additional detail.</Description>
+                <STIG>JIE_IPN_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="JIE_Wide_Area_Network" name="JIE Wide Area Network (WAN)">
+                <Description>Covers the Wide Area Network (WAN) in the Joint Information Environment (JIE) framework. Consult the JIE STIG Overview for additional detail.</Description>
+                <STIG>JIE_Wide_Area_Network_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="Joint_Regional_Security_Stack" name="Joint Regional Security Stack (JRSS)">
+                <Description>Covers Joint Regional Security Stacks (JRSS) as part of the Joint Information Environment (JIE) framework.</Description>
+                <STIG>Joint_Regional_Security_Stack_STIG</STIG>
+            </AssetLabel>
+        </AssetLabel>
+        <AssetLabel id="policy" name="Policy">
+            <AssetLabel id="vtc_policy" name="Video Services Policy" status="sunset">
+                <Description>Covers policy guidance for video teleconferencing systems and endpoints implemented on DOD networks.</Description>
+                <STIG>VTC_Policy</STIG>
+            </AssetLabel>
+            <AssetLabel id="vvoip_policy" name="Voice Video Services Policy" status="sunset">
+                <Description>Covers architecture and policy for entities with Voice over IP telecommunications systems, including endpoints, call control servers, gateways, and PC/workstation client applications.</Description>
+                <STIG>VVoIP_STIG_Policy</STIG>
+            </AssetLabel>
+            <AssetLabel id="network_infrastructure_policy" name="Network Infrastructure Policy">
+                <Description>Covers architecture and policy for entities operating DOD Networks.</Description>
+                <STIG>Network_Infrastructure_Policy_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="dns_policy" name="Domain Name System (DNS) Policy" status="sunset">
+                <Description>Covers security policies and procedures for entities operating either BIND DNS or Cisco DNS. This does not cover Windows DNS or other DNS implementations.</Description>
+                <STIG>DNS_Policy</STIG>
+            </AssetLabel>
+            <AssetLabel id="mdm_server_policy" name="Mobile Device Manager (MDM) Server Policy" status="sunset">
+                <Description>Covers policy and training requirements for entities using Mobile Device Management (MDM) servers.</Description>
+                <STIG>MDM_Server_Policy__STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="commercial_mobile_device_policy" name="Commercial Mobile Device (CMD) Policy" status="sunset">
+                <Description>Covers policy and training requirements for entities using Commercial Mobile Devices (CMDs), including smartphones and tablets that use mobile operating systems (BlackBerry OS, iOS, Android, and Windows Mobile).</Description>
+                <STIG>CMD_Policy_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="mobile_policy" name="Mobile Policy" status="removed">
+                <Description>Covers policy and training requirements for entities using wireless/mobile devices.</Description>
+                <STIG>Mobility_Policy_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="backbone_transport_services_policy" name="Backbone Transport Services Policy">
+                <Description>Covers the backbone transport network referred to as the Defense Information Systems Network (DISN) Core. The scope includes the architectural requirements for the optical transmission facility, the Internet Protocol (IP) backbone network, and the network services being offered.</Description>
+                <STIG>Backbone_Transport_Services_Policy_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="CSfC_Campus_WLAN" name="CSfC Campus WLAN Policy" status="sunset">
+                <Description>Covers National Security Agency (NSA) Commercial Solutions for Classified (CSfC)-based WLANs.</Description>
+                <STIG>CSfC_Campus_WLAN</STIG>
+            </AssetLabel>
+            <AssetLabel id="Traditional_Security" name="Traditional Security">
+                <Description>Covers physical and personnel security requirements.</Description>
+                <STIG>Traditional</STIG>
+            </AssetLabel>
+            <AssetLabel id="SDN_NV" name="SDN Using Network Virtualization" status="sunset">
+                <Description>Covers architecture and policy for entities operating Software Defined Networking (SDN) using Network Virtualization (NV).</Description>
+                <STIG>SDN_NV_STIG</STIG>
+            </AssetLabel>
+        </AssetLabel>
+        <AssetLabel id="remote_computing_role" name="Remote Computing Role" status="removed">
+            <AssetLabel id="remote_endpoint" name="Remote Endpoint">
+                <Description>Covers all types of remote and mobile endpoints connecting to resources using a Remote Access Server or Remote Access VPN.</Description>
+                <STIG>SRC_-_Remote_Endpoint</STIG>
+            </AssetLabel>
+        </AssetLabel>
+        <AssetLabel id="directory_service" name="Directory Service">
+            <AssetLabel id="active_directory_domain" name="Active Directory Domain">
+                <STIG>Active_Directory_Domain</STIG>
+            </AssetLabel>
+            <AssetLabel id="active_directory_forest" name="Active Directory Forest">
+                <STIG>Active_Directory_Forest</STIG>
+            </AssetLabel>
+        </AssetLabel>
+        <AssetLabel id="network_element_role" name="Network Element Role">
+            <AssetLabel id="NIPRNet_DoD_DMZ_Device" name="NIPRNet DOD DMZ Device">
+                <Description>Covers devices supporting the NIPRNet DOD DMZ.</Description>
+                <STIG>NIPRNet_DoD_DMZ_Device_Requirements</STIG>
+            </AssetLabel>
+            <AssetLabel id="JIE_Enterprise_Remote_Access" name="JIE Enterprise Remote Access">
+                <Description>Covers devices supporting Joint Information Environment (JIE) Enterprise Remote Access.</Description>
+                <STIG>JIE_Enterprise_Remote_Access_STIG</STIG>
+            </AssetLabel>
+        </AssetLabel>
+        <AssetLabel id="virtual_appliance" name="Virtual Appliance">
+            <AssetLabel id="McAfee_MOVE_Agentless_3.0_SVA" name="McAfee MOVE AV Agentless 3.x Security Virtual Appliance" status="sunset">
+                <STIG>McAfee_MOVE_Agentless_3.0_SVA_STIG</STIG>
+                <STIG>McAfee_MOVE_Agentless_3.0_VSEL_for_SVA_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="McAfee_MOVE_AV_Agentless_4-5" name="McAfee MOVE AV Agentless 4.5 Security Virtual Machine" status="sunset">
+                <STIG>McAfee_MOVE_AV_Agentless_4-5_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="IBM_MQ_Appliance_9.0" name="IBM MQ Appliance v9.0" status="sunset">
+                <STIG>IBM_MQ_Appliance_V9-0_AS_STIG</STIG>
+                <STIG>IBM_MQ_Appliance_v9-0_NDM_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="vmware_vrealize_operations_6.x" name="VMware vRealize Operations Manager (vROps) 6.x" status="sunset">
+                <STIG>VMW_vRealize_Operations_Manager_6-x_tcServer_STIG</STIG>
+                <STIG>VMW_vRealize_Operations_Manager_6-x_SLES_STIG</STIG>
+                <STIG>VMW_vRealize_Operations_Manager_6-x_PostgreSQL_STIG</STIG>
+                <STIG>vRealize_Ops_Mgr_Cassandra_STIG</STIG>
+                <STIG>VMW_vRealize_Operations_Manager_6-x_Application_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="vmware_vrealize_automation_7.x" name="VMware vRealize Automation 7.x" status="sunset">
+                <STIG>VMW_vRealize_Automation_7-x_vIDM_STIG</STIG>
+                <STIG>VMW_vRealize_Automation_7-x_VAMI_STIG</STIG>
+                <STIG>VMW_vRealize_Automation_7-x_tcServer_STIG</STIG>
+                <STIG>VMW_vRealize_Automation_7-x_SLES_STIG</STIG>
+                <STIG>VMW_vRealize_Automation_7-x_PostgreSQL_STIG</STIG>
+                <STIG>VMW_vRealize_Automation_7-x_Lighttpd_STIG</STIG>
+                <STIG>VMW_vRealize_Automation_7-x_HA_Proxy_STIG</STIG>
+                <STIG>VMW_vRealize_Automation_7-x_Application_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="vmware_vsphere_6-7" name="VMware vSphere 6.7" status="sunset">
+                <STIG>VMW_vSphere_6-7_Perfcharts_Tomcat_STIG</STIG>
+                <STIG>VMW_vSphere_6-7_EAM_Tomcat_STIG</STIG>
+                <STIG>VMW_vSphere_6-7_Photon_OS_STIG</STIG>
+                <STIG>VMW_vSphere_6-7_PostgreSQL_STIG</STIG>
+                <STIG>VMW_vSphere_6-7_RhttpProxy_STIG</STIG>
+                <STIG>VMW_vSphere_6-7_STS_Tomcat_STIG</STIG>
+                <STIG>VMW_vSphere_6-7_UI_Tomcat_STIG</STIG>
+                <STIG>VMW_vSphere_6-7_VAMI-lighttpd_STIG</STIG>
+                <STIG>VMW_vSphere_6-7_Virgo-Client_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="vmware_vsphere_7-0" name="VMware vSphere 7.0">
+                <STIG>VMW_vSphere_7-0_vCA_Perfcharts_STIG</STIG>
+                <STIG>VMW_vSphere_7-0_vCA_EAM_STIG</STIG>
+                <STIG>VMW_vSphere_7-0_vCA_Photon_OS_STIG</STIG>
+                <STIG>VMW_vSphere_7-0_vCA_PostgreSQL_STIG</STIG>
+                <STIG>VMW_vSphere_7-0_vCA_RhttpProxy_STIG</STIG>
+                <STIG>VMW_vSphere_7-0_vCA_STS_STIG</STIG>
+                <STIG>VMW_vSphere_7-0_vCA_UI_STIG</STIG>
+                <STIG>VMW_vSphere_7-0_VAMI_STIG</STIG>
+                <STIG>VMW_vSphere_7-0_vCA_Lookup_Svc_STIG</STIG>
+            </AssetLabel>
+            <AssetLabel id="vmware_vsphere_8-0" name="VMware vSphere 8.0">
+                <STIG>VMW_vSphere_8-0_VCSA_EAM_STIG</STIG>
+                <STIG>VMW_vSphere_8-0_VCSA_Envoy_STIG</STIG>
+                <STIG>VMW_vSphere_8-0_VCSA_Lookup_Svc_STIG</STIG>
+                <STIG>VMW_vSphere_8-0_VCSA_Perfcharts_STIG</STIG>
+                <STIG>VMW_vSphere_8-0_VCSA_Photon_OS_4-0_STIG</STIG>
+                <STIG>VMW_vSphere_8-0_VCSA_PostgreSQL_STIG</STIG>
+                <STIG>VMW_vSphere_8-0_VCSA_STS_STIG</STIG>
+                <STIG>VMW_vSphere_8-0_VCSA_UI_STIG</STIG>
+                <STIG>VMW_vSphere_8-0_VCSA_VAMI_STIG</STIG>
+            </AssetLabel>
+        </AssetLabel>
+        <AssetLabel id="os_role" name="OS Role">
+            <AssetLabel id="Windows_PAW" name="Windows Privileged Access Workstation">
+                <Description>Covers configuration and installation requirements for dedicated Windows workstations used exclusively for remote administrative management of designated high-value IT resources, including servers, workstations, directory services, applications, databases, and network components. A high-value IT resource is defined as any IT resource whose purpose is considered critical to the organization or whose loss or compromise would cause a significant impact on the organization.</Description>
+                <STIG>Windows_PAW_STIG</STIG>
+            </AssetLabel>
+        </AssetLabel>
+        <AssetLabel id="cloud_service" name="Cloud Service">
+            <STIG>Cloud_Computing_Mission_Owner_NET_SRG</STIG>
+            <STIG>Cloud_Computing_Mission_Owner_OS_SRG</STIG>
+        </AssetLabel>
+        <AssetLabel id="virtualization_infrastructure" name="Virtualization Infrastructure">
+		</AssetLabel>
+    </AssetLabels>
+</LabelStore>

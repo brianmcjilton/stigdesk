@@ -1,0 +1,2983 @@
+<?xml version="1.0"?>
+<StigCatalog>
+    <StigEntries>
+        <!-- SRGs -->
+        <STIG benchmarkID="API_SRG">
+            <TITLE>Application Programming Interface Security Requirements Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Omnissa_WS1_UEM_API_STIG">
+            <TITLE>Omnissa WS1 UEM API Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Web_Server_SRG">
+            <TITLE>Web Server Security Requirements Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="DNS_SRG">
+            <TITLE>Domain Name System (DNS) Security Requirements Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Network_Device_Management_SRG">
+            <TITLE>Network Device Management Security Requirements Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Router_SRG">
+            <TITLE>Router Security Requirements Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Layer_2_Switch_SRG">
+            <TITLE>Layer 2 Switch Security Requirements Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="IDPS_SRG">
+            <TITLE>Intrusion Detection and Prevention Systems (IDPS) Security Requirements Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Application_Layer_Gateway_SRG">
+            <TITLE>Application Layer Gateway (ALG) Security Requirements Guide (SRG)</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Firewall_SRG">
+            <TITLE>Firewall Security Requirements Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Application_Server_SRG">
+            <TITLE>Application Server Security Requirements Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Voice_Video_Session_Management_SRG">
+            <TITLE>Voice Video Session Management Security Requirements Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Voice_Video_Endpoint_SRG">
+            <TITLE>Voice Video Endpoint Security Requirements Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="SDN_Controller_SRG">
+            <TITLE>SDN Controller Security Requirements Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Cloud_SRG">
+            <TITLE>Cloud Computing Security Requirements Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Cloud_Computing_Mission_Owner_NET_SRG">
+            <TITLE>Cloud Computing Mission Owner Network Security Requirements Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Cloud_Computing_Mission_Owner_OS_SRG">
+            <TITLE>Cloud Computing Mission Owner OS Security Requirements Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="General_Purpose_Operating_System">
+            <TITLE>General Purpose Operating System SRG</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="NTNX_Acropolis_GPOS_STIG">
+            <TITLE>Nutanix Acropolis GPOS Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="AAA_Service_SRG">
+            <TITLE>Authentication, Authorization, and Accounting Services (AAA) Security Requirements Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="VPN_SRG">
+            <TITLE>Virtual Private Network (VPN) Security Requirements Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <!-- Apple OSX -->
+        <STIG benchmarkID="MACOSX_10.6">
+            <TITLE>MAC OSX 10.6 Workstation Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Apple_OSX_10.8_STIG">
+            <TITLE>Apple OS X 10.8 (Mountain Lion) Workstation STIG</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Apple_OS_X_10.9_Workstation_STIG">
+            <TITLE>Apple OS X 10.9 (Mavericks) Workstation Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Apple_OS_X_10-10_Workstation_STIG">
+            <TITLE>Apple OS X 10.10 (Yosemite) Workstation Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Apple_OS_X_10-11_STIG">
+            <TITLE>Apple OS X 10.11 Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Apple_OS_X_10-12_STIG">
+            <TITLE>Apple OS X 10.12 Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Apple_OS_X_10-13_STIG">
+            <TITLE>Apple OS X 10.13 Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Apple_OS_X_10-14_STIG">
+            <TITLE>Apple OS X 10.14 (Mojave) Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Apple_OS_X_10-15_STIG">
+            <TITLE>Apple OS X 10.15 (Catalina) Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Apple_macOS_11_STIG">
+            <TITLE>Apple macOS 11 (Big Sur) Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Apple_macOS_12_STIG">
+            <TITLE>Apple macOS 12 (Monterey) Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Apple_macOS_13_STIG">
+            <TITLE>Apple macOS 13 Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Apple_macOS_14_STIG">
+            <TITLE>Apple macOS 14 Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Apple_macOS_15_STIG">
+            <TITLE>Apple macOS 15 Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Apple_macOS_26_STIG">
+            <TITLE>Apple macOS 26 (Tahoe) Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <!-- Solaris -->
+        <STIG benchmarkID="Solaris_10_SPARC_STIG">
+            <TITLE>SOLARIS 10 SPARC SECURITY TECHNICAL IMPLEMENTATION GUIDE</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Solaris_10_X86_STIG">
+            <TITLE>SOLARIS 10 X86 SECURITY TECHNICAL IMPLEMENTATION GUIDE</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Solaris_11_SPARC_STIG">
+            <TITLE>Solaris 11 SPARC Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Solaris_11_X86_STIG">
+            <TITLE>Solaris 11 X86 Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <!-- Windows -->
+        <STIG benchmarkID="Windows_2008_DC_STIG">
+            <TITLE>Windows 2008 Domain Controller Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Windows_2008_MS_STIG">
+            <TITLE>Windows 2008 Member Server Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Windows_2008_R2_DC_STIG">
+            <TITLE>Windows Server 2008 R2 Domain Controller Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Windows_2008_R2_MS_STIG">
+            <TITLE>Windows Server 2008 R2 Member Server Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Windows_7_STIG">
+            <TITLE>Windows 7 Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Windows_8_STIG">
+            <TITLE>Windows 8/8.1 Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="MS_Windows_10_STIG">
+            <TITLE>Windows 10 Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Microsoft_Windows_11_STIG">
+            <TITLE>Microsoft Windows 11 Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Windows_Server_2016_STIG">
+            <TITLE>Windows Server 2016 Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Windows_Server_2019_STIG">
+            <TITLE>Windows Server 2019 Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="MS_Windows_Server_2022_STIG">
+            <TITLE>Windows Server 2022 Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="MS_Windows_Server_2025_STIG">
+            <TITLE>Windows Server 2025 Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Windows_2012_DC_STIG">
+            <TITLE>Windows Server 2012/2012 R2 Domain Controller Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Windows_2012_MS_STIG">
+            <TITLE>Windows Server 2012/2012 R2 Member Server Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <!-- HPUX -->
+        <STIG benchmarkID="HPUX_11.31_STIG">
+            <TITLE>HP-UX 11.31 Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <!-- AIX -->
+        <STIG benchmarkID="AIX_6.1_STIG">
+            <TITLE>AIX 6.1 SECURITY TECHNICAL IMPLEMENTATION GUIDE</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="IBM_AIX_7-x_STIG">
+            <TITLE>IBM AIX 7.x Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Anduril_NixOS_STIG">
+            <TITLE>Anduril NixOS Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <!-- DNS -->
+        <STIG benchmarkID="BIND_9-x_STIG">
+            <TITLE>BIND 9.x Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Infoblox_7-x_DNS_STIG">
+            <TITLE>Infoblox 7.x DNS Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Infoblox_8_DNS_STIG">
+            <TITLE>Infoblox 8.x DNS Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Infoblox_NIOS_9_STIG">
+            <TITLE>Infoblox NIOS 9 Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Microsoft_Windows_2008_Server_Domain_Name_System_STIG">
+            <TITLE>Microsoft Windows 2008 Server Domain Name System Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Microsoft_Windows_2012_Server_Domain_Name_System_STIG">
+            <TITLE>Microsoft Windows 2012 Server Domain Name System Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="MS_Windows_Server_2022_DNS_STIG">
+            <TITLE>Microsoft Windows Server 2022 Domain Name System Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <!-- Web Servers -->
+        <STIG benchmarkID="APACHE_SERVER_2.2_UNIX">
+            <TITLE>APACHE SERVER 2.2 for UNIX Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="APACHE_SERVER_2.2_WINDOWS">
+            <TITLE>APACHE 2.2 Site for Windows Security Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="APACHE_SITE_2.2_UNIX">
+            <TITLE>APACHE SITE 2.2 for UNIX Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="APACHE_SITE_2.2_WINDOWS">
+            <TITLE>APACHE 2.2 Site for Windows Security Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Apache_Server_2-4_UNIX_Server_STIG">
+            <TITLE>Apache Server 2.4 UNIX Server Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Apache_Server_2-4_UNIX_Site_STIG">
+            <TITLE>Apache Server 2.4 UNIX Site Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Apache_Server_2-4_Windows_Server_STIG">
+            <TITLE>Apache Server 2.4 Windows Server Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Apache_Server_2-4_Windows_Site_STIG">
+            <TITLE>Apache Server 2.4 Windows Site Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Tomcat_Application_Server_9_STIG">
+            <TITLE>Apache Tomcat Application Server 9 Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="IIS_7.0_WEB_SITE_BENCHMARK">
+            <TITLE>IIS 7.0 WEB SERVER STIG</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="IIS_7.0_WEB_SERVER_BENCHMARK">
+            <TITLE>IIS 7.0 WEB SERVER STIG</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="IIS_8-5_Site_STIG">
+            <TITLE>IIS 8.5 Site Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="IIS_8-5_Server_STIG">
+            <TITLE>IIS 8.5 Server Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="IIS_10-0_Site_STIG">
+            <TITLE>Microsoft IIS 10.0 Site Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="IIS_10-0_Server_STIG">
+            <TITLE>Microsoft IIS 10.0 Server Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Oracle_HTTP_Server_12-1-3_STIG">
+            <TITLE>Oracle HTTP Server 12.1.3 Security Technical Implementation Guide </TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="RH_Ansible_Automation_Controller_Web_Server_STIG">
+            <TITLE>Red Hat Ansible Automation Controller Web Server Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <!-- Collaboration -->
+        <STIG benchmarkID="Sharepoint_2010_SRG">
+            <TITLE>SharePoint 2010 Security Technical Implementation Guide (STIG)</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Sharepoint_2013_STIG">
+            <TITLE>SharePoint 2013 Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <!-- Red Hat Enterprise Linux -->
+        <STIG benchmarkID="RHEL_6_STIG">
+            <TITLE>Red Hat Enterprise Linux 6 Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="RHEL_7_STIG">
+            <TITLE>Red Hat Enterprise Linux 7 Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="RHEL_8_STIG">
+            <TITLE>Red Hat Enterprise Linux 8 Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="RHEL_9_STIG">
+            <TITLE>Red Hat Enterprise Linux 9 Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="RHEL_10_STIG">
+            <TITLE>Red Hat Enterprise Linux 10 Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <!-- Amazon Linux -->
+        <STIG benchmarkID="Amazon_Linux_2023_STIG">
+            <TITLE>Amazon Linux 2023 Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <!-- Oracle Linux -->
+        <STIG benchmarkID="Oracle_Linux_5_STIG">
+            <TITLE>Oracle Linux 5 Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Oracle_Linux_6_STIG">
+            <TITLE>Oracle Linux 6 Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Oracle_Linux_7_STIG">
+            <TITLE>Oracle Linux 7 Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Oracle_Linux_8_STIG">
+            <TITLE>Oracle Linux 8 Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Oracle_Linux_9_STIG">
+            <TITLE>Oracle Linux 9 Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <!-- Ubuntu Linux -->
+        <STIG benchmarkID="Canonical_Ubuntu_STIG">
+            <TITLE>Canonical Ubuntu 16.04 LTS Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="U_CAN_Ubuntu_18-04_STIG">
+            <TITLE>Canonical Ubuntu 18.04 LTS Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Canonical_Ubuntu_20-04_LTS_STIG">
+            <TITLE>Canonical Ubuntu 20.04 LTS Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Canonical_Ubuntu_22-04_LTS_STIG">
+            <TITLE>Canonical Ubuntu 22.04 LTS Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Canonical_Ubuntu_24-04_STIG">
+            <TITLE>Canonical Ubuntu 24.04 LTS Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <!-- SUSE Linux -->
+        <STIG benchmarkID="SLEM_5_STIG">
+            <TITLE>SUSE Linux Enterprise Micro (SLEM) 5 Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="SLES_12_STIG">
+            <TITLE>SLES 12 Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="SLES_15_STIG">
+            <TITLE>SUSE Linux Enterprise Server 15 Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <!-- Other Linux -->
+        <STIG benchmarkID="CloudLinux_AlmaLinux_OS_9_STIG">
+            <TITLE>CloudLinux AlmaLinux OS 9 Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <!-- Mobile OS -->
+        <STIG benchmarkID="Samsung_Android_OS_5_with_Knox_2.x_STIG">
+            <TITLE>Samsung Android OS 5 with Knox 2.0 Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Samsung_Android_OS_6_with_KNOX_2-x_STIG">
+            <TITLE>Samsung Android OS 6 (with KNOX 2.x) Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Samsung_Android_OS_7_with_Knox_2-x_STIG">
+            <TITLE>Samsung Android OS 7 with Knox 2.x Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Samsung_Android_OS_8_with_Knox_3-x_COBO_Use_Case_STIG">
+            <TITLE>Samsung Android OS 8 with Knox 3.x COBO Use Case Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Samsung_Android_OS_8_with_Knox_3-x_COPE_Use_Case_STIG">
+            <TITLE>Samsung Android OS 8 with Knox 3.x COBO Use Case Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Samsung_OS_9_Knox_3-x_COBO_KPE_AE_STIG">
+            <TITLE>Samsung OS 9 with Knox 3.x COBO Use Case KPE(AE) Deployment Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Samsung_Android_OS_9_Knox_3-x_COBO_KPE_Legacy_STIG">
+            <TITLE>Samsung Android OS 9 with Knox 3.x COBO Use Case KPE(Legacy) Deployment Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Samsung_OS_9_Knox_3-x_COPE_KPE_AE_STIG">
+            <TITLE>Samsung Android OS 9 with Knox 3.x COPE Use Case KPE(AE) Deployment Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Samsung_Android_OS_9_Knox_3-x_COPE_KPE_Legacy_STIG">
+            <TITLE>Samsung Android OS 9 with Knox 3.x COPE Use Case KPE(Legacy) Deployment Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Samsung_Android_10_Knox_3-x">
+            <TITLE>Samsung Android OS 10 with Knox 3.x Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="SS_Android_11_Knox_3-x_AE_STIG">
+            <TITLE>Samsung Android 11 with Knox 3.x AE Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="SS_Android_11_Knox_3-x_Legacy_STIG">
+            <TITLE>Samsung Android 11 with Knox 3.x Legacy Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="SS_Android_12_KPE_3-x_COBO_STIG">
+            <TITLE>Samsung Android 12 with Knox 3.x COBO Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="SS_Android_12_KPE_3-x_COPE_STIG">
+            <TITLE>Samsung Android 12 with Knox 3.x COPE Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="SS_Android_13_KPE_3-x_COBO_STIG">
+            <TITLE>Samsung Android 13 with Knox 3.x COBO Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="SS_Android_13_KPE_3-x_COPE_STIG">
+            <TITLE>Samsung Android 13 with Knox 3.x COPE Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="SS_Android_OS_14_KPE_3-x_COBO_STIG">
+            <TITLE>Samsung Android 14 with Knox 3.x COBO Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>        
+        <STIG benchmarkID="SS_Android_14_MDFPP_3-3_BYOAD_STIG">
+            <TITLE>Samsung Android 14 MDFPP 3.3 BYOAD Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>        
+        <STIG benchmarkID="SS_Android_OS_14_KPE_3-x_COPE_STIG">
+            <TITLE>Samsung Android 14 with Knox 3.x COPE Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="SS_Android_15_COBO_STIG">
+            <TITLE>Samsung Android 15 COBO Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="SS_Android_15_COPE_STIG">
+            <TITLE>Samsung Android 15 COPE Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="SS_Android_16_COBO_STIG">
+            <TITLE>Samsung Android 16 COBO Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+		<STIG benchmarkID="SS_Android_16_COPE_STIG">
+            <TITLE>Samsung Android 16 COPE Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="SS_Android_OS_17_KPE_3-x_COBO_STIG">
+            <TITLE>Samsung Android 17 with Knox 3.x COBO Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="SS_Android_OS_17_KPE_3-x_COPE_STIG">
+            <TITLE>Samsung Android 17 with Knox 3.x COPE Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="SS_Android_15_BYOAD_STIG">
+            <TITLE>Samsung Android 15 BYOAD Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="SS_Android_15_MDFPP_BYOAD">
+            <TITLE>Samsung Android 15 MDFPP 3.3 BYOAD Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Google_Android_9-x_STIG">
+            <TITLE>Google Android 9.x Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Google_Android_10-x_STIG">
+            <TITLE>Google Android 10.x Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Google_Android_11_COBO_STIG">
+            <TITLE>Google Android 11 COBO Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Google_Android_11_COPE_STIG">
+            <TITLE>Google Android 11 COPE Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Google_Android_12_COBO_STIG">
+            <TITLE>Google Android 12 COBO Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Google_Android_12_COPE_STIG">
+            <TITLE>Google Android 12 COPE Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Google_Android_13_COBO_STIG">
+            <TITLE>Google Android 13 COBO Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Google_Android_13_COPE_STIG">
+            <TITLE>Google Android 13 COPE Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Google_Android_13_BYOAD_STIG">
+            <TITLE>Google Android 13 BYOAD Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Google_Android_14_COBO_STIG">
+            <TITLE>Google Android 14 COBO Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Google_Android_14_COPE_STIG">
+            <TITLE>Google Android 14 COPE Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Google_Android_15_COBO_STIG">
+            <TITLE>Google Android 15 COBO Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Google_Android_15_COPE_STIG">
+            <TITLE>Google Android 15 COPE Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Google_Android_16_COBO_STIG">
+            <TITLE>Google Android 16 COBO Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Google_Android_16_COPE_STIG">
+            <TITLE>Google Android 16 COPE Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Google_Android_17_COBO_STIG">
+            <TITLE>Google Android 17 COBO Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Google_Android_17_COPE_STIG">
+            <TITLE>Google Android 17 COPE Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="MS_Android_11_COBO_STIG">
+            <TITLE>Microsoft Android 11 COBO Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="MS_Android_11_COPE_STIG">
+            <TITLE>Microsoft Android 11 COPE Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="MOT_Android_9-x_COBO_STIG">
+            <TITLE>Motorola Android 9.x COBO Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="MOT_Android_9-x_COPE_STIG">
+            <TITLE>Motorola Android 9.x COPE Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="MOT_Solutions_Android_11_COBO_STIG">
+            <TITLE>Motorola Solutions Android 11 COBO Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="MOT_Solutions_Android_11_COPE_STIG">
+            <TITLE>Motorola Solutions Android 11 COPE Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="MOT_Solutions_Android_13_COBO_STIG">
+            <TITLE>Motorola Solutions Android 13 COBO Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="MOT_Solutions_Android_13_COPE_STIG">
+            <TITLE>Motorola Solutions Android 13 COPE Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Apple_iOS_10_STIG">
+            <TITLE>Apple iOS 10 Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Apple_iOS_11_STIG">
+            <TITLE>Apple iOS 11 Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Apple_iOS_12_STIG">
+            <TITLE>Apple iOS 12 Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Apple_iOS_iPadOS_13_STIG">
+            <TITLE>Apple iOS/iPadOS 13 Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Apple_iOS_iPadOS_14_STIG">
+            <TITLE>Apple iOS/iPadOS 14 Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Apple_iOS-iPadOS_15_STIG">
+            <TITLE>Apple iOS/iPadOS 15 Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Apple_iOS-iPadOS_16_STIG">
+            <TITLE>Apple iOS/iPadOS 16 Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Apple_iOS-iPadOS_17_STIG">
+            <TITLE>Apple iOS/iPadOS 17 Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Apple_iOS-iPadOS_18_STIG">
+            <TITLE>Apple iOS/iPadOS 18 Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Apple_iOS-iPadOS_26_STIG">
+            <TITLE>Apple iOS/iPadOS 26 Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Apple_iOS-iPadOS_16_MDFPP_3-3_BYOAD_STIG">
+            <TITLE>Apple iOS/iPadOS 16 MDFPP 3.3 BYOAD Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Apple_iOS-iPadOS_16_BYOAD_STIG">
+            <TITLE>Apple iOS-iPadOS 16 BYOAD Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Apple_visionOS_2_STIG">
+            <TITLE>Apple visionOS 2 Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Apple_visionOS_26_STIG">
+            <TITLE>Apple visionOS 26 Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="LG_Android_6-x_STIG">
+            <TITLE>LG Android 6.x Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="BlackBerry_OS_10-3-x_STIG">
+            <TITLE>BlackBerry OS 10.3.x Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Microsoft_Windows_10_Mobile_STIG">
+            <TITLE>Microsoft Windows 10 Mobile Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="HW_Android_9-x_COBO_STIG">
+            <TITLE>Honeywell Android 9.x COBO Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="HW_Android_13_COPE_STIG">
+            <TITLE>Honeywell Android 13 COPE Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="HW_Android_13_COBO_STIG">
+            <TITLE>Honeywell Android 13 COBO Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="HW_Android_9-x_COPE_STIG">
+            <TITLE>Honeywell Android 9.x COPE Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Zebra_Android_10_COBO_STIG">
+            <TITLE>Zebra Android 10 COBO Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Zebra_Android_10_COPE_STIG">
+            <TITLE>Zebra Android 10 COPE Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Zebra_Android_11_COBO_STIG">
+            <TITLE>Zebra Android 11 COBO Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Zebra_Android_13_COBO_STIG">
+            <TITLE>Zebra Android 13 COBO Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Zebra_Android_13_COPE_STIG">
+            <TITLE>Zebra Android 13 COPE Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Zebra_Android_14_COBO_STIG">
+            <TITLE>Zebra Android 14 COBO Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Zebra_Android_14_COPE_STIG">
+            <TITLE>Zebra Android 14 COPE Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <!-- VMWare -->
+        <STIG benchmarkID="VMWare_ESXi_5.0_VM_STIG">
+            <TITLE>VMware ESXi Version 5 Virtual Machine Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="VMware_vSphere_Virtual_Machine_6.0_STIG">
+            <TITLE>VMware vSphere Virtual Machine Version 6 Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="VMware_vSphere_ESXi_6.0_STIG">
+            <TITLE>VMware vSphere ESXi 6.0 Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="VMWare_ESXi_5.0_STIG">
+            <TITLE>VMware ESXi Server 5.0 Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="VMware_vSphere_6-5_Virtual_Machine_STIG">
+            <TITLE>VMware vSphere 6.5 Virtual Machine Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="VMware_vSphere_6-5_ESXi_STIG">
+            <TITLE>VMware vSphere 6.5 ESXi Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="VMW_vSphere_6-7_EAM_Tomcat_STIG">
+            <TITLE>VMware vSphere 6.7 EAM Tomcat Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="VMW_vSphere_6-7_ESXi_STIG">
+            <TITLE>VMware vSphere 6.7 ESXi Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="VMW_vSphere_6-7_Perfcharts_Tomcat_STIG">
+            <TITLE>VMware vSphere 6.7 Perfcharts Tomcat Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="VMW_vSphere_6-7_Photon_OS_STIG">
+            <TITLE>VMware vSphere 6.7 Photon OS Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="VMW_vSphere_6-7_PostgreSQL_STIG">
+            <TITLE>VMware vSphere 6.7 PostgreSQL Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="VMW_vSphere_6-7_RhttpProxy_STIG">
+            <TITLE>VMware vSphere 6.7 RhttpProxy Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="VMW_vSphere_6-7_STS_Tomcat_STIG">
+            <TITLE>VMware vSphere 6.7 STS Tomcat Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="VMW_vSphere_6-7_UI_Tomcat_STIG">
+            <TITLE>VMware vSphere 6.7 UI Tomcat Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="VMW_vSphere_6-7_VAMI-lighttpd_STIG">
+            <TITLE>VMware vSphere 6.7 VAMI-lighttpd Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="VMW_vSphere_6-7_vCenter_STIG">
+            <TITLE>VMware vSphere 6.7 vCenter Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="VMW_vSphere_6-7_Virgo-Client_STIG">
+            <TITLE>VMware vSphere 6.7 Virgo-Client Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="VMW_vSphere_6-7_Virtual_Machine_STIG">
+            <TITLE>VMware vSphere 6.7 Virtual Machine Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="VMW_vSphere_7-0_vCA_EAM_STIG">
+            <TITLE>VMware vSphere 7.0 vCA EAM Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="VMW_vSphere_7-0_ESXi_STIG">
+            <TITLE>VMware vSphere 7.0 ESXi Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="VMW_vSphere_7-0_vCA_Perfcharts_STIG">
+            <TITLE>VMware vSphere 7.0 vCA Perfcharts Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="VMW_vSphere_7-0_vCA_Photon_OS_STIG">
+            <TITLE>VMware vSphere 7.0 vCA Photon OS Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="VMW_vSphere_7-0_vCA_PostgreSQL_STIG">
+            <TITLE>VMware vSphere 7.0 vCenter Appliance PostgreSQL Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="VMW_vSphere_7-0_vCA_RhttpProxy_STIG">
+            <TITLE>VMware vSphere 7.0 vCA RhttpProxy Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="VMW_vSphere_7-0_vCA_STS_STIG">
+            <TITLE>vSphere 7.0 vCA STS Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="VMW_vSphere_7-0_vCA_UI_STIG">
+            <TITLE>VMware vSphere 7.0 vCA UI Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="VMW_vSphere_7-0_VAMI_STIG">
+            <TITLE>VMware vSphere 7.0 VAMI STIG Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="VMW_vSphere_7-0_vCenter_STIG">
+            <TITLE>VMware vSphere 7.0 vCenter Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="VMW_vSphere_7-0_vCA_Lookup_Svc_STIG">
+            <TITLE>VMware vSphere 7.0 vCA Lookup Service Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="VMW_vSphere_7-0_Virtual_Machine_STIG">
+            <TITLE>VMware vSphere 7.0 Virtual Machine Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="VMW_vSphere_8-0_VCSA_EAM_STIG">
+            <TITLE>VMware vSphere 8.0 VCSA EAM Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="VMW_vSphere_8-0_VCSA_Envoy_STIG">
+            <TITLE>VMware vSphere 8.0 VCSA Envoy Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="VMW_vSphere_8-0_ESXi_STIG">
+            <TITLE>VMware vSphere 8.0 ESXi Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="VMW_vSphere_8-0_VCSA_Perfcharts_STIG">
+            <TITLE>VMware vSphere 8.0 VCSA Perfcharts Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="VMW_vSphere_8-0_VCSA_Photon_OS_4-0_STIG">
+            <TITLE>VMware vSphere 8.0 VCSA Photon OS Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="VMW_vSphere_8-0_VCSA_PostgreSQL_STIG">
+            <TITLE>VMware vSphere 8.0 VCSA PostgreSQL Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="VMW_vSphere_8-0_VCSA_STS_STIG">
+            <TITLE>vSphere 8.0 VCSA STS Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="VMW_vSphere_8-0_VCSA_UI_STIG">
+            <TITLE>VMware vSphere 8.0 VCSA UI Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="VMW_vSphere_8-0_VCSA_VAMI_STIG">
+            <TITLE>VMware vSphere 8.0 VCSA VAMI STIG Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="VMW_vSphere_8-0_vCenter_STIG">
+            <TITLE>VMware vSphere 8.0 vCenter Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="VMW_vSphere_8-0_VCSA_Lookup_Svc_STIG">
+            <TITLE>VMware vSphere 8.0 VCSA Lookup Service Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="VMW_vSphere_8-0_Virtual_Machine_STIG">
+            <TITLE>VMware vSphere 8.0 Virtual Machine Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="VMware_Horizon_7-13_Agent_STIG">
+            <TITLE>VMware Horizon 7.13 Agent Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="VMware_Horizon_7-13_Client_STIG">
+            <TITLE>VMware Horizon 7.13 Client Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="VMware_Horizon_7-13_Connection_Server_STIG">
+            <TITLE>VMware Horizon 7.13 Connection Server Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <!-- Other OS -->
+        <!--STIG benchmarkID="GDIT_PitBull_8_STIG">
+            <TITLE>GDIT PitBull 8 Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG-->
+        <STIG benchmarkID="HPE_3PAR_StoreServ_3.2.x_STIG">
+            <TITLE>HPE 3PAR StoreServ 3.2.x Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="HPE_3PAR_StoreServ_OS_STIG">
+            <TITLE>HPE 3PAR StoreServ OS Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Nutanix_AOS_5-20-x_OS_STIG">
+            <TITLE>Nutanix AOS 5.20.x OS Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="TOSS_4_STIG">
+            <TITLE>Tri-Lab Operating System Stack (TOSS) 4 Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="TOSS_5_STIG">
+            <TITLE>Tri-Lab Operating System Stack (TOSS) 5 Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <!-- Applications -->
+        <STIG benchmarkID="ArcGIS_Server_10.3_STIG">
+            <TITLE>ArcGIS for Server 10.3 Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="AvePoint_Compliance_Guardian_STIG">
+            <TITLE>AvePoint Compliance Guardian Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="AvePoint_DocAve_6_STIG">
+            <TITLE>AvePoint DocAve 6 Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="AvePoint_Fly_Server_STIG">
+            <TITLE>AvePoint Fly Server Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="AW_CylanceON-PREM_STIG">
+            <TITLE>Artic Wolf CylanceON-PREM Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="AFS_Ax-OS_STIG">
+            <TITLE>Axonius Federal Systems Ax-OS Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="MS_Entra_ID_STIG">
+            <TITLE>Microsoft Entra ID Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Okta_IDaaS_STIG">
+            <TITLE>Okta IDaaS Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Windows_Firewall">
+            <TITLE>Windows Firewall with Advanced Security Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="McAfee_Application_Control_7-x_STIG">
+            <TITLE>McAfee Application Control 7.x Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="McAfee_Application_Control_8-x_STIG">
+            <TITLE>Trellix Application Control 8.x Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="PAN_Prisma_Cloud_Compute_STIG">
+            <TITLE>Palo Alto Networks Prisma Cloud Compute Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="SPEC_Innovations_Innoslate_4-x_STIG">
+            <TITLE>SPEC Innovations Innoslate 4.x Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Dragos_Platform_2-x_STIG">
+            <TITLE>Dragos Platform 2.x Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="F5_NGINX_STIG">
+            <TITLE>F5 NGINX Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="SSS_TCMax_9-x">
+            <TITLE>Soaring Software Solutions TCMax 9.x Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <!-- vCenter -->
+        <STIG benchmarkID="VMWare_vCenter_Server_5.0_STIG">
+            <TITLE>VMware vCenter Server Version 5 Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="VMware_vSphere_vCenter_Server_6.0_STIG">
+            <TITLE>VMware vSphere vCenter Server Version 6 Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="VMware_vSphere_6-5_vCenter_Server_for_Windows_STIG">
+            <TITLE>VMware vSphere 6.5 vCenter Server for Windows Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <!-- Frameworks -->
+        <STIG benchmarkID="MS_Dot_Net_Framework">
+            <TITLE>Microsoft Dot Net Framework 4.0 STIG</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <!-- Security Suites -->
+        <STIG benchmarkID="Tanium_6-5_STIG">
+            <TITLE>Tanium 6.5 Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Tanium_7.0_STIG">
+            <TITLE>Tanium 7.0 Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Tanium_7.3_STIG">
+            <TITLE>Tanium 7.3 Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Tanium_7-x_STIG">
+            <TITLE>Tanium 7.x Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Tanium_7-x_TanOS_STIG">
+            <TITLE>Tanium 7.x on TanOS Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Bromium_Secure_Platform_4-x_STIG">
+            <TITLE>Bromium Secure Platform 4.x Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Trend_Micro_Deep_Security_9-x_STIG">
+            <TITLE>Trend Micro Deep Security 9.x Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Xylok_Security_Suite_20-x_STIG">
+            <TITLE>Xylok Security Suite 20.x Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <!-- HBSS -->
+        <STIG benchmarkID="HBSS_Distributed_Repository">
+            <TITLE>HBSS_Distributed_Repository</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="ESS_McAfee_Agent_STIG">
+            <TITLE>ESS Trellix Agent Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="HBSS_Rogue_Sensor">
+            <TITLE>ESS Rogue Sensor Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="HBSS_-_Remote_Console">
+            <TITLE>ESS Remote Console Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="HBSS_PolicyAuditor">
+            <TITLE>ESS Policy Auditor Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="HBSS_Staging_Server">
+            <TITLE>ESS Staging Server Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="HBSS_Agent_Handler">
+            <TITLE>ESS Agent Handler Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="ESS_ePO_5-3_5-9_STIG">
+            <TITLE>ESS ePO 5.x Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="HBSS_AssetModule">
+            <TITLE>HBSS_Asset_Baseline_Monitor</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="HBSS_HIP_8_Firewall">
+            <TITLE>HBSS_HIP_8_Firewall_STIG</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="HBSS_HIP_8">
+            <TITLE>HBSS_HIP_8_STIG</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="McAfee_ENS_10-x_STIG">
+            <TITLE>Trellix ENS 10-x Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="McAfee_ENS_10-x_Local_Client_STIG">
+            <TITLE>Trellix ENS 10.x Local Client Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="McAfee_TIE-DXL_STIG">
+            <TITLE>Trellix TIE/DXL Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <!-- Web Browsers -->
+        <STIG benchmarkID="Mozilla Firefox STIG">
+            <TITLE>Mozilla Firefox Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="IE_10_STIG">
+            <TITLE>Microsoft Internet Explorer 10 Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="IE_11_STIG">
+            <TITLE>Microsoft Internet Explorer 11 Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Google_Chrome_Current_Windows">
+            <TITLE>Google Chrome Current Windows STIG</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="MS_Edge_STIG">
+            <TITLE>Microsoft Edge Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <!-- Office -->
+        <STIG benchmarkID="Microsoft_Access_2010">
+            <TITLE>Microsoft Access 2010</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Microsoft_Excel_2010">
+            <TITLE>Microsoft Excel 2010</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Microsoft_InfoPath_2010">
+            <TITLE>Microsoft InfoPath 2010 STIG</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Microsoft_OneNote_2010">
+            <TITLE>Microsoft OneNote 2010 STIG</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Microsoft_Outlook_2010">
+            <TITLE>Microsoft Outlook 2010 STIG</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Microsoft_PowerPoint_2010">
+            <TITLE>Microsoft PowerPoint 2010 STIG</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Microsoft_Project_2010">
+            <TITLE>Microsoft Project 2010 STIG</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Microsoft_Publisher_2010">
+            <TITLE>Microsoft Publisher 2010 STIG</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Microsoft_Office_System_2010">
+            <TITLE>Microsoft Office System 2010 STIG</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Microsoft_Word_2010">
+            <TITLE>Microsoft Word 2010 STIG</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Microsoft_Access_2013">
+            <TITLE>Microsoft Access 2013</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Microsoft_Excel_2013">
+            <TITLE>Microsoft Excel 2013</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Microsoft_InfoPath_2013">
+            <TITLE>Microsoft InfoPath 2013 STIG</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Microsoft_Office_System_2013">
+            <TITLE>Microsoft Office System 2013</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Microsoft_OneNote_2013">
+            <TITLE>Microsoft OneNote 2013 STIG</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Microsoft_Outlook_2013">
+            <TITLE>Microsoft Outlook 2013 STIG</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Microsoft_PowerPoint_2013">
+            <TITLE>Microsoft PowerPoint 2013 STIG</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Microsoft_Project_2013">
+            <TITLE>Microsoft Project 2013 STIG</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Microsoft_Publisher_2013">
+            <TITLE>Microsoft Publisher 2013 STIG</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Microsoft_Visio_2013">
+            <TITLE>Microsoft Visio 2013 STIG</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Microsoft_Word_2013">
+            <TITLE>Microsoft Word 2013 STIG</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Microsoft_Groove_2013">
+            <TITLE>Microsoft Groove 2013 STIG</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Microsoft_Lync_2013">
+            <TITLE>Microsoft Lync 2013 STIG</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Microsoft_SharePoint_Designer_2013">
+            <TITLE>MS SharePoint Designer 2013 Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Microsoft_Access_2016">
+            <TITLE>Microsoft Access 2016</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Microsoft_Excel_2016">
+            <TITLE>Microsoft Excel 2016</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Microsoft_Office_System_2016">
+            <TITLE>Microsoft Office System 2016</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Microsoft_OneDrive_for_Business_2016">
+            <TITLE>Microsoft OneDrive for Business 2016</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Microsoft_OneNote_2016">
+            <TITLE>Microsoft OneNote 2016 STIG</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Microsoft_Outlook_2016">
+            <TITLE>Microsoft Outlook 2016 STIG</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Microsoft_Skype_for_Business_2016">
+            <TITLE>Microsoft Skype for Business 2016</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Microsoft_PowerPoint_2016">
+            <TITLE>Microsoft PowerPoint 2016 STIG</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Microsoft_Project_2016">
+            <TITLE>Microsoft Project 2016 STIG</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Microsoft_Publisher_2016">
+            <TITLE>Microsoft Publisher 2016 STIG</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Microsoft_Visio_2016">
+            <TITLE>Microsoft Visio 2016 STIG</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Microsoft_Word_2016">
+            <TITLE>Microsoft Word 2016 STIG</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="MS_Office_365_ProPlus_STIG">
+            <TITLE>Microsoft Office 365 ProPlus Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <!-- Database -->
+        <STIG benchmarkID="Database_Generic_SRG">
+            <TITLE>Database Security Requirements Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Oracle_Database_11g_Instance_STIG">
+            <TITLE>Oracle Database 11g Instance STIG</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Oracle_Database_11g_Installation_STIG">
+            <TITLE>Oracle Database 11g Installation STIG</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Oracle_Database_11.2g_STIG">
+            <TITLE>Oracle Database 11.2g Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Oracle_Database_12c_STIG">
+            <TITLE>Oracle Database 12c Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Oracle_Database_19c_STIG">
+            <TITLE>Oracle Database 19c Database Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Oracle_MySQL_8.0_STIG">
+            <TITLE>Oracle MySQL 8.0 Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="MS_Azure_SQL_Managed_Instance_STIG">
+            <TITLE>Microsoft Azure SQL Managed Instance Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Microsoft_SQL_Server_2012_Database__Security_Technical_Implementation_Guide_NewBenchmark">
+            <TITLE>Microsoft SQL Server 2012 Database Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Microsoft_SQL_Server_2012_Database_Instance_Security_Technical_Implementation_Guide">
+            <TITLE>Microsoft SQL Server 2012 Database Instance Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="MS_SQL_Server_2014_Database_STIG">
+            <TITLE>MS SQL Server 2014 Database Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="MS_SQL_Server_2014_Instance_STIG">
+            <TITLE>MS SQL Server 2014 Instance Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="MS_SQL_Server_2016_Database_STIG">
+            <TITLE>MS SQL Server 2016 Database Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="MS_SQL_Server_2016_Instance_STIG">
+            <TITLE>MS SQL Server 2016 Instance Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="MS_SQL_Server_2022_Database_STIG">
+            <TITLE>MS SQL Server 2022 Database Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="MS_SQL_Server_2022_Instance_STIG">
+            <TITLE>MS SQL Server 2022 Instance Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="EPAS_STIG">
+            <TITLE>EnterpriseDB Postgres Advanced Server - EPAS Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="EDB_Postgres_Advanced_Server_STIG">
+            <TITLE>EDB Postgres Advanced Server v9.6 Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="EDB_Postgres_Advanced_Server_v11_on_Windows_STIG">
+            <TITLE>EDB Postgres Advanced Server v11 on Windows Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="PostgreSQL_9-x_STIG">
+            <TITLE>PostgreSQL 9.x Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="CA_IDMS_STIG">
+            <TITLE>CA IDMS Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="CD_Postgres_16_STIG">
+            <TITLE>Crunchy Data Postgres 16 Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Crunchy_Data_PostgreSQL_STIG">
+            <TITLE>Crunchy Data PostgreSQL Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="IBM_DB2_V10-5_LUW_STIG">
+            <TITLE>IBM DB2 V10.5 LUW Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="MongoDB_3-x_STIG">
+            <TITLE>MongoDB Enterprise Advanced 3.x Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="MongoDB_Enterprise_Advanced_4-x_STIG">
+            <TITLE>MongoDB Enterprise Advanced 4.x Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="MongoDB_Enterprise_Advanced_7-x_STIG">
+            <TITLE>MongoDB Enterprise Advanced 7.x Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="MongoDB_Enterprise_Advanced_8-x_STIG">
+            <TITLE>MongoDB Enterprise Advanced 8.x Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="MarkLogic_Server_v9_STIG">
+            <TITLE>MarkLogic Server v9 Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="MariaDB_Enterprise_10-x_STIG">
+            <TITLE>MariaDB Enterprise 10.x Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Redis_Enterprise_6-x_STIG">
+            <TITLE>Redis Enterprise 6.x Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <!-- Antivirus -->
+        <STIG benchmarkID="McAfee_VirusScan88_Local_Client">
+            <TITLE>McAfee VirusScan 8.8 Local Client STIG</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="McAfee_VirusScan88_Managed_Client">
+            <TITLE>McAfee VirusScan 8.8 Managed Client STIG</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Windows_Defender_Endpoint">
+            <TITLE>MS Windows Defender Endpoint Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Windows_Defender_Antivirus">
+            <TITLE>MS Windows Defender Antivirus Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <!-- E-mail -->
+        <STIG benchmarkID="Exchange_2010_Client_Access_STIG">
+            <TITLE>Exchange 2010 Client Access Server STIG</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Exchange_2010_Edge_Transport_Server_STIG">
+            <TITLE>Exchange 2010 Edge Transport Server STIG</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Exchange_2010_Hub_Transport_Server_STIG">
+            <TITLE>Exchange 2010 Hub Transport Server STIG</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Exchange_2010_Mailbox_Server_STIG">
+            <TITLE>Exchange 2010 Mailbox Server STIG</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="MS_Exchange_2013_CAS_STIG">
+            <TITLE>MS Exchange 2013 Client Access Server Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="MS_Exchange_2013_Edge_STIG">
+            <TITLE>MS Exchange 2013 Edge Transport Server Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="MS_Exchange_2013_Mailbox_STIG">
+            <TITLE>MS Exchange 2013 Mailbox Server Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="MS_Exchange_2016_Mailbox_Server_STIG">
+            <TITLE>Microsoft Exchange 2016 Mailbox Server Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="MS_Exchange_2016_Edge_Transport_Server_STIG">
+            <TITLE>Microsoft Exchange 2016 Edge Transport Server Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="MS_Exchange_2019_Mailbox_Server_STIG">
+            <TITLE>Microsoft Exchange 2019 Mailbox Server Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="MS_Exchange_2019_Edge_Server_STIG">
+            <TITLE>Microsoft Exchange 2019 Edge Server Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="McAfee_VSEL_1-9_2-0_Managed_Client_STIG">
+            <TITLE>McAfee VSEL 1.9/2.0 Managed Client Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="McAfee_VSEL_1-9_2-0_Local_Client_STIG">
+            <TITLE>McAfee VSEL 1.9/2.0 Local Client Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <!-- Container Management System -->
+        <STIG benchmarkID="Docker_Enterprise_2-x_Linux-UNIX_STIG">
+            <TITLE>Docker Enterprise 2.x Linux/UNIX Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Kubernetes_STIG">
+            <TITLE>Kubernetes Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Mirantis_Kubernetes_Engine_STIG">
+            <TITLE>Mirantis Kubernetes Engine Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Rancher_MCM_STIG">
+            <TITLE>Rancher Government Solutions Multi-Cluster Manager Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Rancher_RKE2_STIG">
+            <TITLE>Rancher Government Solutions RKE2 Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="RH_OpenShift_Container_Platform_4-12_STIG">
+            <TITLE>Red Hat OpenShift Container Platform 4.12 Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <!-- Network -->
+        <!-- Network Capabilities -->
+        <STIG benchmarkID="SAN">
+            <TITLE>Storage Area Network STIG</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="WLAN_Access_Point_-_Enclave-NIPRNet_Connected_Role">
+            <TITLE>WLAN Access Point (Enclave-NIPRNet Connected) Security Technical Implementation Guide (STIG)</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="WLAN_Access_Point_-_Internet_Gateway_Only_Connection_Role">
+            <TITLE>WLAN Access Point (Internet Gateway Only Connection) Security Technical Implementation Guide (STIG)</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="KVM">
+            <TITLE>Keyboard Video and Mouse Switch STIG</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="MULTI-FUNCTION_DEVICE">
+            <TITLE>Multifunction Device and Network Printers STIG</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="WLAN_Bridge">
+            <TITLE>WLAN Bridge Security Technical Implementation Guide (STIG)</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="WLAN_Controller">
+            <TITLE>WLAN Controller Security Technical Implementation Guide (STIG)</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Network_-_IPSec_VPN">
+            <TITLE>IPSec VPN Gateway Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="VVOIP_Technical">
+            <TITLE>Voice/Video over Internet Protocol (VVoIP) STIG</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="SRC_-_Remote_Access_Server">
+            <TITLE>Remote Access Server STIG</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="SRC_-_Remote_Access_VPN">
+            <TITLE>Remote Access VPN STIG</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <!-- Network Elements -->
+        <!--STIG benchmarkID="Aviat_Networks_WTM_L2_STIG">
+            <TITLE>Aviat Networks WTM L2 Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Aviat_Networks_WTM_NDM_STIG">
+            <TITLE>Aviat Networks WTM NDM Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG-->
+        <STIG benchmarkID="Broadcom_CAS_STIG">
+            <TITLE>Broadcom CAS Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Cisco_ACI_L2S_STIG">
+            <TITLE>Cisco ACI Layer 2 Switch Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Cisco_ACI_NDM_STIG">
+            <TITLE>Cisco ACI NDM Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Cisco_ACI_RTR_STIG">
+            <TITLE>Cisco ACI RTR Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Cisco_ASA_FW_STIG">
+            <TITLE>Cisco ASA Firewall Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Cisco_ASA_IPS_STIG">
+            <TITLE>Cisco ASA IPS Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Cisco_ASA_NDM_STIG">
+            <TITLE>Cisco ASA NDM Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Cisco_ASA_VPN_STIG">
+            <TITLE>Cisco ASA VPN Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Cisco_IOS_XE_Release_3_NDM_STIG">
+            <TITLE>Cisco IOS XE Release 3 NDM Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Cisco_IOS_XE_Release_3_RTR_STIG">
+            <TITLE>Cisco IOS XE Release 3 RTR Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Cisco_IOS-XE_Router_NDM_STIG">
+            <TITLE>Cisco IOS XE Router NDM Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Cisco_IOS-XE_Router_RTR_STIG">
+            <TITLE>Cisco IOS XE Router RTR Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Cisco_IOS-XR_Router_NDM_STIG">
+            <TITLE>Cisco IOS XR Router NDM Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Cisco_IOS-XR_Router_RTR_STIG">
+            <TITLE>Cisco IOS XR Router RTR Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Cisco_IOS_Router_NDM_STIG">
+            <TITLE>Cisco IOS Router NDM Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Cisco_IOS_Router_RTR_STIG">
+            <TITLE>Cisco IOS Router RTR Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Cisco_ISE_NAC_STIG">
+            <TITLE>Cisco ISE NAC Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Cisco_ISE_NDM_STIG">
+            <TITLE>Cisco ISE NDM Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Cisco_SNA_STIG">
+            <TITLE>Cisco Secure Network Analytics - SNA Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Dell_OS10_Switch_L2S_STIG">
+            <TITLE>Dell OS10 Switch Layer 2 Switch Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Dell_OS10_Switch_NDM_STIG">
+            <TITLE>Dell OS10 Switch NDM Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Dell_OS10_Switch_Router_STIG">
+            <TITLE>Dell OS10 Switch Router Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="HPE_Alletra_Storage_ArcusOS_NDM_STIG">
+            <TITLE>HPE Alletra Storage ArcusOS NDM Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="HPE_Alletra_Storage_ArcusOS_WS_STIG">
+            <TITLE>HPE Alletra Storage ArcusOS WS Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="HPE_Nimble_Storage_Array_STIG">
+            <TITLE>HPE Nimble Storage Array Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="HPE_Aruba_Networking_AOS_STIG">
+            <TITLE>HPE Aruba Networking AOS Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Ivanti_PS_AAA_STIG">
+            <TITLE>Ivanti Policy Secure AAA Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Ivanti_PS_NAC_STIG">
+            <TITLE>Ivanti Policy Secure NAC Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Ivanti_PS_NDM_STIG">
+            <TITLE>Ivanti Policy Secure NDM Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Juniper_Router_RTR_STIG">
+            <TITLE>Juniper Router RTR Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Juniper_Router_NDM_STIG">
+            <TITLE>Juniper Router NDM Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Palo_Alto_Networks_ALG_STIG">
+            <TITLE>Palo Alto Networks ALG Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Palo_Alto_Networks_NDM_STIG">
+            <TITLE>Palo Alto Networks NDM Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Palo_Alto_Networks_IDPS_STIG">
+            <TITLE>Palo Alto Networks IDPS Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Arista_DCS-7000_Series_L2S_STIG">
+            <TITLE>Arista MLS DCS-7000 Series L2S Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Arista_DCS-7000_Series_RTR_STIG">
+            <TITLE>Arista MLS DCS-7000 Series RTR Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Arista_DCS-7000_Series_NDM_STIG">
+            <TITLE>Arista MLS DCS-7000 Series NDM Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="F5_BIG-IP_TMOS_ALG_STIG">
+            <TITLE>F5 BIG-IP TMOS ALG Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="F5_BIG-IP_TMOS_DNS_STIG">
+            <TITLE>F5 BIG-IP TMOS DNS Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="F5_BIG-IP_TMOS_FW_STIG">
+            <TITLE>F5 BIG-IP TMOS Firewall Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="F5_BIG-IP_TMOS_NDM_STIG">
+            <TITLE>F5 BIG-IP TMOS NDM Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="F5_BIG-IP_TMOS_VPN_STIG">
+            <TITLE>F5 BIG-IP Device Management 11.x Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="F5_BIG-IP_Access_Policy_Manager_11.x_STIG">
+            <TITLE>F5 BIG-IP Access Policy Manager 11.x Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="F5_BIG-IP_Advanced_Firewall_Manager_11.x_STIG">
+            <TITLE>F5 BIG-IP Advanced Firewall Manager 11.x Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="F5_BIG-IP_Application_Security_Manager_11.x_STIG">
+            <TITLE>F5 BIG-IP Application Security Manager 11.x Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="F5_BIG-IP_Local_Traffic_Manager_11.x_STIG">
+            <TITLE>F5 BIG-IP Local Traffic Manager 11.x Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="F5_BIG-IP_Device_Management_11.x_STIG">
+            <TITLE>F5 BIG-IP Device Management 11.x Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Juniper_SRX_SG_ALG_STIG">
+            <TITLE>Juniper SRX SG ALG Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Juniper_SRX_SG_IDPS_STIG">
+            <TITLE>Juniper SRX SG IDPS Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Juniper_SRX_SG_NDM_STIG">
+            <TITLE>Juniper SRX SG NDM Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Juniper_SRX_SG_VPN_STIG">
+            <TITLE>Juniper SRX SG VPN Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Juniper_EX_L2S_STIG">
+            <TITLE>Juniper EX Series Switches Layer 2 Switch Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Juniper_EX_NDM_STIG">
+            <TITLE>Juniper EX Series Switches Network Device Management Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Juniper_EX_RTR_STIG">
+            <TITLE>Juniper EX Series Switches Router Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Nokia_SR_OS_25-x_L2S_STIG">
+            <TITLE>Nokia SR OS 25.x L2S Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Nokia_SR_OS_25-x_NDM_STIG">
+            <TITLE>Nokia SR OS 25.x NDM Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Nokia_SR_OS_25-x_RTR_STIG">
+            <TITLE>Nokia SR OS 25.x RTR Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="RUCKUS_ICX_L2S_STIG">
+            <TITLE>RUCKUS ICX Layer 2 Switch Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="RUCKUS_ICX_NDM_STIG">
+            <TITLE>RUCKUS ICX Network Device Management Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="RUCKUS_ICX_RTR_STIG">
+            <TITLE>RUCKUS ICX Router Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="RB_NetIM_NDM_STIG">
+            <TITLE>Riverbed NetIM NDM Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="RB_NetIM_OS_STIG">
+            <TITLE>Riverbed NetIM OS Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="RB_NetProfiler_STIG">
+            <TITLE>Riverbed NetProfiler Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="SYM_Edge_SWG_ALG_STIG">
+            <TITLE>Symantec Edge SWG ALG Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="SYM_Edge_SWG_NDM_STIG">
+            <TITLE>Symantec Edge SWG NDM Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Symantec_ProxySG_ALG_STIG">
+            <TITLE>Symantec ProxySG ALG Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Symantec_ProxySG_NDM_STIG">
+            <TITLE>Symantec ProxySG NDM Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="VMW_NSX-T_Manager_NDM_STIG">
+            <TITLE>VMware NSX-T Manager NDM Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="VMware_NSX-T_SDN_Controller_STIG">
+            <TITLE>VMware NSX-T SDN Controller Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="VMware_NSX-T_Distributed_FW_STIG">
+            <TITLE>VMware NSX-T Distributed Firewall Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="VMW_NSX-T_T-0_RTR_STIG">
+            <TITLE>VMware NSX-T Tier-0 Gateway RTR Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="VMW_NSX-T_T-0_Gateway_FW_STIG">
+            <TITLE>VMware NSX-T Tier-0 Gateway Firewall Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="VMW_NSX-T_T1_Gateway_RTR_STIG">
+            <TITLE>VMware NSX-T Tier 1 Gateway RTR Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="VMW_NSX-T_T1_Gateway_FW_STIG">
+            <TITLE>VMware NSX-T Tier 1 Gateway Firewall Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="VMW_NSX_4-x_Distributed_FW_STIG">
+            <TITLE>VMware NSX 4.x Distributed Firewall Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="VMW_NSX_4-x_Manager_NDM_STIG">
+            <TITLE>VMware NSX 4.x Manager NDM Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="VMW_NSX_4-x_Tier0_GW_FW_STIG">
+            <TITLE>VMware NSX 4.x Tier-0 Gateway Firewall Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="VMW_NSX_4-x_Tier1_GW_FW_STIG">
+            <TITLE>VMware NSX 4.x Tier-1 Gateway Firewall Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="VMW_NSX_4-x_Tier0_GW_RTR_STIG">
+            <TITLE>VMware NSX 4.x Tier-0 Gateway Router Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="VMW_NSX_4-x_Tier1_GW_RTR_STIG">
+            <TITLE>VMware NSX 4.x Tier-1 Gateway Router Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="A10_Networks_ADC_NDM_STIG">
+            <TITLE>A10 Networks ADC NDM Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="A10_Networks_ADC_ALG_STIG">
+            <TITLE>A10 Networks ADC ALG Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Riverbed_Steelhead_CX_v8_ALG_STIG">
+            <TITLE>Riverbed SteelHead CX v8 ALG Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Riverbed_SteelHead_CX_V8_NDM_STIG">
+            <TITLE>Riverbed SteelHead CX v8 NDM Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="DB_Networks_DBN_6300_NDM_STIG">
+            <TITLE>DBN-6300 NDM Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="DB_Networks_DBN_6300_IDPS_STIG">
+            <TITLE>DBN-6300 IDPS Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="IBM_DataPower_NDM_STIG">
+            <TITLE>IBM DataPower Network Device Management Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="IBM_DataPower_ALG_STIG">
+            <TITLE>IBM DataPower ALG Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="ForeScout_CounterACT_NDM_STIG">
+            <TITLE>ForeScout CounterACT NDM Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="ForeScout_CounterACT_ALG_STIG">
+            <TITLE>ForeScout CounterACT ALG Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="FS_NAC_STIG">
+            <TITLE>Forescout Network Access Control Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Forescout_NDM_STIG">
+            <TITLE>Forescout Network Device Management Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="VMware_NSX_Manager_STIG">
+            <TITLE>VMware NSX Manager Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="VMware_NSX_Distributed_Logical_Router_STIG">
+            <TITLE>VMware NSX Distributed Logical Router Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="VMware_NSX_Distributed_Firewall_STIG">
+            <TITLE>VMware NSX Distributed Firewall Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="CA_API_Gateway_ALG_STIG">
+            <TITLE>CA API Gateway ALG Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="CA_API_Gateway_NDM_STIG">
+            <TITLE>CA API Gateway NDM Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Akamai_KSD_Service_IL2_NDM_STIG">
+            <TITLE>Akamai KSD Service Impact Level 2 NDM Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Akamai_KSD_Service_IL2_ALG_STIG">
+            <TITLE>Akamai KSD Service Impact Level 2 ALG Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="HP_FlexFabric_Switch_L2S_STIG">
+            <TITLE>HP FlexFabric Switch L2S Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="HP_FlexFabric_Switch_NDM_STIG">
+            <TITLE>HP FlexFabric Switch NDM Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="HP_FlexFabric_Switch_RTR_STIG">
+            <TITLE>HP FlexFabric Switch RTR Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Ivanti_Connect_Secure_NDM_STIG">
+            <TITLE>Ivanti Connect Secure NDM Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Ivanti_Connect_Secure_VPN_STIG">
+            <TITLE>Ivanti Connect Secure VPN Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Ivanti_MI_Sentry_9-x_NDM_STIG">
+            <TITLE>Ivanti MobileIron Sentry 9.x NDM Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Ivanti_MI_Sentry_9-x_ALG_STIG">
+            <TITLE>Ivanti MobileIron Sentry 9.x ALG Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Cisco_IOS_Switch_L2S_STIG">
+            <TITLE>Cisco IOS Switch L2S Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Cisco_IOS_Switch_NDM_STIG">
+            <TITLE>Cisco IOS Switch NDM Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Cisco_IOS_Switch_RTR_STIG">
+            <TITLE>Cisco IOS Switch RTR Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Cisco_IOS_XE_Switch_L2S_STIG">
+            <TITLE>Cisco IOS XE Switch L2S Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Cisco_IOS_XE_Switch_NDM_STIG">
+            <TITLE>Cisco IOS XE Switch NDM Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Cisco_IOS_XE_Switch_RTR_STIG">
+            <TITLE>Cisco IOS-XE Switch RTR Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Cisco_NX-OS_Switch_L2S_STIG">
+            <TITLE>Cisco NX-OS Switch L2S Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Cisco_NX-OS_Switch_NDM_STIG">
+            <TITLE>Cisco NX-OS Switch NDM Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Cisco_NX-OS_Switch_RTR_STIG">
+            <TITLE>Cisco NX-OS Switch RTR Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="SEL-2740S_L2S_STIG">
+            <TITLE>SEL-2740S L2S Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="SEL-2740S_NDM_STIG">
+            <TITLE>SEL-2740S NDM Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="TM_TippingPoint_NDM_STIG">
+            <TITLE>Trend Micro TippingPoint NDM Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="TM_TippingPoint_IDPS_STIG">
+            <TITLE>Trend Micro TippingPoint IDPS Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="NetApp_ONTAP_DSC_9-x_STIG">
+            <TITLE>NetApp ONTAP DSC 9.x Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="FN_FortiGate_Firewall_STIG">
+            <TITLE>Fortinet FortiGate Firewall Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="FN_FortiGate_Firewall_NDM_STIG">
+            <TITLE>Fortinet FortiGate Firewall NDM Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <!-- Enclave -->
+        <STIG benchmarkID="Enclave_-_Zone_A">
+            <TITLE>Test and Development Zone A Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Enclave_-_Zone_B">
+            <TITLE>Test and Development Zone B Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Enclave_-_Zone_C">
+            <TITLE>Test and Development Zone C Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Enclave_-_Zone_D">
+            <TITLE>Test and Development Zone D Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="NIPRNet_DoD_DMZ">
+            <TITLE>NIPRNet DoD DMZ Policy STIG</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="REL_Embedded_LAN_STIG">
+            <TITLE>REL Embedded LAN Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="REL_In-Country_LAN_STIG">
+            <TITLE>REL In-Country LAN Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Joint_Regional_Security_Stack_STIG">
+            <TITLE>Joint Regional Security Stack Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <!-- Mainframe -->
+        <STIG benchmarkID="SuSe_zLinux">
+            <TITLE>SUSE Linux Enterprise Server v11 for System z</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="IBM_HMC_STIG">
+            <TITLE>IBM Hardware Management Console (HMC) STIG</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="IBM_Hardware_Management_Console_Policies">
+            <TITLE>IBM Hardware Management Console (HMC) STIG Policies</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="zOS_RACF_STIG">
+            <TITLE>z/OS RACF STIG</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="zOS_ACF2_STIG">
+            <TITLE>z/OS ACF2 STIG</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="zOS_TSS_STIG">
+            <TITLE>z/OS TSS STIG</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="zOS_Catalog_Solutions_for_ACF2_STIG">
+            <TITLE>z/OS Catalog Solutions for ACF2 STIG</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="zOS_Catalog_Solutions_for_RACF_STIG">
+            <TITLE>z/OS Catalog Solutions for RACF STIG</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="zOS_Catalog_Solutions_for_TSS_STIG">
+            <TITLE>z/OS Catalog Solutions for TSS STIG</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="zOS_SRRAUDIT_for_ACF2_STIG">
+            <TITLE>z/OS SRRAUDIT for ACF2 STIG</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="zOS_SRRAUDIT_for_RACF_STIG">
+            <TITLE>z/OS SRRAUDIT for RACF STIG</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="zOS_SRRAUDIT_for_TSS_STIG">
+            <TITLE>z/OS SRRAUDIT for TSS STIG</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="zOS_ROSCOE_for_ACF2_STIG">
+            <TITLE>z/OS ROSCOE for ACF2 STIG</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="zOS_ROSCOE_for_RACF_STIG">
+            <TITLE>z/OS ROSCOE for RACF STIG</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="zOS_ROSCOE_for_TSS_STIG">
+            <TITLE>z/OS ROSCOE for TSS STIG</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="zOS_VSS_for_RACF_STIG">
+            <TITLE>z/OS VSS for RACF STIG</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="zOS_TDMF_for_ACF2_STIG">
+            <TITLE>z/OS TDMF for ACF2 STIG</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="zOS_TDMF_for_RACF_STIG">
+            <TITLE>z/OS TDMF for RACF STIG</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="zOS_TDMF_for_TSS_STIG">
+            <TITLE>z/OS TDMF for TSS STIG</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="zOS_CLSuperSession_for_ACF2_STIG">
+            <TITLE>z/OS CLSuperSession for ACF2 STIG</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="zOS_CLSuperSession_for_RACF_STIG">
+            <TITLE>z/OS CLSuperSession for RACF STIG</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="zOS_CLSuperSession_for_TSS_STIG">
+            <TITLE>z/OS CLSuperSession for TSS STIG</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="zOS_TADz_for_ACF2_STIG">
+            <TITLE>z/OS TADz for ACF2 STIG</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="zOS_TADz_for_RACF_STIG">
+            <TITLE>z/OS TADz for RACF STIG</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="zOS_TADz_for_TSS_STIG">
+            <TITLE>z/OS TADz for TSS STIG</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="zOS_NetView_for_TSS_STIG">
+            <TITLE>z/OS NetView for TSS STIG</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="zOS_NetView_for_ACF2_STIG">
+            <TITLE>z/OS NetView for ACF2 STIG</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="zOS_NetView_for_RACF_STIG">
+            <TITLE>z/OS NetView for RACF STIG</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="zOS_FDR_for_ACF2_STIG">
+            <TITLE>z/OS FDR for ACF2 STIG</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="zOS_FDR_for_RACF_STIG">
+            <TITLE>z/OS FDR for RACF STIG</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="zOS_FDR_for_TSS_STIG">
+            <TITLE>z/OS FDR for TSS STIG</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="zOS_HCD_for_ACF2_STIG">
+            <TITLE>z/OS HCD for ACF2 STIG</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="zOS_HCD_for_RACF_STIG">
+            <TITLE>z/OS HCD for RACF STIG</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="zOS_HCD_for_TSS_STIG">
+            <TITLE>z/OS HCD for TSS STIG</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="zOS_ICSF_for_ACF2_STIG">
+            <TITLE>z/OS ICSF for ACF2 STIG</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="zOS_ICSF_for_RACF_STIG">
+            <TITLE>z/OS ICSF for RACF STIG</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="zOS_ICSF_for_TSS_STIG">
+            <TITLE>z/OS ICSF for TSS STIG</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="zOS_BMC_CONTROL-D_for_ACF2_STIG">
+            <TITLE>z/OS BMC CONTROL-D for ACF2 STIG</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="zOS_BMC_CONTROL-D_for_RACF_STIG">
+            <TITLE>z/OS BMC CONTROL-D for RACF STIG</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="zOS_BMC_CONTROL-D_for_TSS_STIG">
+            <TITLE>z/OS BMC CONTROL-D for TSS STIG</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="zOS_BMC_CONTROL-M_for_TSS_STIG">
+            <TITLE>z/OS BMC CONTROL-M for TSS STIG</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="zOS_BMC_CONTROL-M_for_ACF2_STIG">
+            <TITLE>z/OS BMC CONTROL-M for ACF2 STIG</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="zOS_BMC_CONTROL-M_for_RACF_STIG">
+            <TITLE>z/OS BMC CONTROL-M for RACF STIG</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="zOS_BMC_CONTROL-M_Restart_for_ACF2_STIG">
+            <TITLE>z/OS BMC CONTROL-M Restart for ACF2 STIG</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="zOS_BMC_CONTROL-M_Restart_for_RACF_STIG">
+            <TITLE>z/OS BMC CONTROL-M Restart for RACF STIG</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="zOS_BMC_CONTROL-M_Restart_for_TSS_STIG">
+            <TITLE>z/OS BMC CONTROL-M Restart for TSS STIG</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="zOS_BMC_CONTROL-O_for_ACF2_STIG">
+            <TITLE>z/OS BMC CONTROL-O for ACF2 STIG</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="zOS_BMC_CONTROL-O_for_RACF_STIG">
+            <TITLE>z/OS BMC CONTROL-O for RACF STIG</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="zOS_BMC_CONTROL-O_for_TSS_STIG">
+            <TITLE>z/OS BMC CONTROL-O for TSS STIG</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="zOS_BMC_IOA_for_ACF2_STIG">
+            <TITLE>z/OS BMC IOA for ACF2 STIG</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="zOS_BMC_IOA_for_RACF_STIG">
+            <TITLE>z/OS BMC IOA for RACF STIG</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="zOS_BMC_IOA_for_TSS_STIG">
+            <TITLE>z/OS BMC IOA for TSS STIG</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="zOS_IBM_Health_Checker_for_ACF2">
+            <TITLE>z/OS IBM Health Checker for ACF2</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="zOS_IBM_Health_Checker_for_RACF">
+            <TITLE>z/OS IBM Health Checker for RACF</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="zOS_IBM_Health_Checker_for_TSS">
+            <TITLE>z/OS IBM Health Checker for TSS</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="zOS_CA_Auditor_for_ACF2_STIG">
+            <TITLE>z/OS CA Auditor for ACF2 STIG</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="zOS_CA_Auditor_for_RACF_STIG">
+            <TITLE>z/OS CA Auditor for RACF STIG</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="zOS_CA_Auditor_for_TSS_STIG">
+            <TITLE>z/OS CA Auditor for TSS STIG</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="zOS_CA_Common_Services_for_ACF2_STIG">
+            <TITLE>z/OS CA Common Services for ACF2 STIG</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="zOS_CA_Common_Services_for_RACF_STIG">
+            <TITLE>z/OS CA Common Services for RACF STIG</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="zOS_CA_Common_Services_for_TSS_STIG">
+            <TITLE>z/OS CA Common Services for TSS STIG</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="zOS_IBM_CICS_Transaction_Server_for_ACF2">
+            <TITLE>z/OS IBM CICS Transaction Server for ACF2</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="zOS_IBM_CICS_Transaction_Server_for_RACF">
+            <TITLE>z/OS IBM CICS Transaction Server for RACF</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="zOS_IBM_CICS_Transaction_Server_for_TSS">
+            <TITLE>z/OS IBM CICS Transaction Server for TSS</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="zOS_CSSMTP_for_ACF2_STIG">
+            <TITLE>z/OS CSSMTP for ACF2 STIG</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="zOS_CSSMTP_for_RACF_STIG">
+            <TITLE>z/OS CSSMTP for RACF STIG</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="zOS_CSSMTP_for_TSS_STIG">
+            <TITLE>z/OS CSSMTP for TSS STIG</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="zOS_CA_VTAPE_for_ACF2_STIG">
+            <TITLE>z/OS CA VTAPE for ACF2 STIG</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="zOS_CA_VTAPE_for_RACF_STIG">
+            <TITLE>z/OS CA VTAPE for RACF STIG</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="zOS_CA_VTAPE_for_TSS_STIG">
+            <TITLE>z/OS CA VTAPE for TSS STIG</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="zOS_BMC_MAINVIEW_for_zOS_for_ACF2_STIG">
+            <TITLE>z/OS BMC MAINVIEW for z/OS for ACF2 STIG</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="zOS_BMC_MAINVIEW_for_zOS_for_RACF_STIG">
+            <TITLE>z/OS BMC MAINVIEW for z/OS for RACF STIG</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="zOS_BMC_MAINVIEW_for_zOS_for_TSS_STIG">
+            <TITLE>z/OS BMC MAINVIEW for z/OS for TSS STIG</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="zOS_CA_1_Tape_Management_for_ACF2_STIG">
+            <TITLE>z/OS CA 1 Tape Management for ACF2 STIG</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="zOS_CA_1_Tape_Management_for_RACF_STIG">
+            <TITLE>z/OS CA 1 Tape Management for RACF STIG</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="zOS_CA_1_Tape_Management_for_TSS_STIG">
+            <TITLE>z/OS CA 1 Tape Management for TSS STIG</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="zOS_IBM_System_Display_and_Search_Facility_for_ACF2_STIG">
+            <TITLE>z/OS IBM System Display and Search Facility for ACF2 STIG</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="zOS_IBM_System_Display_and_Search_Facility_for_RACF_STIG">
+            <TITLE>z/OS IBM System Display and Search Facility for RACF STIG</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="zOS_IBM_System_Display_and_Search_Facility_for_TSS_STIG">
+            <TITLE>z/OS IBM System Display and Search Facility for TSS STIG</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="zOS_Quest_NC-Pass_for_ACF2_STIG">
+            <TITLE>z/OS Quest NC-Pass for ACF2 STIG</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="zOS_Quest_NC-Pass_for_RACF_STIG">
+            <TITLE>z/OS Quest NC-Pass for RACF STIG</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="zOS_Quest_NC-Pass_for_TSS_STIG">
+            <TITLE>z/OS Quest NC-Pass for TSS STIG</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="zOS_Compuware_Abend-AID_for_ACF2">
+            <TITLE>z/OS Compuware Abend-AID for ACF2</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="zOS_Compuware_Abend-AID_for_RACF">
+            <TITLE>z/OS Compuware Abend-AID for RACF</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="zOS_Compuware_Abend-AID_for_TSS">
+            <TITLE>z/OS Compuware Abend-AID for TSS</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="zOS_CA_MIM_for_ACF2_STIG">
+            <TITLE>z/OS CA MIM for ACF2 STIG</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="zOS_CA_MIM_for_RACF_STIG">
+            <TITLE>z/OS CA MIM for RACF STIG</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="zOS_CA_MIM_for_TSS_STIG">
+            <TITLE>z/OS CA MIM for TSS STIG</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="zOS_CA_MICS_for_ACF2_STIG">
+            <TITLE>z/OS CA MICS for ACF2 STIG</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="zOS_CA_MICS_for_RACF_STIG">
+            <TITLE>z/OS CA MICS for RACF STIG</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="zOS_CA_MICS_for_TSS_STIG">
+            <TITLE>z/OS CA MICS for TSS STIG</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Mainframe_Product_SRG">
+            <TITLE>Mainframe Product SRG</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="IBM_zSecure_Suite_STIG">
+            <TITLE>IBM zSecure Suite</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="IBM_zVM_CA_VMSecure_STIG">
+            <TITLE>IBM zVM CA VMSecure STIG</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="zOS_FEP_for_TSS">
+            <TITLE>zOS FEP for TSS</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="zOS_FEP_for_RACF_STIG">
+            <TITLE>zOS FEP for RACF STIG</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="zOS_FEP_for_ACF2_STIG">
+            <TITLE>zOS FEP for ACF2 STIG</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="zOS_Websphere_Application_Server_for_TSS_STIG">
+            <TITLE>zOS Websphere Application Server for TSS STIG</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="zOS_Websphere_Application_Server_for_RACF_STIG">
+            <TITLE>zOS Websphere Application Server for RACF STIG</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="zOS_Websphere_Application_Server_for_ACF2_STIG">
+            <TITLE>zOS Websphere Application Server for ACF2 STIG</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="zOS_WebsphereMQ_for_TSS_STIG">
+            <TITLE>zOS WebsphereMQ for TSS Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="zOS_WebsphereMQ_for_RACF_STIG">
+            <TITLE>zOS WebsphereMQ for RACF Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="zOS_WebsphereMQ_for_ACF2_STIG">
+            <TITLE>zOS WebsphereMQ for ACF2 Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <!-- Policy -->
+        <STIG benchmarkID="VVoIP_STIG_Policy">
+            <TITLE>Voice Video Services Policy STIG</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="VTC_Policy">
+            <TITLE>Video Services Policy STIG</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Network_Infrastructure_Policy_STIG">
+            <TITLE>Network Infrastructure Policy Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="DNS_Policy">
+            <TITLE>DNS Policy</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="MDM_Server_Policy__STIG">
+            <TITLE>MDM Server Policy Security Technical Implementation Guide (STIG)</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="CMD_Policy_STIG">
+            <TITLE>Commercial Mobile Device (CMD) Policy Security Technical Implementation Guide (STIG)</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Mobility_Policy_STIG">
+            <TITLE>Mobile Policy Security Technical Implementation Guide (STIG)</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Backbone_Transport_Services_Policy_STIG">
+            <TITLE>Backbone Transport Services Policy Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="CSfC_Campus_WLAN">
+            <TITLE>CSfC Campus WLAN Policy Security Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Traditional">
+            <TITLE>Traditional Security</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Application_Security_Development_STIG">
+            <TITLE>Application Security and Development Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="SDN_NV_STIG">
+            <TITLE>SDN Using NV Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="UEM_Agent_SRG">
+            <TITLE>Unified Endpoint Management Agent Security Requirements Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Omnissa_WS1_UEM_Agent_STIG">
+            <TITLE>Omnissa WS1 UEM Agent Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="UEM_Server_SRG">
+            <TITLE>Unified Endpoint Management Server Security Requirements Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Omnissa_WS1_UEM_Server_STIG">
+            <TITLE>Omnissa WS1 UEM Server Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="MS_Intune_MDM_Service_Desktop_Mobile_STIG">
+            <TITLE>Microsoft Intune Service Desktop Mobile Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="VMware_Workspace_ONE_UEM_STIG">
+            <TITLE>VMware Workspace ONE UEM Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <!-- Remote Computing -->
+        <STIG benchmarkID="SRC_-_Remote_Endpoint">
+            <TITLE>Remote Endpoint STIG</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="MS_Defender_Endpoint_STIG">
+            <TITLE>Microsoft Defender for Endpoint STIG</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <!-- Directory Services -->
+        <STIG benchmarkID="Active_Directory_Domain">
+            <TITLE>Active Directory Domain Security Technical Implementation Guide (STIG)</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Active_Directory_Forest">
+            <TITLE>Active Directory Forest Security Technical Implementation Guide (STIG)</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <!-- Network Element Roles -->
+        <STIG benchmarkID="NIPRNet_DoD_DMZ_Device_Requirements">
+            <TITLE>NIPRNet DoD DMZ Devices STIG</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <!-- JIE -->
+        <STIG benchmarkID="JIE_Core_Data_Center_STIG">
+            <TITLE>JIE Core Data Center Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="JIE_EOC_JMN_STIG">
+            <TITLE>Joint Information Environment (JIE) Enterprise Operations Center/JIE Management Network (EOC/JMN) Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="JIE_Installation_Campus_Area_Network_STIG">
+            <TITLE>JIE Installation Campus Area Network (ICAN) Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="JIE_IPN_STIG">
+            <TITLE>JIE Installation Processing Node Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="JIE_Wide_Area_Network_STIG">
+            <TITLE>JIE Wide Area Network Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="JIE_Enterprise_Remote_Access_STIG">
+            <TITLE>JIE Enterprise Remote Access Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <!-- Application Servers -->
+        <STIG benchmarkID="IBM_Aspera_Platform_4-2_STIG">
+            <TITLE>IBM Aspera Platform 4.2 Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Oracle_WebLogic_Server_12c_STIG">
+            <TITLE>Oracle WebLogic Server 12c Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="RH_Ansible_Automation_Controller_App_Server_STIG">
+            <TITLE>Red Hat Ansible Automation Controller App Server Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Adobe_ColdFusion_STIG">
+            <TITLE>Adobe ColdFusion Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Adobe_ColdFusion_11_STIG">
+            <TITLE>Adobe ColdFusion 11 Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="NTNX_Acropolis_AS_STIG">
+            <TITLE>Nutanix Acropolis Application Server Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Nutanix_AOS_5-20-x_Application_STIG">
+            <TITLE>Nutanix AOS 5.20.x Application Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="JBoss_EAP_6-3_STIG">
+            <TITLE>JBoss EAP 6.3 Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="IBM_WebSphere_Traditional_V9-x_STIG">
+            <TITLE>IBM WebSphere Traditional V9.x Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="IBM_WebSphere_Liberty_Server_STIG">
+            <TITLE>IBM WebSphere Liberty Server Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="MS_SCOM_STIG">
+            <TITLE>Microsoft SCOM Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="HYCU_for_Nutanix_STIG">
+            <TITLE>HYCU for Nutanix Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="HYCU_Protege_STIG">
+            <TITLE>HYCU Protege Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <!-- Central Log Servers -->
+        <STIG benchmarkID="Central_Log_Server_SRG">
+            <TITLE>Central Log Server Security Requirements Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Splunk_Enterprise_7.x_for_Windows_STIG">
+            <TITLE>Splunk Enterprise 7.x for Windows Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Splunk_Enterprise_8.x_for_Linux_STIG">
+            <TITLE>Splunk Enterprise 8.x for Linux Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <!-- Remote Desktop -->
+        <STIG benchmarkID="Citrix_XenDesktop_Delivery_Controller_STIG">
+            <TITLE>Citrix XenDesktop 7.x Delivery Controller Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Citrix_XenDesktop_License_Server_STIG">
+            <TITLE>Citrix XenDesktop 7.x License Server Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Citrix_XenDesktop_7-x_Receiver_STIG">
+            <TITLE>Citrix XenDesktop 7.x Receiver Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Citrix_XenDesktop_StoreFront_STIG">
+            <TITLE>Citrix XenDesktop v7.x StoreFront Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Citrix_XenDesktop_7-x_Windows_VDA_STIG">
+            <TITLE>Citrix XenDesktop 7.x Windows Virtual Delivery Agent Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Citrix_VAD_7-x_Delivery_Controller_STIG">
+            <TITLE>Citrix Virtual Apps and Desktop 7.x Delivery Controller Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Citrix_VAD_7-x_License_Server_STIG">
+            <TITLE>Citrix Virtual Apps and Desktop 7.x License Server Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Citrix_VAD_7-x_Linux_VDA_STIG">
+            <TITLE>Citrix Virtual Apps and Desktop 7.x Linux Virtual Delivery Agent Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Citrix_VAD_7-x_StoreFront_STIG">
+            <TITLE>Citrix Virtual Apps and Desktop 7.x StoreFront Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Citrix_VAD_7x_Windows_VDA_STIG">
+            <TITLE>Citrix Virtual Apps and Desktop 7.x Windows Virtual Delivery Agent Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Citrix_VAD_7-x_Workspace_App_STIG">
+            <TITLE>Citrix Virtual Apps and Desktop 7.x Workspace App Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <!-- Virtual Appliances -->
+        <STIG benchmarkID="McAfee_MOVE_Agentless_3.0_SVA_STIG">
+            <TITLE>McAfee MOVE Agentless 3.6.1 Security Virtual Appliance STIG</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="McAfee_MOVE_Agentless_3.0_VSEL_for_SVA_STIG">
+            <TITLE>McAfee MOVE Agentless 3.0 VSEL 1.9 for SVA STIG</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="McAfee_MOVE_AV_Agentless_4-5_STIG">
+            <TITLE>McAfee MOVE AV Agentless 4.5 Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="McAfee_MOVE_AV_Multi-Platform_4-5_STIG">
+            <TITLE>McAfee MOVE AV Multi-Platform 4.5 Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="IBM_MQ_Appliance_V9-0_AS_STIG">
+            <TITLE>IBM MQ Appliance V9.0 AS Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="IBM_MQ_Appliance_v9-0_NDM_STIG">
+            <TITLE>IBM MQ Appliance v9.0 NDM Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="VMW_vRealize_Operations_Manager_6-x_tcServer_STIG">
+            <TITLE>VMware vRealize Operations Manager 6.x tc Server Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="VMW_vRealize_Operations_Manager_6-x_SLES_STIG">
+            <TITLE>VMware vRealize Operations Manager 6.x SLES Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="VMW_vRealize_Operations_Manager_6-x_PostgreSQL_STIG">
+            <TITLE>VMW vRealize Operations Manager 6.x PostgreSQL Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="VMW_vRealize_Operations_Manager_6-x_Application_STIG">
+            <TITLE>VMware vRealize Operations Manager 6.x Application Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="vRealize_Ops_Mgr_Cassandra_STIG">
+            <TITLE>vRealize - Cassandra Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="VMW_vRealize_Automation_7-x_vIDM_STIG">
+            <TITLE>VMW vRealize Automation 7.x vIDM Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="VMW_vRealize_Automation_7-x_VAMI_STIG">
+            <TITLE>VMW vRealize Automation 7.x vAMI Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="VMW_vRealize_Automation_7-x_tcServer_STIG">
+            <TITLE>VMware vRealize Automation 7.x tc Server Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="VMW_vRealize_Automation_7-x_SLES_STIG">
+            <TITLE>VMware vRealize Automation 7.x SLES Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="VMW_vRealize_Automation_7-x_PostgreSQL_STIG">
+            <TITLE>VMW vRealize Automation 7.x PostgreSQL Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="VMW_vRealize_Automation_7-x_Lighttpd_STIG">
+            <TITLE>VMware vRealize Automation 7.x Lighttpd Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="VMW_vRealize_Automation_7-x_HA_Proxy_STIG">
+            <TITLE>VMW vRealize Automation 7.x HA Proxy Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="VMW_vRealize_Automation_7-x_Application_STIG">
+            <TITLE>VMware Automation 7.x Application Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <!-- Adobe Acrobat -->
+        <STIG benchmarkID="Adobe_Acrobat_Reader_DC_Continuous_Track_STIG">
+            <TITLE>Adobe Acrobat Reader DC Continuous Track Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Adobe_Acrobat_Reader_DC_Classic_Track_STIG">
+            <TITLE>Adobe Acrobat Reader DC Classic Track Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Adobe_Acrobat_Pro_DC_Continuous_STIG">
+            <TITLE>Adobe Acrobat Professional DC Continuous Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Adobe_Acrobat_Pro_DC_Classic_STIG">
+            <TITLE>Adobe Acrobat Professional DC Classic Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <!-- Java -->
+        <STIG benchmarkID="JRE_8_and_UNIX_STIG">
+            <TITLE>Java Runtime Environment (JRE) version 8 STIG for Unix</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="JRE_8_and_Windows_STIG">
+            <TITLE>Java Runtime Environment (JRE) version 8 STIG for Windows</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <!-- MDMs -->
+        <STIG benchmarkID="IBM_MaaS360_v2-3-x_MDM_STIG">
+            <TITLE>IBM MaaS360 v2.3.x MDM Security Technical Implementation Guide </TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="IBM_MaaS360_with_Watson_v10.x_MDM_STIG">
+            <TITLE>IBM MaaS360 with Watson v10.x MDM Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="MobileIron_Core_v9-x_MDM_STIG">
+            <TITLE>MobileIron Core v9.x MDM Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="MobileIron_Core_v10-x_MDM_STIG">
+            <TITLE>MobileIron Core v10.x MDM Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Ivanti_MI_Core_MDM_Server_STIG">
+            <TITLE>Ivanti MobileIron Core MDM Server Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="BlackBerry_BES_12-5-x_STIG">
+            <TITLE>BlackBerry BES 12.5.x MDM Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="BB_UEM_12-7_STIG">
+            <TITLE>BlackBerry UEM 12.7 Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="BB_UEM_12-8_STIG">
+            <TITLE>BlackBerry UEM 12.8 Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="BB_UEM_12-11_STIG">
+            <TITLE>BlackBerry UEM 12.11 Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="BB_UEM_MDM_STIG">
+            <TITLE>BlackBerry UEM Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="BB_CylancePROTECT_Mobile_for_UEM_STIG">
+            <TITLE>BlackBerry CylancePROTECT Mobile for UEM Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="BEMS_2-x_STIG">
+            <TITLE>BlackBerry Enterprise Mobility Server 2.x Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="BEMS_3-x_STIG">
+            <TITLE>BlackBerry Enterprise Mobility Server 3.x Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Samsung_SDS_EMM_v1-5-x_STIG">
+            <TITLE>Samsung SDS EMM v1.5.x Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Samsung_SDS_EMM_STIG">
+            <TITLE>Samsung SDS EMM Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="VMW_AW_v9-x_MDM_STIG">
+            <TITLE>VMware AirWatch v9.x MDM Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <!-- Mobile Enterprise Services -->
+        <STIG benchmarkID="ISEC_EMM_Suite_v6-x_STIG">
+            <TITLE>ISEC7 EMM Suite v6.x Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="ISEC7_Sphere">
+            <TITLE>ISEC7 Sphere Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="Jamf_Pro_v10-x_EMM_STIG">
+            <TITLE>Jamf Pro v10.x EMM Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <!-- OS Roles -->
+        <STIG benchmarkID="Windows_PAW_STIG">
+            <TITLE>Windows PAW Security Technical Implementation Guide</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <!-- NIAP Protection Profiles -->
+        <STIG benchmarkID="PP_APP_WEBBROWSER_EP_v2.0">
+            <TITLE>Extended Package for Web Browsers v2.0</TITLE>
+            <URL>https://www.niap-ccevs.org/protectionprofiles</URL>
+        </STIG>
+        <STIG benchmarkID="MOD_MDM_AGENT_V1.0">
+            <TITLE>PP-Module for MDM Agent Version 1.0</TITLE>
+            <URL>https://www.niap-ccevs.org/protectionprofiles</URL>
+        </STIG>
+        <STIG benchmarkID="PP_MD_V4.0">
+            <TITLE>Protection Profile for Mobile Device Fundamentals Version 4.0</TITLE>
+            <URL>https://www.niap-ccevs.org/protectionprofiles</URL>
+        </STIG>
+        <STIG benchmarkID="PP_MDM_V4.2">
+            <TITLE>Protection Profile for Mobile Device Management Version 4.2</TITLE>
+            <URL>https://www.niap-ccevs.org/protectionprofiles</URL>
+        </STIG>
+        <STIG benchmarkID="EP_SV_V1.0">
+            <TITLE>Extended Package for Server Virtualization Version 1.0</TITLE>
+            <URL>https://www.niap-ccevs.org/protectionprofiles</URL>
+        </STIG>
+        <STIG benchmarkID="PP_APP_V1.2">
+            <TITLE>Protection Profile for Application Software Version 1.2</TITLE>
+            <URL>https://www.niap-ccevs.org/protectionprofiles</URL>
+        </STIG>
+        <!-- DoD Protection Profile Annexes -->
+        <STIG benchmarkID="PP_APP_WEBBROWSER_EP_v2.0_DOD_ANNEX">
+            <TITLE>DoD ANNEX FOR APPLICATION SOFTWARE EXTENDED PACKAGE FOR WEB BROWSERS</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="MOD_MDM_AGENT_V1.0_DOD_ANNEX">
+            <TITLE>DoD ANNEX FOR PP - MODULE FOR MDM AGENTS V1.0</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="PP_MD_V4.0_DOD_ANNEX">
+            <TITLE>DoD ANNEX FOR MOBILE DEVICE FUNDAMENTALS (MDF) PROTECTION PROFILE (PP) V4.0</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="PP_MDM_V4.2_DOD_ANNEX">
+            <TITLE>DoD ANNEX FOR MOBILE DEVICE MANAGEMENT PROTECTION PROFILE V4.2</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="EP_SV_V1.0_DOD_ANNEX">
+            <TITLE>DoD ANNEX FOR PROTECTION PROFILE FOR SERVER VIRTUALIZATION (SV) V1.1</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+        <STIG benchmarkID="PP_APP_V1.2_DOD_ANNEX">
+            <TITLE>DoD ANNEX FOR PROTECTION PROFILE FOR APPLICATION SOFTWARE V1.1</TITLE>
+            <URL>https://public.cyber.mil/stigs/downloads</URL>
+        </STIG>
+    </StigEntries>
+</StigCatalog>

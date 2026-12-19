@@ -1,0 +1,1018 @@
+{
+  "active" : false,
+  "cklb_version" : "1.0",
+  "has_path" : true,
+  "id" : "bf0553e0-9bf3-4c3f-a59b-470228741847",
+  "mode" : 1,
+  "stigs" : [
+    {
+      "display_name" : "Red Hat Enterprise Linux 9 TRUNCATED",
+      "release_info" : "Release: 1 Benchmark Date: 22 Sep 2023",
+      "rules" : [
+        {
+          "ccis" : [
+            "CCI-000366"
+          ],
+          "check_content" : "Verify that the version or RHEL 9 is vendor supported with the following command:\n\n$ cat /etc/redhat-release \n\nRed Hat Enterprise Linux release 9.2 (Plow)\n\nIf the installed version of RHEL 9 is not supported, this is a finding.",
+          "check_content_ref" : {
+            "href" : "Red_Hat_Enterprise_Linux_9_STIG.xml",
+            "name" : "M"
+          },
+          "comments" : "café ✨",
+          "discussion" : "An operating system release is considered \"supported\" if the vendor continues to provide security patches for the product. With an unsupported release, it will not be possible to resolve security issues discovered in the system software.\n\nRed Hat offers the Extended Update Support (EUS) add-on to a Red Hat Enterprise Linux subscription, for a fee, for those customers who wish to standardize on a specific minor release for an extended period.",
+          "documentable" : "false",
+          "false_negatives" : "",
+          "false_positives" : "",
+          "finding_details" : "a\nb",
+          "fix_text" : "Upgrade to a supported version of RHEL 9.",
+          "group_id" : "V-257777",
+          "group_id_src" : "V-257777",
+          "group_title" : "SRG-OS-000480-GPOS-00227",
+          "group_tree" : [
+            {
+              "description" : "<GroupDescription></GroupDescription>",
+              "id" : "V-257777",
+              "title" : "SRG-OS-000480-GPOS-00227"
+            }
+          ],
+          "ia_controls" : "",
+          "legacy_ids" : [
+
+          ],
+          "mitigation_control" : "",
+          "mitigations" : "",
+          "overrides" : {
+
+          },
+          "potential_impacts" : "",
+          "responsibility" : "",
+          "rule_id" : "SV-257777r925318",
+          "rule_id_src" : "SV-257777r925318_rule",
+          "rule_title" : "RHEL 9 must be a vendor-supported release.",
+          "rule_version" : "RHEL-09-211010",
+          "severity" : "high",
+          "status" : "open",
+          "stig_uuid" : "0f02c517-f958-49b9-912f-314e88d1efa7",
+          "third_party_tools" : "",
+          "uuid" : "6bc8b19c-295e-4cfa-a94e-5b630e1ebb02",
+          "weight" : "10.0"
+        },
+        {
+          "ccis" : [
+            "CCI-000366"
+          ],
+          "check_content" : "Verify RHEL 9 security patches and updates are installed and up to date. Updates are required to be applied with a frequency determined by organizational policy.\n\nObtain the list of available package security updates from Red Hat. The URL for updates is https://access.redhat.com/errata-search/. It is important to note that updates provided by Red Hat may not be present on the system if the underlying packages are not installed.\n\nCheck that the available package security updates have been installed on the system with the following command:\n\n$ dnf history list | more\n\n    ID | Command line | Date and time | Action(s) | Altered    \n-------------------------------------------------------------------------------    \n   70 | install aide | 2023-03-05 10:58 | Install | 1    \n   69 | update -y | 2023-03-04 14:34 | Update | 18 EE    \n   68 | install vlc | 2023-02-21 17:12 | Install | 21   \n   67 | update -y | 2023-02-21 17:04 | Update | 7 EE \n\nTypical update frequency may be overridden by Information Assurance Vulnerability Alert (IAVA) notifications from CYBERCOM.\n\nIf the system is in noncompliance with the organizational patching policy, this is a finding.",
+          "check_content_ref" : {
+            "href" : "Red_Hat_Enterprise_Linux_9_STIG.xml",
+            "name" : "M"
+          },
+          "comments" : "",
+          "discussion" : "Installing software updates is a fundamental mitigation against the exploitation of publicly known vulnerabilities. If the most recent security patches and updates are not installed, unauthorized users may take advantage of weaknesses in the unpatched software. The lack of prompt attention to patching could result in a system compromise.",
+          "documentable" : "false",
+          "false_negatives" : "",
+          "false_positives" : "",
+          "finding_details" : "",
+          "fix_text" : "Install RHEL 9 security patches and updates at the organizationally defined frequency. If system updates are installed via a centralized repository that is configured on the system, all updates can be installed with the following command:\n\n$ sudo dnf update",
+          "group_id" : "V-257778",
+          "group_id_src" : "V-257778",
+          "group_title" : "SRG-OS-000480-GPOS-00227",
+          "group_tree" : [
+            {
+              "description" : "<GroupDescription></GroupDescription>",
+              "id" : "V-257778",
+              "title" : "SRG-OS-000480-GPOS-00227"
+            }
+          ],
+          "ia_controls" : "",
+          "legacy_ids" : [
+
+          ],
+          "mitigation_control" : "",
+          "mitigations" : "",
+          "overrides" : {
+
+          },
+          "potential_impacts" : "",
+          "responsibility" : "",
+          "rule_id" : "SV-257778r925321",
+          "rule_id_src" : "SV-257778r925321_rule",
+          "rule_title" : "RHEL 9 vendor packaged system security patches and updates must be installed and up to date.",
+          "rule_version" : "RHEL-09-211015",
+          "severity" : "medium",
+          "status" : "not_reviewed",
+          "stig_uuid" : "0f02c517-f958-49b9-912f-314e88d1efa7",
+          "third_party_tools" : "",
+          "uuid" : "f9a3e857-b777-4e74-a78c-7fdc6d6693d5",
+          "weight" : "10.0"
+        },
+        {
+          "ccis" : [
+            "CCI-000048",
+            "CCI-001384",
+            "CCI-001385",
+            "CCI-001386",
+            "CCI-001387",
+            "CCI-001388"
+          ],
+          "check_content" : "Verify RHEL 9 displays the Standard Mandatory DOD Notice and Consent Banner before granting access to the operating system via a command line user logon.\n\nCheck that a banner is displayed at the command line login screen with the following command:\n\n$ sudo cat /etc/issue\n\nIf the banner is set correctly it will return the following text:\n\n\"You are accessing a U.S. Government (USG) Information System (IS) that is provided for USG-authorized use only.\n\nBy using this IS (which includes any device attached to this IS), you consent to the following conditions:\n\n-The USG routinely intercepts and monitors communications on this IS for purposes including, but not limited to, penetration testing, COMSEC monitoring, network operations and defense, personnel misconduct (PM), law enforcement (LE), and counterintelligence (CI) investigations.\n\n-At any time, the USG may inspect and seize data stored on this IS.\n\n-Communications using, or data stored on, this IS are not private, are subject to routine monitoring, interception, and search, and may be disclosed or used for any USG-authorized purpose.\n\n-This IS includes security measures (e.g., authentication and access controls) to protect USG interests--not for your personal benefit or privacy.\n\n-Notwithstanding the above, using this IS does not constitute consent to PM, LE or CI investigative searching or monitoring of the content of privileged communications, or work product, related to personal representation or services by attorneys, psychotherapists, or clergy, and their assistants. Such communications and work product are private and confidential. See User Agreement for details.\"\n\nIf the banner text does not match the Standard Mandatory DOD Notice and Consent Banner exactly, or the line is commented out, this is a finding.",
+          "check_content_ref" : {
+            "href" : "Red_Hat_Enterprise_Linux_9_STIG.xml",
+            "name" : "M"
+          },
+          "comments" : "",
+          "discussion" : "Display of a standardized and approved use notification before granting access to the operating system ensures privacy and security notification verbiage used is consistent with applicable federal laws, Executive Orders, directives, policies, regulations, standards, and guidance.\n\nSystem use notifications are required only for access via login interfaces with human users and are not required when such human interfaces do not exist.\n\nSatisfies: SRG-OS-000023-GPOS-00006, SRG-OS-000228-GPOS-00088",
+          "documentable" : "false",
+          "false_negatives" : "",
+          "false_positives" : "",
+          "finding_details" : "",
+          "fix_text" : "Configure RHEL 9 to display the Standard Mandatory DOD Notice and Consent Banner before granting access to the system via command line logon.\n\nEdit the \"/etc/issue\" file to replace the default text with the Standard Mandatory DOD Notice and Consent Banner. The DOD-required text is:\n\n\"You are accessing a U.S. Government (USG) Information System (IS) that is provided for USG-authorized use only.\n\nBy using this IS (which includes any device attached to this IS), you consent to the following conditions:\n\n-The USG routinely intercepts and monitors communications on this IS for purposes including, but not limited to, penetration testing, COMSEC monitoring, network operations and defense, personnel misconduct (PM), law enforcement (LE), and counterintelligence (CI) investigations.\n\n-At any time, the USG may inspect and seize data stored on this IS.\n\n-Communications using, or data stored on, this IS are not private, are subject to routine monitoring, interception, and search, and may be disclosed or used for any USG-authorized purpose.\n\n-This IS includes security measures (e.g., authentication and access controls) to protect USG interests -- not for your personal benefit or privacy.\n\n-Notwithstanding the above, using this IS does not constitute consent to PM, LE or CI investigative searching or monitoring of the content of privileged communications, or work product, related to personal representation or services by attorneys, psychotherapists, or clergy, and their assistants. Such communications and work product are private and confidential. See User Agreement for details.\"",
+          "group_id" : "V-257779",
+          "group_id_src" : "V-257779",
+          "group_title" : "SRG-OS-000023-GPOS-00006",
+          "group_tree" : [
+            {
+              "description" : "<GroupDescription></GroupDescription>",
+              "id" : "V-257779",
+              "title" : "SRG-OS-000023-GPOS-00006"
+            }
+          ],
+          "ia_controls" : "",
+          "legacy_ids" : [
+
+          ],
+          "mitigation_control" : "",
+          "mitigations" : "",
+          "overrides" : {
+
+          },
+          "potential_impacts" : "",
+          "responsibility" : "",
+          "rule_id" : "SV-257779r925324",
+          "rule_id_src" : "SV-257779r925324_rule",
+          "rule_title" : "RHEL 9 must display the Standard Mandatory DOD Notice and Consent Banner before granting local or remote access to the system via a command line user logon.",
+          "rule_version" : "RHEL-09-211020",
+          "severity" : "medium",
+          "status" : "not_reviewed",
+          "stig_uuid" : "0f02c517-f958-49b9-912f-314e88d1efa7",
+          "third_party_tools" : "",
+          "uuid" : "1e01b6b6-873d-4409-9046-e7caa263e3ea",
+          "weight" : "10.0"
+        },
+        {
+          "ccis" : [
+            "CCI-001233"
+          ],
+          "check_content" : "Verify that RHEL 9 has implemented the Endpoint Security for Linux Threat Prevention tool.\n\nCheck that the following package has been installed:\n\n$ sudo rpm -qa | grep -i mcafeetp\n\nIf the \"mcafeetp\" package is not installed, this is a finding.\n\nVerify that the daemon is running:\n\n$ sudo ps -ef | grep -i mfetpd\n\nIf the daemon is not running, this is a finding.",
+          "check_content_ref" : {
+            "href" : "Red_Hat_Enterprise_Linux_9_STIG.xml",
+            "name" : "M"
+          },
+          "comments" : "",
+          "discussion" : "Without the use of automated mechanisms to scan for security flaws on a continuous and/or periodic basis, the operating system or other system components may remain vulnerable to the exploits presented by undetected software flaws.\n\nTo support this requirement, the operating system may have an integrated solution incorporating continuous scanning using ESS and periodic scanning using other tools, as specified in the requirement.",
+          "documentable" : "false",
+          "false_negatives" : "",
+          "false_positives" : "",
+          "finding_details" : "",
+          "fix_text" : "Install and enable the latest McAfee ENSLTP package.",
+          "group_id" : "V-257780",
+          "group_id_src" : "V-257780",
+          "group_title" : "SRG-OS-000191-GPOS-00080",
+          "group_tree" : [
+            {
+              "description" : "<GroupDescription></GroupDescription>",
+              "id" : "V-257780",
+              "title" : "SRG-OS-000191-GPOS-00080"
+            }
+          ],
+          "ia_controls" : "",
+          "legacy_ids" : [
+
+          ],
+          "mitigation_control" : "",
+          "mitigations" : "",
+          "overrides" : {
+
+          },
+          "potential_impacts" : "",
+          "responsibility" : "",
+          "rule_id" : "SV-257780r925327",
+          "rule_id_src" : "SV-257780r925327_rule",
+          "rule_title" : "RHEL 9 must implement the Endpoint Security for Linux Threat Prevention tool.",
+          "rule_version" : "RHEL-09-211025",
+          "severity" : "medium",
+          "status" : "not_reviewed",
+          "stig_uuid" : "0f02c517-f958-49b9-912f-314e88d1efa7",
+          "third_party_tools" : "",
+          "uuid" : "4e9ed2d8-65b1-4a22-8f8e-1c5b260aba06",
+          "weight" : "10.0"
+        },
+        {
+          "ccis" : [
+            "CCI-000366"
+          ],
+          "check_content" : "Verify that RHEL 9 is configured to boot to the command line:\n\n$ systemctl get-default\n\nmulti-user.target\n\nIf the system default target is not set to \"multi-user.target\" and the information system security officer (ISSO) lacks a documented requirement for a graphical user interface, this is a finding.",
+          "check_content_ref" : {
+            "href" : "Red_Hat_Enterprise_Linux_9_STIG.xml",
+            "name" : "M"
+          },
+          "comments" : "",
+          "discussion" : "Unnecessary service packages must not be installed to decrease the attack surface of the system. Graphical display managers have a long history of security vulnerabilities and must not be used, unless approved and documented.",
+          "documentable" : "false",
+          "false_negatives" : "",
+          "false_positives" : "",
+          "finding_details" : "",
+          "fix_text" : "Document the requirement for a graphical user interface with the ISSO or set the default target to multi-user with the following command:\n\n$ sudo systemctl set-default multi-user.target",
+          "group_id" : "V-257781",
+          "group_id_src" : "V-257781",
+          "group_title" : "SRG-OS-000480-GPOS-00227",
+          "group_tree" : [
+            {
+              "description" : "<GroupDescription></GroupDescription>",
+              "id" : "V-257781",
+              "title" : "SRG-OS-000480-GPOS-00227"
+            }
+          ],
+          "ia_controls" : "",
+          "legacy_ids" : [
+
+          ],
+          "mitigation_control" : "",
+          "mitigations" : "",
+          "overrides" : {
+
+          },
+          "potential_impacts" : "",
+          "responsibility" : "",
+          "rule_id" : "SV-257781r925330",
+          "rule_id_src" : "SV-257781r925330_rule",
+          "rule_title" : "The graphical display manager must not be the default target on RHEL 9 unless approved.",
+          "rule_version" : "RHEL-09-211030",
+          "severity" : "medium",
+          "status" : "not_reviewed",
+          "stig_uuid" : "0f02c517-f958-49b9-912f-314e88d1efa7",
+          "third_party_tools" : "",
+          "uuid" : "c237d67d-b09c-4eeb-99bf-06761f9282df",
+          "weight" : "10.0"
+        },
+        {
+          "ccis" : [
+            "CCI-000366"
+          ],
+          "check_content" : "Verify that RHEL 9 has enabled the hardware random number generator entropy gatherer service with the following command:\n\n$ systemctl is-active rngd\n\nactive\n\nIf the \"rngd\" service is not active, this is a finding.",
+          "check_content_ref" : {
+            "href" : "Red_Hat_Enterprise_Linux_9_STIG.xml",
+            "name" : "M"
+          },
+          "comments" : "",
+          "discussion" : "The most important characteristic of a random number generator is its randomness, namely its ability to deliver random numbers that are impossible to predict. Entropy in computer security is associated with the unpredictability of a source of randomness. The random source with high entropy tends to achieve a uniform distribution of random values. Random number generators are one of the most important building blocks of cryptosystems.  \n\nThe rngd service feeds random data from hardware device to kernel random device. Quality (nonpredictable) random number generation is important for several security functions (i.e., ciphers).",
+          "documentable" : "false",
+          "false_negatives" : "",
+          "false_positives" : "",
+          "finding_details" : "",
+          "fix_text" : "Install the rng-tools package with the following command:\n\n$ sudo dnf install rng-tools\n\nThen enable the rngd service run the following command:\n\n$ sudo systemctl enable --now rngd",
+          "group_id" : "V-257782",
+          "group_id_src" : "V-257782",
+          "group_title" : "SRG-OS-000480-GPOS-00227",
+          "group_tree" : [
+            {
+              "description" : "<GroupDescription></GroupDescription>",
+              "id" : "V-257782",
+              "title" : "SRG-OS-000480-GPOS-00227"
+            }
+          ],
+          "ia_controls" : "",
+          "legacy_ids" : [
+
+          ],
+          "mitigation_control" : "",
+          "mitigations" : "",
+          "overrides" : {
+
+          },
+          "potential_impacts" : "",
+          "responsibility" : "",
+          "rule_id" : "SV-257782r925333",
+          "rule_id_src" : "SV-257782r925333_rule",
+          "rule_title" : "RHEL 9 must enable the hardware random number generator entropy gatherer service.",
+          "rule_version" : "RHEL-09-211035",
+          "severity" : "low",
+          "status" : "not_reviewed",
+          "stig_uuid" : "0f02c517-f958-49b9-912f-314e88d1efa7",
+          "third_party_tools" : "",
+          "uuid" : "d5f4c16c-893f-4d39-892b-76e9c80b09d5",
+          "weight" : "10.0"
+        },
+        {
+          "ccis" : [
+            "CCI-001665"
+          ],
+          "check_content" : "Verify that \"systemd-journald\" is active with the following command:\n\n$ systemctl is-active systemd-journald\n\nactive\n\nIf the systemd-journald service is not active, this is a finding.",
+          "check_content_ref" : {
+            "href" : "Red_Hat_Enterprise_Linux_9_STIG.xml",
+            "name" : "M"
+          },
+          "comments" : "",
+          "discussion" : "In the event of a system failure, RHEL 9 must preserve any information necessary to determine cause of failure and any information necessary to return to operations with least disruption to system processes.",
+          "documentable" : "false",
+          "false_negatives" : "",
+          "false_positives" : "",
+          "finding_details" : "",
+          "fix_text" : "To enable the systemd-journald service, run the following command:\n\n$ sudo systemctl enable --now systemd-journald",
+          "group_id" : "V-257783",
+          "group_id_src" : "V-257783",
+          "group_title" : "SRG-OS-000269-GPOS-00103",
+          "group_tree" : [
+            {
+              "description" : "<GroupDescription></GroupDescription>",
+              "id" : "V-257783",
+              "title" : "SRG-OS-000269-GPOS-00103"
+            }
+          ],
+          "ia_controls" : "",
+          "legacy_ids" : [
+
+          ],
+          "mitigation_control" : "",
+          "mitigations" : "",
+          "overrides" : {
+
+          },
+          "potential_impacts" : "",
+          "responsibility" : "",
+          "rule_id" : "SV-257783r925336",
+          "rule_id_src" : "SV-257783r925336_rule",
+          "rule_title" : "RHEL 9 systemd-journald service must be enabled.",
+          "rule_version" : "RHEL-09-211040",
+          "severity" : "medium",
+          "status" : "not_reviewed",
+          "stig_uuid" : "0f02c517-f958-49b9-912f-314e88d1efa7",
+          "third_party_tools" : "",
+          "uuid" : "27773765-ccc4-4b1a-8d79-e36f66e22012",
+          "weight" : "10.0"
+        },
+        {
+          "ccis" : [
+            "CCI-000366",
+            "CCI-002235"
+          ],
+          "check_content" : "Verify RHEL 9 is configured to not reboot the system when Ctrl-Alt-Delete is pressed seven times within two seconds with the following command:\n\n$ grep -i ctrl /etc/systemd/system.conf\n\nCtrlAltDelBurstAction=none\n\nIf the \"CtrlAltDelBurstAction\" is not set to \"none\", commented out, or is missing, this is a finding.",
+          "check_content_ref" : {
+            "href" : "Red_Hat_Enterprise_Linux_9_STIG.xml",
+            "name" : "M"
+          },
+          "comments" : "",
+          "discussion" : "A locally logged-on user who presses Ctrl-Alt-Delete when at the console can reboot the system. If accidentally pressed, as could happen in the case of a mixed OS environment, this can create the risk of short-term loss of availability of systems due to unintentional reboot. In a graphical user environment, risk of unintentional reboot from the Ctrl-Alt-Delete sequence is reduced because the user will be prompted before any action is taken.\n\nSatisfies: SRG-OS-000324-GPOS-00125, SRG-OS-000480-GPOS-00227",
+          "documentable" : "false",
+          "false_negatives" : "",
+          "false_positives" : "",
+          "finding_details" : "",
+          "fix_text" : "Configure the system to disable the CtrlAltDelBurstAction by added or modifying the following line in the \"/etc/systemd/system.conf\" configuration file:\n\nCtrlAltDelBurstAction=none\n\nReload the daemon for this change to take effect.\n\n$ sudo systemctl daemon-reload",
+          "group_id" : "V-257784",
+          "group_id_src" : "V-257784",
+          "group_title" : "SRG-OS-000324-GPOS-00125",
+          "group_tree" : [
+            {
+              "description" : "<GroupDescription></GroupDescription>",
+              "id" : "V-257784",
+              "title" : "SRG-OS-000324-GPOS-00125"
+            }
+          ],
+          "ia_controls" : "",
+          "legacy_ids" : [
+
+          ],
+          "mitigation_control" : "",
+          "mitigations" : "",
+          "overrides" : {
+
+          },
+          "potential_impacts" : "",
+          "responsibility" : "",
+          "rule_id" : "SV-257784r925339",
+          "rule_id_src" : "SV-257784r925339_rule",
+          "rule_title" : "The systemd Ctrl-Alt-Delete burst key sequence in RHEL 9 must be disabled.",
+          "rule_version" : "RHEL-09-211045",
+          "severity" : "high",
+          "status" : "not_reviewed",
+          "stig_uuid" : "0f02c517-f958-49b9-912f-314e88d1efa7",
+          "third_party_tools" : "",
+          "uuid" : "340ba6c5-b465-4118-ab24-1312b06739e8",
+          "weight" : "10.0"
+        },
+        {
+          "ccis" : [
+            "CCI-000366",
+            "CCI-002235"
+          ],
+          "check_content" : "Verify RHEL 9 is not configured to reboot the system when Ctrl-Alt-Delete is pressed with the following command:\n\n$ sudo systemctl status ctrl-alt-del.target\n\nctrl-alt-del.target\nLoaded: masked (Reason: Unit ctrl-alt-del.target is masked.)\nActive: inactive (dead)\n\nIf the \"ctrl-alt-del.target\" is loaded and not masked, this is a finding.",
+          "check_content_ref" : {
+            "href" : "Red_Hat_Enterprise_Linux_9_STIG.xml",
+            "name" : "M"
+          },
+          "comments" : "",
+          "discussion" : "A locally logged-on user who presses Ctrl-Alt-Delete when at the console can reboot the system. If accidentally pressed, as could happen in the case of a mixed OS environment, this can create the risk of short-term loss of availability of systems due to unintentional reboot. In a graphical user environment, risk of unintentional reboot from the Ctrl-Alt-Delete sequence is reduced because the user will be prompted before any action is taken.\n\nSatisfies: SRG-OS-000324-GPOS-00125, SRG-OS-000480-GPOS-00227",
+          "documentable" : "false",
+          "false_negatives" : "",
+          "false_positives" : "",
+          "finding_details" : "",
+          "fix_text" : "Configure RHEL 9 to disable the ctrl-alt-del.target with the following command:\n\n$ sudo systemctl disable --now ctrl-alt-del.target\n$ sudo systemctl mask --now ctrl-alt-del.target",
+          "group_id" : "V-257785",
+          "group_id_src" : "V-257785",
+          "group_title" : "SRG-OS-000324-GPOS-00125",
+          "group_tree" : [
+            {
+              "description" : "<GroupDescription></GroupDescription>",
+              "id" : "V-257785",
+              "title" : "SRG-OS-000324-GPOS-00125"
+            }
+          ],
+          "ia_controls" : "",
+          "legacy_ids" : [
+
+          ],
+          "mitigation_control" : "",
+          "mitigations" : "",
+          "overrides" : {
+
+          },
+          "potential_impacts" : "",
+          "responsibility" : "",
+          "rule_id" : "SV-257785r925342",
+          "rule_id_src" : "SV-257785r925342_rule",
+          "rule_title" : "The x86 Ctrl-Alt-Delete key sequence must be disabled on RHEL 9.",
+          "rule_version" : "RHEL-09-211050",
+          "severity" : "high",
+          "status" : "not_reviewed",
+          "stig_uuid" : "0f02c517-f958-49b9-912f-314e88d1efa7",
+          "third_party_tools" : "",
+          "uuid" : "392428e2-4ab7-4a25-a499-aa9dc3704da9",
+          "weight" : "10.0"
+        },
+        {
+          "ccis" : [
+            "CCI-000366",
+            "CCI-002235"
+          ],
+          "check_content" : "Verify RHEL 9 is configured to mask the debug-shell systemd service with the following command:\n\n$ sudo systemctl status debug-shell.service\n\ndebug-shell.service\nLoaded: masked (Reason: Unit debug-shell.service is masked.)\nActive: inactive (dead)\n\nIf the \"debug-shell.service\" is loaded and not masked, this is a finding.",
+          "check_content_ref" : {
+            "href" : "Red_Hat_Enterprise_Linux_9_STIG.xml",
+            "name" : "M"
+          },
+          "comments" : "",
+          "discussion" : "The debug-shell requires no authentication and provides root privileges to anyone who has physical access to the machine. While this feature is disabled by default, masking it adds an additional layer of assurance that it will not be enabled via a dependency in systemd. This also prevents attackers with physical access from trivially bypassing security on the machine through valid troubleshooting configurations and gaining root access when the system is rebooted.\n\nSatisfies: SRG-OS-000324-GPOS-00125, SRG-OS-000480-GPOS-00227",
+          "documentable" : "false",
+          "false_negatives" : "",
+          "false_positives" : "",
+          "finding_details" : "",
+          "fix_text" : "Configure RHEL 9 to mask the debug-shell systemd service with the following command:\n\n$ sudo systemctl disable --now debug-shell.target\n$ sudo systemctl mask --now debug-shell.target",
+          "group_id" : "V-257786",
+          "group_id_src" : "V-257786",
+          "group_title" : "SRG-OS-000324-GPOS-00125",
+          "group_tree" : [
+            {
+              "description" : "<GroupDescription></GroupDescription>",
+              "id" : "V-257786",
+              "title" : "SRG-OS-000324-GPOS-00125"
+            }
+          ],
+          "ia_controls" : "",
+          "legacy_ids" : [
+
+          ],
+          "mitigation_control" : "",
+          "mitigations" : "",
+          "overrides" : {
+
+          },
+          "potential_impacts" : "",
+          "responsibility" : "",
+          "rule_id" : "SV-257786r925345",
+          "rule_id_src" : "SV-257786r925345_rule",
+          "rule_title" : "RHEL 9 debug-shell systemd service must be disabled.",
+          "rule_version" : "RHEL-09-211055",
+          "severity" : "medium",
+          "status" : "not_reviewed",
+          "stig_uuid" : "0f02c517-f958-49b9-912f-314e88d1efa7",
+          "third_party_tools" : "",
+          "uuid" : "75dcf386-6ade-454c-a28d-6d48c758f247",
+          "weight" : "10.0"
+        }
+      ],
+      "size" : 10,
+      "stig_id" : "RHEL_9_TRUNCATED",
+      "stig_name" : "Red Hat Enterprise Linux 9 TRUNCATED",
+      "uuid" : "0f02c517-f958-49b9-912f-314e88d1efa7"
+    },
+    {
+      "display_name" : "Virtual Private Network (VPN) TRUNCATED",
+      "release_info" : "Release: 5 Benchmark Date: 07 Jun 2023",
+      "rules" : [
+        {
+          "ccis" : [
+            "CCI-001414"
+          ],
+          "check_content" : "Verify the VPN Gateway has an inbound and outbound traffic security policy which is in compliance with information flow control policies (e.g., IPsec policy configuration).\n\nReview network device configurations and topology diagrams. Verify encapsulated or encrypted traffic received from other enclaves with different security policies terminate at the perimeter for filtering and content inspection by a firewall and IDPS before gaining access to the private network.\n\nIf the IPsec VPN Gateway does not use Encapsulating Security Payload (ESP) in tunnel mode for establishing secured paths to transport traffic between the organizations sites or between a gateway and remote end-stations, this is a finding,",
+          "check_content_ref" : {
+            "href" : "U_VPN_SRG_V2R5_Manual-xccdf.xml",
+            "name" : "M"
+          },
+          "comments" : "",
+          "discussion" : "Unrestricted traffic may contain malicious traffic which poses a threat to an enclave or to other connected networks. Additionally, unrestricted traffic may transit a network, which uses bandwidth and other resources.\n\nVPN traffic received from another enclave with different security policy or level of trust must not bypass be inspected by the firewall before being forwarded to the private network.",
+          "documentable" : "false",
+          "false_negatives" : "",
+          "false_positives" : "",
+          "finding_details" : "",
+          "fix_text" : "Configure the VPN Gateway to ensure inbound and outbound traffic is configured with a security policy in compliance with information flow control policies (e.g., IPsec policy configuration). Also, configure the VPN gateway to forward encapsulated or encrypted traffic received from other enclaves with different security policies to the perimeter firewall and IDPS before traffic is passed to the private network.",
+          "group_id" : "V-207184",
+          "group_id_src" : "V-207184",
+          "group_title" : "SRG-NET-000019",
+          "group_tree" : [
+            {
+              "description" : "<GroupDescription></GroupDescription>",
+              "id" : "V-207184",
+              "title" : "SRG-NET-000019"
+            }
+          ],
+          "ia_controls" : "",
+          "legacy_ids" : [
+            "V-97041",
+            "SV-106179"
+          ],
+          "mitigation_control" : "",
+          "mitigations" : "",
+          "overrides" : {
+
+          },
+          "potential_impacts" : "",
+          "responsibility" : "",
+          "rule_id" : "SV-207184r695317",
+          "rule_id_src" : "SV-207184r695317_rule",
+          "rule_title" : "The VPN Gateway must ensure inbound and outbound traffic is configured with a security policy in compliance with information flow control policies.",
+          "rule_version" : "SRG-NET-000019-VPN-000040",
+          "severity" : "medium",
+          "status" : "not_reviewed",
+          "stig_uuid" : "c17348a7-b6a1-494d-b6a7-6471b49dfadf",
+          "third_party_tools" : "",
+          "uuid" : "c987bae8-6cda-4419-b051-489024a138e2",
+          "weight" : "10.0"
+        },
+        {
+          "ccis" : [
+            "CCI-000048"
+          ],
+          "check_content" : "If the user/remote client connection banner is the same as the banner configured as part of the NDM SRG, then this is not applicable.\n\nDetermine if the network device is configured to present a DoD-approved banner that is formatted in accordance with DoD policy. \n\nIf the Remote Access VPN Gateway or VPN client does not display the Standard Mandatory DoD Notice and Consent Banner before granting remote access to the network, this is a finding.",
+          "check_content_ref" : {
+            "href" : "U_VPN_SRG_V2R5_Manual-xccdf.xml",
+            "name" : "M"
+          },
+          "comments" : "",
+          "discussion" : "Display of a standardized and approved use notification before granting access to the network ensures privacy and security notification verbiage used is consistent with applicable federal laws, Executive Orders, directives, policies, regulations, standards, and guidance.\n\nIn most VPN implementations, the banner is configured in the management backplane (NDM SRG) and serves as the presentation for the VPN client connection as well as for administrator logon to the device management tool/backplane.\n\nSystem use notifications are required only for access via logon interfaces with human users and are not required when such human interfaces do not exist. This requirement applies to VPN gateways that have the concept of a user account and have the logon function residing on the VPN gateway.\n\nThe banner must be formatted in accordance with applicable DoD policy. Use the following verbiage for VPN gateways that can accommodate banners of 1300 characters:\n\n\"You are accessing a U.S. Government (USG) Information System (IS) that is provided for USG-authorized use only.\n\nBy using this IS (which includes any device attached to this IS), you consent to the following conditions:\n\n-The USG routinely intercepts and monitors communications on this IS for purposes including, but not limited to, penetration testing, COMSEC monitoring, network operations and defense, personnel misconduct (PM), law enforcement (LE), and counterintelligence (CI) investigations.\n\n-At any time, the USG may inspect and seize data stored on this IS.\n\n-Communications using, or data stored on, this IS are not private, are subject to routine monitoring, interception, and search, and may be disclosed or used for any USG-authorized purpose.\n\n-This IS includes security measures (e.g., authentication and access controls) to protect USG interests--not for your personal benefit or privacy.\n\n-Notwithstanding the above, using this IS does not constitute consent to PM, LE or CI investigative searching or monitoring of the content of privileged communications, or work product, related to personal representation or services by attorneys, psychotherapists, or clergy, and their assistants. Such communications and work product are private and confidential. See User Agreement for details.\"\n \nUse the following verbiage for operating systems that have severe limitations on the number of characters that can be displayed in the banner:\n\n\"I've read & consent to terms in IS user agreem't.\"",
+          "documentable" : "false",
+          "false_negatives" : "",
+          "false_positives" : "",
+          "finding_details" : "",
+          "fix_text" : "Configure the Remote Access VPN to display the Standard Mandatory DoD Notice and Consent Banner in accordance with DoD policy before granting access to the device. Use the following verbiage for applications that can accommodate banners of 1300 characters:\n\n\"You are accessing a U.S. Government (USG) Information System (IS) that is provided for USG-authorized use only.\n\nBy using this IS (which includes any device attached to this IS), you consent to the following conditions:\n-The USG routinely intercepts and monitors communications on this IS for purposes including, but not limited to, penetration testing, COMSEC monitoring, network operations and defense, personnel misconduct (PM), law enforcement (LE), and counterintelligence (CI) investigations.\n-At any time, the USG may inspect and seize data stored on this IS.\n-Communications using, or data stored on, this IS are not private, are subject to routine monitoring, interception, and search, and may be disclosed or used for any USG-authorized purpose.\n-This IS includes security measures (e.g., authentication and access controls) to protect USG interests--not for your personal benefit or privacy.\n-Notwithstanding the above, using this IS does not constitute consent to PM, LE or CI investigative searching or monitoring of the content of privileged communications, or work product, related to personal representation or services by attorneys, psychotherapists, or clergy, and their assistants. Such communications and work product are private and confidential. See User Agreement for details.\"\n\nUse the following verbiage for operating systems that have severe limitations on the number of characters that can be displayed in the banner:\n\"I've read & consent to terms in IS user agreem't.\"",
+          "group_id" : "V-207185",
+          "group_id_src" : "V-207185",
+          "group_title" : "SRG-NET-000041",
+          "group_tree" : [
+            {
+              "description" : "<GroupDescription></GroupDescription>",
+              "id" : "V-207185",
+              "title" : "SRG-NET-000041"
+            }
+          ],
+          "ia_controls" : "",
+          "legacy_ids" : [
+            "V-97043",
+            "SV-106181"
+          ],
+          "mitigation_control" : "",
+          "mitigations" : "",
+          "overrides" : {
+
+          },
+          "potential_impacts" : "",
+          "responsibility" : "",
+          "rule_id" : "SV-207185r608988",
+          "rule_id_src" : "SV-207185r608988_rule",
+          "rule_title" : "The Remote Access VPN Gateway and/or client must display the Standard Mandatory DoD Notice and Consent Banner before granting remote access to the network.",
+          "rule_version" : "SRG-NET-000041-VPN-000110",
+          "severity" : "medium",
+          "status" : "not_reviewed",
+          "stig_uuid" : "c17348a7-b6a1-494d-b6a7-6471b49dfadf",
+          "third_party_tools" : "",
+          "uuid" : "186d1ea5-a39a-4ebb-ade9-ad7b4ebb8bce",
+          "weight" : "10.0"
+        },
+        {
+          "ccis" : [
+            "CCI-000050"
+          ],
+          "check_content" : "If the user/remote client connection banner is the same as the banner configured as part of the NDM SRG, then this is not applicable.\n\nVerify the ALG retains the Standard Mandatory DoD-approved Notice and Consent Banner on the screen until users acknowledge the usage conditions and takes explicit actions to log on for further access.\n\nIf the Remote Access VPN Gateway and/or client does not retain the Standard Mandatory DoD-approved Notice and Consent Banner on the screen until users acknowledge the usage conditions and take explicit actions to log on for further access, this is a finding.",
+          "check_content_ref" : {
+            "href" : "U_VPN_SRG_V2R5_Manual-xccdf.xml",
+            "name" : "M"
+          },
+          "comments" : "",
+          "discussion" : "The banner must be acknowledged by the user prior to allowing the user access to the network. This provides assurance that the user has seen the message and accepted the conditions for access. If the consent banner is not acknowledged by the user, DoD will not be in compliance with system use notifications required by law. \n\nThe banner is usually configured in NDM for client presentation as well as local logon.\n\nTo establish acceptance of the application usage policy, a click-through banner at application logon is required. The VPN gateway must prevent further activity until the user executes a positive action to manifest agreement by clicking on a box indicating \"OK\". \n\nThis applies to gateways that have the concept of a user account and have the login function residing on the gateway or the gateway acts as a user intermediary.",
+          "documentable" : "false",
+          "false_negatives" : "",
+          "false_positives" : "",
+          "finding_details" : "",
+          "fix_text" : "Configure the Remote Access VPN Gateway and/or client to retain the Standard Mandatory DoD-approved Notice and Consent Banner on the screen until users acknowledge the usage conditions and take explicit actions to log on for further access.",
+          "group_id" : "V-207186",
+          "group_id_src" : "V-207186",
+          "group_title" : "SRG-NET-000042",
+          "group_tree" : [
+            {
+              "description" : "<GroupDescription></GroupDescription>",
+              "id" : "V-207186",
+              "title" : "SRG-NET-000042"
+            }
+          ],
+          "ia_controls" : "",
+          "legacy_ids" : [
+            "V-97045",
+            "SV-106183"
+          ],
+          "mitigation_control" : "",
+          "mitigations" : "",
+          "overrides" : {
+
+          },
+          "potential_impacts" : "",
+          "responsibility" : "",
+          "rule_id" : "SV-207186r608988",
+          "rule_id_src" : "SV-207186r608988_rule",
+          "rule_title" : "The Remote Access VPN Gateway and/or client must enforce a policy to retain the Standard Mandatory DoD Notice and Consent Banner on the screen until users acknowledge the usage conditions and take explicit actions to log on for further access.",
+          "rule_version" : "SRG-NET-000042-VPN-000120",
+          "severity" : "medium",
+          "status" : "not_reviewed",
+          "stig_uuid" : "c17348a7-b6a1-494d-b6a7-6471b49dfadf",
+          "third_party_tools" : "",
+          "uuid" : "3c51cd49-a5ea-4ea0-9933-d2af77d6a5cd",
+          "weight" : "10.0"
+        },
+        {
+          "ccis" : [
+            "CCI-001384",
+            "CCI-001385",
+            "CCI-001386",
+            "CCI-001387",
+            "CCI-001388"
+          ],
+          "check_content" : "Verify the publicly accessible VPN Gateway displays the Standard Mandatory DoD Notice and Consent Banner before granting access to the system.  The banner must be formatted in accordance with DTM-08-060. Use the following verbiage for network elements that can accommodate banners of 1300 characters:\n\n\"You are accessing a U.S. Government (USG) Information System (IS) that is provided for USG-authorized use only.\n\nBy using this IS (which includes any device attached to this IS), you consent to the following conditions:\n\n-The USG routinely intercepts and monitors communications on this IS for purposes including, but not limited to, penetration testing, COMSEC monitoring, network operations and defense, personnel misconduct (PM), law enforcement (LE), and counterintelligence (CI) investigations.\n\n-At any time, the USG may inspect and seize data stored on this IS.\n\n-Communications using, or data stored on, this IS are not private, are subject to routine monitoring, interception, and search, and may be disclosed or used for any USG-authorized purpose.\n\n-This IS includes security measures (e.g., authentication and access controls) to protect USG interests--not for your personal benefit or privacy.\n\n-Notwithstanding the above, using this IS does not constitute consent to PM, LE or CI investigative searching or monitoring of the content of privileged communications, or work product, related to personal representation or services by attorneys, psychotherapists, or clergy, and their assistants. Such communications and work product are private and confidential. See User Agreement for details.\"\n\nUse the following verbiage for operating systems that have severe limitations on the number of characters that can be displayed in the banner:\n\n\"I've read & consent to terms in IS user agreem't.\"\n\nIf the publicly accessible VPN Gateway does not display the Standard Mandatory DoD Notice and Consent Banner before granting access to the system, this is a finding.",
+          "check_content_ref" : {
+            "href" : "U_VPN_SRG_V2R5_Manual-xccdf.xml",
+            "name" : "M"
+          },
+          "comments" : "",
+          "discussion" : "Display of a standardized and approved use notification before granting access to the publicly accessible VPN gateway ensures privacy and security notification verbiage used is consistent with applicable federal laws, Executive Orders, directives, policies, regulations, standards, and guidance.\n\nSystem use notifications are required only for access via logon interfaces with human users and are not required when such human interfaces do not exist. This requirement applies to VPN gateways that have the concept of a user account and have the logon function residing on the VPN gateway.\n\nThe banner must be formatted in accordance with DTM-08-060. Use the following verbiage for VPN gateways that can accommodate banners of 1300 characters:\n\n\"You are accessing a U.S. Government (USG) Information System (IS) that is provided for USG-authorized use only.\n\nBy using this IS (which includes any device attached to this IS), you consent to the following conditions:\n\n-The USG routinely intercepts and monitors communications on this IS for purposes including, but not limited to, penetration testing, COMSEC monitoring, network operations and defense, personnel misconduct (PM), law enforcement (LE), and counterintelligence (CI) investigations.\n\n-At any time, the USG may inspect and seize data stored on this IS.\n\n-Communications using, or data stored on, this IS are not private, are subject to routine monitoring, interception, and search, and may be disclosed or used for any USG-authorized purpose.\n\n-This IS includes security measures (e.g., authentication and access controls) to protect USG interests--not for your personal benefit or privacy.\n\n-Notwithstanding the above, using this IS does not constitute consent to PM, LE or CI investigative searching or monitoring of the content of privileged communications, or work product, related to personal representation or services by attorneys, psychotherapists, or clergy, and their assistants. Such communications and work product are private and confidential. See User Agreement for details.\"\n\nUse the following verbiage for operating systems that have severe limitations on the number of characters that can be displayed in the banner:\n\n\"I've read & consent to terms in IS user agreem't.\"",
+          "documentable" : "false",
+          "false_negatives" : "",
+          "false_positives" : "",
+          "finding_details" : "",
+          "fix_text" : "Configure the publicly accessible VPN Gateway to display the Standard Mandatory DoD Notice and Consent Banner before granting access to the system.",
+          "group_id" : "V-207187",
+          "group_id_src" : "V-207187",
+          "group_title" : "SRG-NET-000043",
+          "group_tree" : [
+            {
+              "description" : "<GroupDescription></GroupDescription>",
+              "id" : "V-207187",
+              "title" : "SRG-NET-000043"
+            }
+          ],
+          "ia_controls" : "",
+          "legacy_ids" : [
+            "V-97047",
+            "SV-106185"
+          ],
+          "mitigation_control" : "",
+          "mitigations" : "",
+          "overrides" : {
+
+          },
+          "potential_impacts" : "",
+          "responsibility" : "",
+          "rule_id" : "SV-207187r608988",
+          "rule_id_src" : "SV-207187r608988_rule",
+          "rule_title" : "The publicly accessible VPN Gateway must display the Standard Mandatory DoD Notice and Consent Banner before granting access to the system.",
+          "rule_version" : "SRG-NET-000043-VPN-000130",
+          "severity" : "medium",
+          "status" : "not_reviewed",
+          "stig_uuid" : "c17348a7-b6a1-494d-b6a7-6471b49dfadf",
+          "third_party_tools" : "",
+          "uuid" : "b1bd8317-f6c9-4775-9621-e150ba11ee19",
+          "weight" : "10.0"
+        },
+        {
+          "ccis" : [
+            "CCI-000053"
+          ],
+          "check_content" : "Determine if the VPN Gateway is either configured to notify the administrator of the number of unsuccessful login attempts since the last successful login or configured to use an authentication server which would perform this function. If the administrator is not notified of the number of unsuccessful login attempts since the last successful login, this is a finding.\n\nIf the VPN Gateway does not notify the user, upon successful logon (access), of the number of unsuccessful logon (access) attempts since the last successful logon (access), this is a finding.",
+          "check_content_ref" : {
+            "href" : "U_VPN_SRG_V2R5_Manual-xccdf.xml",
+            "name" : "M"
+          },
+          "comments" : "",
+          "discussion" : "Users need to be aware of activity that occurs regarding their account. Providing users with information regarding the number of unsuccessful attempts that were made to login to their account allows the user to determine if any unauthorized activity has occurred and gives them an opportunity to notify administrators.\n\nThis applies to gateways that have the concept of a user account and have the login function residing on the gateway or the gateway acts as a user intermediary.",
+          "documentable" : "false",
+          "false_negatives" : "",
+          "false_positives" : "",
+          "finding_details" : "",
+          "fix_text" : "Configure the VPN Gateway to notify the user, upon successful logon (access), of the number of unsuccessful logon (access) attempts since the last successful logon (access).",
+          "group_id" : "V-207188",
+          "group_id_src" : "V-207188",
+          "group_title" : "SRG-NET-000049",
+          "group_tree" : [
+            {
+              "description" : "<GroupDescription></GroupDescription>",
+              "id" : "V-207188",
+              "title" : "SRG-NET-000049"
+            }
+          ],
+          "ia_controls" : "",
+          "legacy_ids" : [
+            "V-97049",
+            "SV-106187"
+          ],
+          "mitigation_control" : "",
+          "mitigations" : "",
+          "overrides" : {
+
+          },
+          "potential_impacts" : "",
+          "responsibility" : "",
+          "rule_id" : "SV-207188r608988",
+          "rule_id_src" : "SV-207188r608988_rule",
+          "rule_title" : "The VPN Gateway must notify the user, upon successful logon (access), of the number of unsuccessful logon (access) attempts since the last successful logon (access).",
+          "rule_version" : "SRG-NET-000049-VPN-000150",
+          "severity" : "low",
+          "status" : "not_reviewed",
+          "stig_uuid" : "c17348a7-b6a1-494d-b6a7-6471b49dfadf",
+          "third_party_tools" : "",
+          "uuid" : "5d04b6ef-b3de-4ea9-865a-10c8823bb6f2",
+          "weight" : "10.0"
+        },
+        {
+          "ccis" : [
+            "CCI-000054"
+          ],
+          "check_content" : "Inspect the VPN Gateway configuration. Verify the number of concurrent sessions for user accounts to 1 or to an organization-defined number (defined in the SSP).\n\nIf the VPN Gateway does not limit the number of concurrent sessions for user accounts to 1 or to an organization-defined number, this is a finding.",
+          "check_content_ref" : {
+            "href" : "U_VPN_SRG_V2R5_Manual-xccdf.xml",
+            "name" : "M"
+          },
+          "comments" : "",
+          "discussion" : "VPN gateway management includes the ability to control the number of users and user sessions that utilize a VPN gateway. Limiting the number of allowed users and sessions per user is helpful in limiting risks related to DoS attacks.\n\nThis requirement addresses concurrent sessions for information system accounts and does not address concurrent sessions by single users via multiple system accounts. The maximum number of concurrent sessions should be defined based upon mission needs and the operational environment for each system.\n\nThe intent of this policy is to ensure the number of concurrent sessions is deliberately set to a number based on the site's mission and not left unlimited.",
+          "documentable" : "false",
+          "false_negatives" : "",
+          "false_positives" : "",
+          "finding_details" : "",
+          "fix_text" : "Configure the VPN Gateway to limit the number of concurrent sessions for user accounts to 1 or to an organization-defined number, as documented in the SSP.",
+          "group_id" : "V-207189",
+          "group_id_src" : "V-207189",
+          "group_title" : "SRG-NET-000053",
+          "group_tree" : [
+            {
+              "description" : "<GroupDescription></GroupDescription>",
+              "id" : "V-207189",
+              "title" : "SRG-NET-000053"
+            }
+          ],
+          "ia_controls" : "",
+          "legacy_ids" : [
+            "V-97051",
+            "SV-106189"
+          ],
+          "mitigation_control" : "",
+          "mitigations" : "",
+          "overrides" : {
+
+          },
+          "potential_impacts" : "",
+          "responsibility" : "",
+          "rule_id" : "SV-207189r608988",
+          "rule_id_src" : "SV-207189r608988_rule",
+          "rule_title" : "The VPN Gateway must limit the number of concurrent sessions for user accounts to 1 or to an organization-defined number.",
+          "rule_version" : "SRG-NET-000053-VPN-000170",
+          "severity" : "medium",
+          "status" : "not_reviewed",
+          "stig_uuid" : "c17348a7-b6a1-494d-b6a7-6471b49dfadf",
+          "third_party_tools" : "",
+          "uuid" : "08e7c63c-c45f-4aee-a273-c5dfeb4a5310",
+          "weight" : "10.0"
+        },
+        {
+          "ccis" : [
+            "CCI-000068"
+          ],
+          "check_content" : "Verify the TLS VPN Gateway is configured to use  TLS 1.2 or higher to protect the confidentiality of sensitive data during transmission.\n\nIf the TLS VPN Gateway does not use TLS 1.2, at a minimum, to protect the confidentiality of sensitive data during transmission, this is a finding.",
+          "check_content_ref" : {
+            "href" : "U_VPN_SRG_V2R5_Manual-xccdf.xml",
+            "name" : "M"
+          },
+          "comments" : "",
+          "discussion" : "Using older unauthorized versions or incorrectly configuring protocol negotiation makes the gateway vulnerable to known and unknown attacks that exploit vulnerabilities in this protocol.\n\nNIST SP 800-52 Rev2 provides guidance for client negotiation on either DoD-only or public-facing servers.",
+          "documentable" : "false",
+          "false_negatives" : "",
+          "false_positives" : "",
+          "finding_details" : "",
+          "fix_text" : "Configure the TLS VPN Gateway to use TLS 1.2, at a minimum, to protect the confidentiality of sensitive data for transmission.",
+          "group_id" : "V-207190",
+          "group_id_src" : "V-207190",
+          "group_title" : "SRG-NET-000062",
+          "group_tree" : [
+            {
+              "description" : "<GroupDescription></GroupDescription>",
+              "id" : "V-207190",
+              "title" : "SRG-NET-000062"
+            }
+          ],
+          "ia_controls" : "",
+          "legacy_ids" : [
+            "V-97053",
+            "SV-106191"
+          ],
+          "mitigation_control" : "",
+          "mitigations" : "",
+          "overrides" : {
+
+          },
+          "potential_impacts" : "",
+          "responsibility" : "",
+          "rule_id" : "SV-207190r803417",
+          "rule_id_src" : "SV-207190r803417_rule",
+          "rule_title" : "The TLS VPN Gateway must use TLS 1.2, at a minimum, to protect the confidentiality of sensitive data during transmission for remote access connections.",
+          "rule_version" : "SRG-NET-000062-VPN-000200",
+          "severity" : "high",
+          "status" : "not_reviewed",
+          "stig_uuid" : "c17348a7-b6a1-494d-b6a7-6471b49dfadf",
+          "third_party_tools" : "",
+          "uuid" : "361a5a4a-aa61-4025-ae67-9d72c541ee12",
+          "weight" : "10.0"
+        },
+        {
+          "ccis" : [
+            "CCI-001453"
+          ],
+          "check_content" : "Verify the remote access VPN Gateway uses a digital signature generated using FIPS-validated algorithms and an approved hash function to protect the integrity of remote access sessions.\n\nIf the remote access VPN Gateway does not use a digital signature generated using FIPS-validated algorithms and an approved hash function to protect the integrity of remote access sessions, this is a finding.",
+          "check_content_ref" : {
+            "href" : "U_VPN_SRG_V2R5_Manual-xccdf.xml",
+            "name" : "M"
+          },
+          "comments" : "",
+          "discussion" : "Without integrity protection, unauthorized changes may be made to the log files and reliable forensic analysis and discovery of the source of malicious system activity may be degraded.\n\nRemote access (e.g., RDP) is access to DoD nonpublic information systems by an authorized user (or an information system) communicating through an external, non-organization-controlled network. Remote access methods include broadband and wireless.\n\nIntegrity checks include cryptographic checksums, digital signatures, or hash functions. Federal Information Processing Standard (FIPS) 186-4, Digital Signature Standard (DSS), specifies three NIST-approved algorithms: DSA, RSA, and ECDSA. All three are used to generate and verify digital signatures in conjunction with an approved hash function.",
+          "documentable" : "false",
+          "false_negatives" : "",
+          "false_positives" : "",
+          "finding_details" : "",
+          "fix_text" : "Configure the remote access VPN Gateway to use a digital signature generated using FIPS-validated algorithms and an approved hash function to protect the integrity of remote access sessions.",
+          "group_id" : "V-207191",
+          "group_id_src" : "V-207191",
+          "group_title" : "SRG-NET-000063",
+          "group_tree" : [
+            {
+              "description" : "<GroupDescription></GroupDescription>",
+              "id" : "V-207191",
+              "title" : "SRG-NET-000063"
+            }
+          ],
+          "ia_controls" : "",
+          "legacy_ids" : [
+            "V-97055",
+            "SV-106193"
+          ],
+          "mitigation_control" : "",
+          "mitigations" : "",
+          "overrides" : {
+
+          },
+          "potential_impacts" : "",
+          "responsibility" : "",
+          "rule_id" : "SV-207191r803418",
+          "rule_id_src" : "SV-207191r803418_rule",
+          "rule_title" : "The remote access VPN Gateway must use a digital signature generated using FIPS-validated algorithms and an approved hash function to protect the integrity of TLS remote access sessions.",
+          "rule_version" : "SRG-NET-000063-VPN-000210",
+          "severity" : "medium",
+          "status" : "not_reviewed",
+          "stig_uuid" : "c17348a7-b6a1-494d-b6a7-6471b49dfadf",
+          "third_party_tools" : "",
+          "uuid" : "7986ca69-7785-40cf-9085-8fb3d3867097",
+          "weight" : "10.0"
+        },
+        {
+          "ccis" : [
+            "CCI-001453"
+          ],
+          "check_content" : "Verify the VPN Gateway uses IPsec with SHA-2 at 384 bits or greater for hashing to protect the integrity of remote access sessions.\n\nIf the VPN Gateway does not use IPsec with SHA-2 at 384 bits or greater for hashing to protect the integrity of remote access sessions, this is a finding.",
+          "check_content_ref" : {
+            "href" : "U_VPN_SRG_V2R5_Manual-xccdf.xml",
+            "name" : "M"
+          },
+          "comments" : "",
+          "discussion" : "Without strong cryptographic integrity protections, information can be altered by unauthorized users without detection.\n\nSHA-1 is considered a compromised hashing standard and is being phased out of use by industry and government standards. DOD systems must not be configured to use SHA-1 for integrity of remote access sessions. \n\nThe remote access VPN provides access to DOD nonpublic information systems by an authorized user (or an information system) communicating through an external, non-organization-controlled network.",
+          "documentable" : "false",
+          "false_negatives" : "",
+          "false_positives" : "",
+          "finding_details" : "",
+          "fix_text" : "Configure the VPN Gateway to use IPsec with SHA-2 at 384 bits or greater for hashing to protect the integrity of remote access sessions.",
+          "group_id" : "V-207192",
+          "group_id_src" : "V-207192",
+          "group_title" : "SRG-NET-000063",
+          "group_tree" : [
+            {
+              "description" : "<GroupDescription></GroupDescription>",
+              "id" : "V-207192",
+              "title" : "SRG-NET-000063"
+            }
+          ],
+          "ia_controls" : "",
+          "legacy_ids" : [
+            "SV-106195",
+            "V-97057"
+          ],
+          "mitigation_control" : "",
+          "mitigations" : "",
+          "overrides" : {
+
+          },
+          "potential_impacts" : "",
+          "responsibility" : "",
+          "rule_id" : "SV-207192r916146",
+          "rule_id_src" : "SV-207192r916146_rule",
+          "rule_title" : "The VPN Gateway must be configured to use IPsec with SHA-2 at 384 bits or greater for hashing to protect the integrity of remote access sessions.",
+          "rule_version" : "SRG-NET-000063-VPN-000220",
+          "severity" : "medium",
+          "status" : "not_reviewed",
+          "stig_uuid" : "c17348a7-b6a1-494d-b6a7-6471b49dfadf",
+          "third_party_tools" : "",
+          "uuid" : "adb94a9e-75bd-4eb9-8707-d8adb7135071",
+          "weight" : "10.0"
+        },
+        {
+          "ccis" : [
+            "CCI-000068"
+          ],
+          "check_content" : "Verify all IKE proposals are set to use DH Group of 16 or greater for IKE Phase 1.\n\nView the IKE options dh-group option.\n\nIf the IKE option is not set to use DH Group of 16 or greater for IKE Phase 1, this is a finding.",
+          "check_content_ref" : {
+            "href" : "U_VPN_SRG_V2R5_Manual-xccdf.xml",
+            "name" : "M"
+          },
+          "comments" : "",
+          "discussion" : "Use of an approved DH algorithm ensures the IKE (Phase 1) proposal uses FIPS-validated key management techniques and processes in the production, storage, and control of private/secret cryptographic keys. The security of the DH key exchange is based on the difficulty of solving the discrete logarithm from which the key was derived. Hence, the larger the modulus, the more secure the generated key is considered to be.",
+          "documentable" : "false",
+          "false_negatives" : "",
+          "false_positives" : "",
+          "finding_details" : "",
+          "fix_text" : "Configure the IPsec VPN to use the DH Group of 16 or greater for IKE Phase 1.",
+          "group_id" : "V-207193",
+          "group_id_src" : "V-207193",
+          "group_title" : "SRG-NET-000074",
+          "group_tree" : [
+            {
+              "description" : "<GroupDescription></GroupDescription>",
+              "id" : "V-207193",
+              "title" : "SRG-NET-000074"
+            }
+          ],
+          "ia_controls" : "",
+          "legacy_ids" : [
+            "SV-106197",
+            "V-97059"
+          ],
+          "mitigation_control" : "",
+          "mitigations" : "",
+          "overrides" : {
+
+          },
+          "potential_impacts" : "",
+          "responsibility" : "",
+          "rule_id" : "SV-207193r916149",
+          "rule_id_src" : "SV-207193r916149_rule",
+          "rule_title" : "The IPSec VPN must be configured to use a Diffie-Hellman (DH) Group of 16 or greater for Internet Key Exchange (IKE) Phase 1.",
+          "rule_version" : "SRG-NET-000074-VPN-000250",
+          "severity" : "high",
+          "status" : "not_reviewed",
+          "stig_uuid" : "c17348a7-b6a1-494d-b6a7-6471b49dfadf",
+          "third_party_tools" : "",
+          "uuid" : "192fb8c8-95d2-4c18-bc65-94f93508c9b2",
+          "weight" : "10.0"
+        }
+      ],
+      "size" : 10,
+      "stig_id" : "VPN_TRUNCATED",
+      "stig_name" : "Virtual Private Network (VPN) TRUNCATED",
+      "uuid" : "c17348a7-b6a1-494d-b6a7-6471b49dfadf"
+    }
+  ],
+  "target_data" : {
+    "host_name" : "training.example.invalid",
+    "is_web_database" : false,
+    "role" : "None",
+    "target_type" : "Computing"
+  },
+  "title" : "Synthetic training checklist"
+}

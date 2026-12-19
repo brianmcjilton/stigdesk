@@ -1,0 +1,5 @@
+module CArchive [system] {
+ header "reader.h"
+ link "archive"
+ export *
+}

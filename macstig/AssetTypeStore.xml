@@ -1,0 +1,203 @@
+<AssetTypeStore>
+	<AssetTypes>
+		<AssetType id="asset_group" name="Asset Group" labelID="">
+			<Description>An unstructured group that can contain any Asset Type.</Description>
+			<Contains refID="site"/>
+			<Contains refID="enclave_network"/>
+			<Contains refID="program_service_application"/>
+			<Contains refID="infosys"/>
+			<Contains refID="server"/>
+			<Contains refID="workstation"/>
+			<Contains refID="mainframe"/>
+			<Contains refID="mainframe_operating_system"/>
+			<Contains refID="mainframe_linux"/>
+			<Contains refID="mainframe_hypervisor"/>
+			<Contains refID="mainframe_app"/>
+			<Contains refID="mobile_device"/>
+			<Contains refID="mobile_os"/>
+			<Contains refID="mobile_application"/>
+			<Contains refID="san"/>
+			<Contains refID="os"/>
+			<Contains refID="os_role"/>
+			<Contains refID="hypervisor"/>
+			<Contains refID="vm"/>
+			<Contains refID="container"/>
+			<Contains refID="application"/>
+			<Contains refID="specific_network_element"/>
+			<Contains refID="generic_network_element"/>
+			<Contains refID="network_capability"/>
+			<Contains refID="policy"/>
+			<Contains refID="remote_computing_role"/>
+			<Contains refID="directory_service"/>
+			<Contains refID="network_element_role"/>
+			<Contains refID="virtualization_infrastructure"/>
+			<Contains refID="virtual_appliance"/>
+			<Contains refID="cloud_service"/>
+		</AssetType>
+		<AssetType id="site" name="Site" labelID="">
+			<Description>A Site is a physical Base/Camp/Post/or Station (B/C/P/S) or facility that represents a geographical location with a physical boundary. A site is generally operated by one organization.</Description>
+			<Contains refID="enclave_network"/>
+			<Contains refID="policy"/>
+			<Contains refID="directory_service"/>
+		</AssetType>
+		<AssetType id="enclave_network" name="Enclave or Network" labelID="enclave">
+			<Description>An Enclave/Network collection includes network-related policy. The network itself is addressed as a system of devices.</Description>
+			<Contains refID="infosys"/>
+			<Contains refID="specific_network_element"/>
+			<Contains refID="generic_network_element"/>
+		</AssetType>
+		<AssetType id="program_service_application" name="Major Program, Service, or Application" labelID="">
+			<Description>An Application/Program or Service collection includes high-level SRGs/STIGs related primarily to application policy. Specific applications are also addressed along with the device and OS on which it operates.
+NOTE: Program in this instance does not mean software. Here a program is a system managed by a program manager (PM) for which program-specific policies may be promulgated by the PM that may be included in a SRG/STIG.</Description>
+			<Contains refID="infosys"/>
+			<Contains refID="policy"/>
+			<Contains refID="directory_service"/>
+		</AssetType>
+		<AssetType id="infosys" name="Information System" labelID="">
+			<Description>Information system components include, for example, mainframes, workstations, servers (e.g., database, electronic mail, authentication, web, proxy, file, and domain name), input/output devices (e.g., scanners, copiers, and printers), network components (e.g., firewalls, routers, gateways, voice and data switches, process controllers, wireless access points, network appliances, and sensors), operating systems, virtual machines, middleware, and applications.</Description>
+			<Contains refID="mobile_device"/>
+			<Contains refID="mainframe"/>
+			<Contains refID="server"/>
+			<Contains refID="workstation"/>
+			<Contains refID="san"/>
+			<Contains refID="policy"/>
+			<Contains refID="directory_service"/>
+			<Contains refID="virtualization_infrastructure"/>
+			<Contains refID="cloud_service"/>
+		</AssetType>
+		<AssetType id="server" name="Server" labelID="">
+			<Description>A physical server platform excluding mainframe systems.</Description>
+			<Contains refID="os"/>
+			<Contains refID="hypervisor"/>
+			<Contains refID="virtual_appliance"/>
+		</AssetType>
+		<AssetType id="workstation" name="Workstation" labelID="">
+			<Description>A physical computing platform for direct use by a person.</Description>
+			<Contains refID="os"/>
+			<Contains refID="hypervisor"/>
+			<Contains refID="remote_computing_role"/>
+		</AssetType>
+		<AssetType id="mainframe" name="Mainframe" labelID="mainframe">
+			<Description>A Mainframe Computing Platform is a heavy-duty, ultra-reliable, uniquely vendor-specific computing platform with hardware-specific operating system(s) and applications.</Description>
+			<Contains refID="mainframe_operating_system"/>
+			<Contains refID="mainframe_hypervisor"/>
+			<Contains refID="mainframe_linux"/>
+		</AssetType>
+		<AssetType id="mainframe_operating_system" name="Mainframe Operating System" labelID="mainframe_os">
+			<Description>An operating system specifically designed for use on a mainframe computer.</Description>
+			<Contains refID="mainframe_app"/>
+		</AssetType>
+		<AssetType id="mainframe_linux" name="Mainframe Linux Operating System" labelID="mainframe_linux">
+			<Description>A Linux-based operating system intended for use on a mainframe computer.</Description>
+			<Contains refID="application"/>
+		</AssetType>
+		<AssetType id="mainframe_hypervisor" name="Mainframe Hypervisor" labelID="mainframe_hypervisor">
+			<Description>A hypervisor specifically designed for use on a mainframe computer.</Description>
+			<Contains refID="mainframe_operating_system"/>
+			<Contains refID="mainframe_hypervisor"/>
+		</AssetType>
+		<AssetType id="mainframe_app" name="Mainframe Application" labelID="mainframe_app">
+			<Description>An application intended for use on a mainframe computer.</Description>
+		</AssetType>
+		<AssetType id="mobile_device" name="Mobile Device" labelID="">
+			<Description>A portable computing device that: (i) has a small form factor such that it can easily be carried by a single individual; (ii) is designed to operate without a physical connection (e.g., wirelessly transmit or receive information); (iii) possesses local, non-removable data storage; and (iv) is powered-on for extended periods of time with a self-contained power source. Mobile devices may also include voice communication capabilities, on board sensors that allow the device to capture (e.g., photograph, video, record, or determine location) information, and/or built-in features for synchronizing local data with remote locations. Examples include smartphones, tablets, and e-readers.
+Source: NIST SP 800-53 Rev 4</Description>
+			<Contains refID="mobile_os"/>
+			<Contains refID="remote_computing_role"/>
+		</AssetType>
+		<AssetType id="mobile_os" name="Mobile Operating System" labelID="mobile_os">
+			<Description>An operating system intended for use on a mobile device.</Description>
+			<Contains refID="mobile_application"/>
+		</AssetType>
+		<AssetType id="mobile_application" name="Mobile Application" labelID="mobile_application">
+			<Description>An application intended for use on a mobile operating system.</Description>
+		</AssetType>
+		<AssetType id="san" name="Storage Area Network" labelID="san">
+			<Description>A SAN is any high-performance network whose primary purpose is to enable storage devices to communicate with computer systems and with each other. This definition applies regardless of the interconnect technology used (Fiber Channel, Ethernet, or other).</Description>
+		</AssetType>
+		<AssetType id="os"  name="Operating System" labelID="os">
+			<Contains refID="application"/>
+			<Contains refID="container"/>
+			<Contains refID="os_role"/>
+		</AssetType>
+		<AssetType id="os_role" name="Role" labelID="os_role">
+			<Description>An operating system Role can be used to define the manner or environment in which the OS is to be used or configured.</Description>
+		</AssetType>
+		<AssetType id="hypervisor" name="Hypervisor" labelID="hypervisor">
+			<Description>A hypervisor is a special purpose operating system intended to host virtual computing components.</Description>
+			<Contains refID="vm"/>
+			<Contains refID="virtual_appliance"/>
+			<Contains refID="container"/>
+			<Contains refID="specific_network_element"/>
+			<Contains refID="generic_network_element"/>
+		</AssetType>
+		<AssetType id="vm" name="Virtual Machine" labelID="vm">
+			<Description>A virtual machine is a virtual implementation of computer hardware.</Description>
+			<Contains refID="os"/>
+		</AssetType>
+		<AssetType id="container" name="Container" labelID="">
+			<Description>A container is a standard unit of software that contains application or service code and all of its dependencies so that the application can be portable and run quickly and reliably from one computing environment to another.</Description>
+			<Contains refID="os"/>
+			<Contains refID="application"/>
+		</AssetType>
+		<AssetType id="application" name="Application" labelID="application">
+			<Description>An application is a software program hosted by an information system.</Description>
+		</AssetType>
+		<AssetType id="specific_network_element" name="Specific Network Element" labelID="network_element">
+			<Description>A Specific Network Element is a network component for which specific STIG guidance is available. When adding network elements first check for a matching Specific Network Element, and if no appropriate label is found use a Generic Network Element instead.</Description>
+			<Contains refID="network_element_role"/>
+		</AssetType>
+		<AssetType id="generic_network_element" name="Generic Network Element" labelID="">
+			<Description>When adding network elements (e.g., firewall, router, switch), first check for a matching Specific Network Element, and if no appropriate label is found, use a Generic Network Element instead. A Generic Network Element is intended to be used when no specific STIG guidance is available. Network capabilities are added to this element to cover functions of the network element.</Description>
+			<Contains refID="network_capability"/>
+			<Contains refID="network_element_role"/>
+		</AssetType>
+		<AssetType id="network_capability" name="Network Capability" labelID="network_capability">
+			<Description>A network capability represents a specific function of a network component. Capabilities are used to define Generic Network Elements, to be used when no Specific Network Element exists. For example: layer 2 switches, firewalls, routers, VPN, and gateways.</Description>
+		</AssetType>
+		<AssetType id="entry_assets" name="Asset Collection" labelID="">
+			<Description>This is the root of an Asset Collection. It is not available directly.</Description>
+			<Contains refID="site"/>
+			<Contains refID="program_service_application"/>
+			<Contains refID="infosys"/>
+			<Contains refID="enclave_network"/>
+			<Contains refID="os"/>
+			<Contains refID="vm"/>
+			<Contains refID="cloud_service"/>
+			<Contains refID="asset_group"/>
+		</AssetType>
+		<AssetType id="policy" name="Policy" labelID="policy">
+			<Description>Policies represent architectural or administrative guidance.</Description>
+		</AssetType>
+		<AssetType id="remote_computing_role" name="Remote Computing Role" labelID="remote_computing_role">
+			<Description>The remote computing role can be used to define what remote computing guidance pertains to this device.</Description>
+		</AssetType>
+		<AssetType id="directory_service" name="Directory Service" labelID="directory_service">
+			<Description>A directory service is a repository of account registration and other information for a computing environment.</Description>
+		</AssetType>
+		<AssetType id="network_element_role" name="Network Element Role" labelID="network_element_role">
+			<Description>A network element role can be used to define how this network element is placed or used within the network architecture.</Description>
+		</AssetType>
+		<AssetType id="virtualization_infrastructure" name="Virtualization Infrastructure" labelID="virtualization_infrastructure">
+			<Description>A virtualization infrastructure is a combined collection of physical components hosting, and virtual computing components hosted upon, a virtual computing environment.</Description>
+			<Contains refID="vm"/>
+			<Contains refID="container"/>
+			<Contains refID="server"/>
+			<Contains refID="specific_network_element"/>
+			<Contains refID="generic_network_element"/>
+			<Contains refID="virtual_appliance"/>
+		</AssetType>
+		<AssetType id="virtual_appliance" name="Virtual Appliance" labelID="virtual_appliance">
+			<Description>A virtual appliance is a product distributed as a virtual machine image intended to be run on virtual infrastructure.</Description>
+		</AssetType>
+		<AssetType id="cloud_service" name="Cloud Service" labelID="cloud_service">
+			<Description>Cloud services are those services covered by the DoD Cloud SRG, including Software as a Service (SaaS), Platform as a Service (PaaS), and Infrastructure as a Service (IaaS).</Description>
+			<Contains refID="vm"/>
+			<Contains refID="container"/>
+			<Contains refID="specific_network_element"/>
+			<Contains refID="generic_network_element"/>
+			<Contains refID="virtual_appliance"/>
+			<Contains refID="application"/>
+		</AssetType>
+	</AssetTypes>
+</AssetTypeStore>

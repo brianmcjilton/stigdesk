@@ -33,7 +33,6 @@ build/
 !Examples/Training-strict.cklb
 !Tests/Data/Library.zip
 !Tests/Data/Asset_a-multi-stig.cklb
-!Tests/Data/CA1294WK16078_Chrome_V2R8_20231211-125633Trimmed.cklb
 !Tests/Data/Asset_a-VPN_TRUNCATED-V2R5.ckl
 !Tests/Data/Asset_a-VPN_TRUNCATED-V2R5-xccdf.xml
 !Tests/Data/U_RHEL_9_STIG_V1R1_Manual-xccdf-truncated.xml

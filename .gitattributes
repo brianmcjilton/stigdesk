@@ -1,0 +1,8 @@
+* text=auto
+*.swift text eol=lf
+*.md text eol=lf
+*.png binary
+*.zip binary
+Tests/Data/* -text
+macstig/schema.json -text
+macstig/*.xml -text
